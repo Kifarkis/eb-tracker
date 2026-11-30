@@ -4223,5 +4223,237 @@
     "points_channel": 10,
     "started": "2026-11-16",
     "uuid": "01896312-b5e6-7274-8e4a-7eb11e4ab5a9"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Adidas",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "0189630e-5d7e-709b-a148-a7237fda75ee"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Agoda",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-22",
+    "uuid": "018e3812-d948-725c-b796-8c3e17bf12d4"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Bad.no",
+    "points_campaign": 35,
+    "points_channel": 7,
+    "started": "2026-11-02",
+    "uuid": "019ea661-c4a1-73ab-b30f-241205d56b6e"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Beautycos",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "01896309-dadd-714f-8f53-274cc4f14d01"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Bookbeat",
+    "points_campaign": 1000,
+    "points_channel": 200,
+    "started": "2026-11-23",
+    "uuid": "0189630d-af8b-717b-b0cb-1f385bd015f5"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Bubbleroom",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-23",
+    "uuid": "01896309-b8ae-7129-9039-516c2dbedf13"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Db Journey",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "01896310-78d4-7290-bebb-ae80a7cd6ef1"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Dustin Bedrift",
+    "points_campaign": 20,
+    "points_channel": 4,
+    "started": "2026-11-23",
+    "uuid": "0189630b-a1fd-7133-b07a-084f91874cd8"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Dyson",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "01896310-bb05-734c-87c7-a0d8eadfe399"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "E-Wheels",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-23",
+    "uuid": "01896310-1e04-7083-b83b-6a19deed1cf1"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Ellos",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "0189630a-d108-712a-8856-644fdd60eedb"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Euroflorist",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "01896308-d5a1-70c8-84eb-a07e4bcd0d2c"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Gents",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "0189630d-2220-726e-b99d-9a1e16f855da"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "HelloFresh",
+    "points_campaign": 6000,
+    "points_channel": 1200,
+    "started": "2026-11-23",
+    "uuid": "0189630e-0077-7365-979b-baa2f08a1bc7"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Holdit",
+    "points_campaign": 100,
+    "points_channel": 20,
+    "started": "2026-11-23",
+    "uuid": "01896310-de2d-7039-a4f2-7938c62656a5"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Homeroom",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "0189630c-993e-7061-bb1a-d41d2272a9bf"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Ideal of Sweden",
+    "points_campaign": 100,
+    "points_channel": 20,
+    "started": "2026-11-23",
+    "uuid": "0189630f-4b89-721d-88e7-5b4e2b299f5f"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "KICKS",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-11-23",
+    "uuid": "01932f75-1211-7244-b60c-0fe79fd03b46"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Lensway",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-11-23",
+    "uuid": "01896307-db4b-7046-b660-cca58f3d53f2"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Mytheresa",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-22",
+    "uuid": "019edad6-5e38-7178-ae89-d222ff519417"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Newport",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-24",
+    "uuid": "0189630d-4e7a-7014-9943-41d6625a52b9"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Outnorth",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "01896307-cb70-7078-96e6-9379b454803c"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Philips Hue",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "018ee1d2-896a-729f-932c-e9664dc0c907"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Selected",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-12",
+    "uuid": "01a13f61-6ad4-72e9-ac4e-524ced9b934a"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "SharkNinja",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "019e4465-abe2-7069-a495-477ebb1168ba"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Sofas & More",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "019acabe-1ceb-72e7-88b5-ef434d15ce09"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Sonos",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-23",
+    "uuid": "0189630e-a751-7311-930d-de861b1a0c5d"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Stiga Sports",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-11-24",
+    "uuid": "0189630d-131c-72d8-a05d-bc63e8a266dd"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "WEEKDAY",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "0189630f-1164-724e-add9-82aae07ee93f"
   }
 ]
