@@ -3683,5 +3683,117 @@
     "points_channel": 10,
     "started": "2026-11-23",
     "uuid": "0189630f-1164-724e-add9-82aae07ee93f"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Bodystore",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "01896307-a48e-7282-a8f3-2508750f0b14"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Ewii",
+    "points_campaign": 5000,
+    "points_channel": 1000,
+    "started": "2026-11-23",
+    "uuid": "018caabe-91fe-71c5-ae25-f8455fa39c8d"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "ExpressVPN",
+    "points_campaign": 300,
+    "points_channel": 60,
+    "started": "2026-10-31",
+    "uuid": "01a18c1f-d202-7305-88b0-0e4bcb96725c"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Go Dream",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-27",
+    "uuid": "0189630a-f625-7029-9a93-ed9bbdc2d5eb"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "H&M",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "0189630c-ecb3-72e3-85ad-ca8b587c08df"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "HUGO BOSS",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-20",
+    "uuid": "01896310-13a3-7209-99fa-b9b39702de45"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "LEGO",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-10",
+    "uuid": "01896310-5de4-71af-9cfa-190c9eebec97"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Lounge by Zalando",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-25",
+    "uuid": "018abc11-7ec7-73a0-bb3a-428c1b239d7d"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Luxplus",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-25",
+    "uuid": "0189630c-36d2-72c5-b0b0-2659a992a722"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Magasin",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-09",
+    "uuid": "01896310-cff7-730e-a0e8-c319ca656c74"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Miinto",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-26",
+    "uuid": "01896308-a975-7164-aa9c-41b2ec9d89e2"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Onyx Cookware",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-11-27",
+    "uuid": "01a04319-8c3e-70f1-80fb-7c2cdc036ea8"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "Ray-Ban",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-25",
+    "uuid": "0189630e-5109-73dc-8c40-0ed3b9264c9c"
+  },
+  {
+    "ended": "2026-11-30",
+    "name": "SAMSUNG",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-16",
+    "uuid": "018f3367-2401-704c-900c-526d7eecfc51"
   }
 ]
