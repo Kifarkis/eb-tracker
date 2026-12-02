@@ -4711,5 +4711,133 @@
     "points_channel": 10,
     "started": "2026-11-11",
     "uuid": "018abc11-d276-70ea-b149-50ae4e0bd6bb"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "A Retro Tale",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-13",
+    "uuid": "019716f7-b841-708c-94f7-aa0db57db557"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "By Malene Birger",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-18",
+    "uuid": "0198add9-2376-7149-8893-70d89ef702a6"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "CDON.COM",
+    "points_campaign": 200,
+    "points_channel": 40,
+    "started": "2026-11-16",
+    "uuid": "01896307-9887-73f5-9de4-b4d03486a38e"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "COS",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-19",
+    "uuid": "0189630e-0bd3-72c2-a84d-9bc1f40f4a70"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "CS Megastore",
+    "points_campaign": 20,
+    "points_channel": 4,
+    "started": "2026-11-20",
+    "uuid": "0189630e-21d9-70b4-9f7a-92a6704964ac"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "Go Nordic Cruiseline",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-12",
+    "uuid": "019ea65a-1842-727b-9ed2-0e4088e7259b"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "iRobot",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-20",
+    "uuid": "01a13f7b-f1a0-7345-8750-1411c32e7f85"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "Kremmerhuset",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-20",
+    "uuid": "01a1f83b-064e-7df7-9758-4fd5765db269"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "Nespresso",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-12",
+    "uuid": "0199c347-a9d7-725b-9687-0cb0917347ce"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "Norli",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-18",
+    "uuid": "0189630a-a084-73fb-a865-8fda2d897a29"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "Rains",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-17",
+    "uuid": "0189630e-e559-73fb-8554-d9a161d6ff4e"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "Storytel",
+    "points_campaign": 500,
+    "points_channel": 100,
+    "started": "2026-11-11",
+    "uuid": "0189630c-97b2-70fc-b190-002eaed90291"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "Viator",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-18",
+    "uuid": "0189630e-3cfe-7166-9125-0e412743ab2c"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "Vy Buss",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-16",
+    "uuid": "01896311-ed1e-72a2-b624-0b81184ec29e"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "ZOO.no",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "01896312-b5e6-7274-8e4a-7eb11e4ab5a9"
+  },
+  {
+    "ended": "2026-12-02",
+    "name": "Zooplus",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-20",
+    "uuid": "01896311-78a2-734c-aec3-9f2c9fdb7339"
   }
 ]

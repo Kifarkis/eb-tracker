@@ -1,7 +1,7 @@
 {
   "country": "no",
-  "updated": "2026-11-30T23:24:26.753929+00:00",
-  "shop_count": 415,
+  "updated": "2026-12-02T13:53:47.835678+00:00",
+  "shop_count": 416,
   "shops": [
     {
       "uuid": "ac-perchs-thehandel",
@@ -6239,6 +6239,33 @@
       "status": "active"
     },
     {
+      "uuid": "naes-jernverksmuseum-624bd7cf-7eba-4fcb-8ff0-926b8f1fd96f",
+      "name": "Næs Jernverksmuseum",
+      "country": "no",
+      "city": "Nes Verk",
+      "postcode": "4934",
+      "address": "Jacob Aalls vei 10",
+      "lat": 58.6289066,
+      "lng": 8.8529206,
+      "mode": "onsite",
+      "category_id": 3,
+      "points_per_100": 150,
+      "currency": "NOK",
+      "website": "https://useeum.com/sites/da/museums/naes-jernverksmuseum/?discount=sas",
+      "phone": "+47 37 16 05 00",
+      "email": "rasmus@useeum.com",
+      "description": "Buy your tickets at www.useeum.com, add your EuroBonus number during checkout and earn 100 points pr. 100 DKK.<br><br>Discover Norway’s best-preserved historic ironworks, where iron and steel were produced for nearly 300 years. Take a guided tour, learn about traditional ironmaking and see the waterwheel and blast machinery in action. Explore the museum shop, enjoy traditional Norwegian treats in the cosy café, or visit an old iron ore mine on Sundays during the summer.",
+      "cards_accepted": [],
+      "has_fixed_reward": false,
+      "coming_soon": false,
+      "has_campaign": false,
+      "campaign_title": null,
+      "campaign_description": null,
+      "created_at": "2026-12-02 10:50:52",
+      "first_seen": "2026-12-02",
+      "status": "active"
+    },
+    {
       "uuid": "nikita-bergen-lagunen-storsenter-3-etg",
       "name": "Nikita Bergen Lagunen Storsenter 3. etg",
       "country": "no",
@@ -11512,7 +11539,7 @@
       "website": "https://www.sfanytime.com/no/?utm_source=sas_no&utm_campaign=sas_banner_no_2026",
       "phone": "+46 (08) 409 188 00",
       "email": "mattias.lindvall@sfanytime.com",
-      "description": "Movie nights at home just got more rewarding.<br><br>Picture it: the lights are low, the snacks are ready, and you’ve got the perfect film queued up. That’s movie night with SF Anytime, and now it pays off too.<br><br>With SF Anytime, you rent or buy exactly what you’re in the mood for. No subscription and no commitment, just the movies and series you actually want to watch. Catch the latest blockbusters before everyone else, or revisit the favourites you never get tired of.<br><br>And here’s the best part: every rental and purchase earns you EuroBonus points. Your next movie night could bring you one step closer to your next trip.",
+      "description": "CHRISTMAS CALENDAR CAMPAIGN: EARN 200 POINTS PR. 100 KR. BETWEEN DECEMBER 2-20, 2026<br><br>Movie nights at home just got more rewarding.<br><br>Picture it: the lights are low, the snacks are ready, and you’ve got the perfect film queued up. That’s movie night with SF Anytime, and now it pays off too.<br><br>With SF Anytime, you rent or buy exactly what you’re in the mood for. No subscription and no commitment, just the movies and series you actually want to watch. Catch the latest blockbusters before everyone else, or revisit the favourites you never get tired of.<br><br>And here’s the best part: every rental and purchase earns you EuroBonus points. Your next movie night could bring you one step closer to your next trip.",
       "cards_accepted": [
         "MC",
         "VISA"
