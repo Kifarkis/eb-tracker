@@ -5,8 +5,15 @@
 <link rel="self" href="https://eurobonus.chiq.se/feed-no.xml"/>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb"/>
 <id>https://eurobonus.chiq.se/feed-no.xml</id>
-<updated>2026-12-01T00:00:00Z</updated>
+<updated>2026-12-03T00:00:00Z</updated>
 <author><name>eurobonus.chiq.se</name></author>
+<entry>
+<title>CS Megastore: 20 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=0189630e-21d9-70b4-9f7a-92a6704964ac"/>
+<id>tag:eurobonus.chiq.se,2026:no/0189630e-21d9-70b4-9f7a-92a6704964ac/2026-12-03</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>2026-12-03 · slutter 19.12.2026 · ordinært 10 · Beste hittil</summary>
+</entry>
 <entry>
 <title>NordVPN: 300 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=0189630e-2ae5-7184-adab-1a84e70c6254"/>
@@ -277,13 +284,6 @@
 <title>Gullfunn: 50 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=01896312-dd43-7392-aab6-2b384ab082d1"/>
 <id>tag:eurobonus.chiq.se,2026:no/01896312-dd43-7392-aab6-2b384ab082d1/2026-11-23</id>
-<updated>2026-11-23T00:00:00Z</updated>
-<summary>2026-11-23 · avsluttet 2026-11-30</summary>
-</entry>
-<entry>
-<title>Gents: 50 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=0189630d-2220-726e-b99d-9a1e16f855da"/>
-<id>tag:eurobonus.chiq.se,2026:no/0189630d-2220-726e-b99d-9a1e16f855da/2026-11-23</id>
 <updated>2026-11-23T00:00:00Z</updated>
 <summary>2026-11-23 · avsluttet 2026-11-30</summary>
 </entry>
