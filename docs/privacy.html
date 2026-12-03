@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-H1yQL3+5WwkxHqAUI+V9NzNc79TIXiGMQo6Gins31Nw='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -135,11 +136,10 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <p>Inga cookies används.</p>
 
     <h2>Analys</h2>
-    <p>Sidan använder två integritetsvänliga analystjänster för att förstå hur den används och övervaka prestanda. Ingen av dem använder cookies, fingeravtryck eller spårning av enskilda besökare, och ingen kräver samtyckesbanner enligt GDPR.</p>
+    <p>Startsidan använder en integritetsvänlig analystjänst för att förstå hur den används. Den använder inte cookies, fingeravtryck eller spårning av enskilda besökare, och kräver ingen samtyckesbanner enligt GDPR. Övriga sidor (Om, Nytt och den här) mäts inte alls.</p>
 
     <p><strong>GoatCounter</strong> räknar sidvisningar och samlar grundläggande information — land, webbläsare, skärmstorlek och varifrån trafiken kommer (t.ex. sökmotor eller länk från annan sida). IP-adresser används kort för att avgöra land men sparas inte. Mer info: <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">goatcounter.com/help/privacy</a>.</p>
 
-    <p><strong>Cloudflare Web Analytics</strong> mäter laddningstider och prestanda (Core Web Vitals). Tjänsten spårar inte enskilda besökare och lagrar ingen personlig data. Mer info: <a href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noopener">cloudflare.com/web-analytics</a>.</p>
 
     <h2>Serverloggar</h2>
     <p>Sidan ligger på GitHub Pages, som loggar besökares IP-adresser av säkerhetsskäl. Jag har inte tillgång till dessa loggar. Se <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHubs integritetspolicy</a>.</p>
@@ -150,7 +150,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <h2>Extern data</h2>
     <p>Butiks- och produktdatan hämtas automatiskt från EuroBonus publika sidor, en källa per flik. Den hämtningen sker på en server, inte i din webbläsare.</p>
 
-    <p>Bilder på butiker och produkter laddas däremot direkt från SAS servrar när du tittar på sidan. Det betyder att din IP-adress syns för dem, precis som när du besöker vilken webbplats som helst.</p>
+    <p>Butikernas logotyper hämtas också på servern och visas från den här sidan. Bilder på presentkort och produkter i Shoppen laddas däremot direkt från SAS servrar när du tittar på dem. Det betyder att din IP-adress syns för dem, precis som när du besöker vilken webbplats som helst. Det gäller även en ny butiks logotyp under de första timmarna, innan den hunnit hämtas.</p>
 
     <p>Klickar du vidare på en butik, en produkt eller en vägbeskrivning lämnar du den här sidan. Länkarna går till SAS EuroBonus, till butikens egen webbplats eller till Google Maps, och de har alla sina egna integritetspolicyer.</p>
 
@@ -186,11 +186,10 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <p>None.</p>
 
     <h2>Analytics</h2>
-    <p>The site uses two privacy-respecting analytics services to understand how it's being used and to monitor performance. Neither uses cookies, fingerprinting, or tracking of individual visitors, and neither requires a consent banner under GDPR.</p>
+    <p>The start page uses one privacy-respecting analytics service to understand how it's being used. It doesn't use cookies, fingerprinting, or tracking of individual visitors, and doesn't require a consent banner under GDPR. The other pages (About, What's new and this one) are not measured at all.</p>
 
     <p><strong>GoatCounter</strong> counts page visits and collects basic information — country, browser, screen size, and where traffic comes from (e.g. search engines or links from other sites). IP addresses are used briefly to determine country but are not stored. More info: <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">goatcounter.com/help/privacy</a>.</p>
 
-    <p><strong>Cloudflare Web Analytics</strong> measures page load performance (Core Web Vitals). It doesn't track individual visitors and stores no personal data. More info: <a href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noopener">cloudflare.com/web-analytics</a>.</p>
 
     <h2>Server logs</h2>
     <p>The site is hosted on GitHub Pages, which logs visitor IP addresses for security purposes. I don't have access to those logs. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy policy</a>.</p>
@@ -201,7 +200,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <h2>External data</h2>
     <p>Shop and product data is fetched automatically from the EuroBonus public pages, one source per tab. That fetching happens on a server, not in your browser.</p>
 
-    <p>Shop and product images, however, load directly from the SAS servers while you view the page. That means your IP address is visible to them, the same as when you visit any website.</p>
+    <p>Shop logos are fetched on the server too and shown from this site. Gift card and product pictures in the Shop tab, however, load directly from the SAS servers while you view them. That means your IP address is visible to them, the same as when you visit any website. The same goes for a new shop's logo for its first few hours, before it has been fetched.</p>
 
     <p>Clicking through to a shop, a product, or directions takes you off this site. Those links go to SAS EuroBonus, to the merchant's own website, or to Google Maps, and each has its own privacy policy.</p>
 
@@ -309,7 +308,6 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
 
 <script src="news.js" defer></script>
 
-<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c0d97a34f9524bd18f638693155d6704"}'></script>
 
 </body>
 </html>
