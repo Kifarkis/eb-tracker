@@ -5,8 +5,15 @@
 <link rel="self" href="https://eurobonus.chiq.se/feed-se.xml"/>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv"/>
 <id>https://eurobonus.chiq.se/feed-se.xml</id>
-<updated>2026-12-01T00:00:00Z</updated>
+<updated>2026-12-03T00:00:00Z</updated>
 <author><name>eurobonus.chiq.se</name></author>
+<entry>
+<title>Xplora: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=019889d2-742e-7319-a547-5cd24be9ba52"/>
+<id>tag:eurobonus.chiq.se,2026:se/019889d2-742e-7319-a547-5cd24be9ba52/2026-12-03</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>2026-12-03 · slutar 2026-12-31 · ordinarie 25 · Bästa hittills</summary>
+</entry>
 <entry>
 <title>Smarteyes: 500 EB / köp</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=01a23168-8fcd-7122-bb78-a05f0e10c9d1"/>
@@ -277,13 +284,6 @@
 <title>Newport: 50 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=0189630d-4e7a-7014-9943-41d6625a52b9"/>
 <id>tag:eurobonus.chiq.se,2026:se/0189630d-4e7a-7014-9943-41d6625a52b9/2026-11-24</id>
-<updated>2026-11-24T00:00:00Z</updated>
-<summary>2026-11-24 · avslutad 2026-11-30</summary>
-</entry>
-<entry>
-<title>Gripsholm: 75 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=01a20dea-db78-7666-a11f-07ceac02927b"/>
-<id>tag:eurobonus.chiq.se,2026:se/01a20dea-db78-7666-a11f-07ceac02927b/2026-11-24</id>
 <updated>2026-11-24T00:00:00Z</updated>
 <summary>2026-11-24 · avslutad 2026-11-30</summary>
 </entry>
