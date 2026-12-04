@@ -5,8 +5,36 @@
 <link rel="self" href="https://eurobonus.chiq.se/feed-se.xml"/>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv"/>
 <id>https://eurobonus.chiq.se/feed-se.xml</id>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-04T00:00:00Z</updated>
 <author><name>eurobonus.chiq.se</name></author>
+<entry>
+<title>Sportkost.se: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=0189630f-bd89-7053-bb79-aaf56b369a85"/>
+<id>tag:eurobonus.chiq.se,2026:se/0189630f-bd89-7053-bb79-aaf56b369a85/2026-12-04</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<summary>2026-12-04 · slutar 2026-12-31 · ordinarie 25 · Bästa hittills</summary>
+</entry>
+<entry>
+<title>Readly: 500 EB / köp</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=019bc664-90ed-7386-a14b-4ee847a35168"/>
+<id>tag:eurobonus.chiq.se,2026:se/019bc664-90ed-7386-a14b-4ee847a35168/2026-12-04</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<summary>2026-12-04 · slutar 2026-12-31 · ordinarie 250</summary>
+</entry>
+<entry>
+<title>Efva Attling: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=01896308-d3ef-7121-ad09-3d72c77b2715"/>
+<id>tag:eurobonus.chiq.se,2026:se/01896308-d3ef-7121-ad09-3d72c77b2715/2026-12-04</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<summary>2026-12-04 · slutar 2026-12-31 · ordinarie 25</summary>
+</entry>
+<entry>
+<title>Bokus Play: 500 EB / köp</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=0189630d-4b5d-71a3-affd-112b7d1db7d7"/>
+<id>tag:eurobonus.chiq.se,2026:se/0189630d-4b5d-71a3-affd-112b7d1db7d7/2026-12-04</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<summary>2026-12-04 · slutar 2026-12-31 · ordinarie 250 · Bästa hittills</summary>
+</entry>
 <entry>
 <title>Xplora: 50 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=019889d2-742e-7319-a547-5cd24be9ba52"/>
@@ -258,33 +286,5 @@
 <id>tag:eurobonus.chiq.se,2026:se/01a21257-bc58-7f81-b931-c090dccdd54b/2026-11-25</id>
 <updated>2026-11-25T00:00:00Z</updated>
 <summary>2026-11-25 · slutar 2026-12-06 · ordinarie 25</summary>
-</entry>
-<entry>
-<title>Beijer Byggmaterial: 50 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=01896309-f68e-71c7-b004-d82b22e6debb"/>
-<id>tag:eurobonus.chiq.se,2026:se/01896309-f68e-71c7-b004-d82b22e6debb/2026-11-25</id>
-<updated>2026-11-25T00:00:00Z</updated>
-<summary>2026-11-25 · avslutad 2026-11-30</summary>
-</entry>
-<entry>
-<title>Apoteket: 50 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=0189630b-9850-7399-84a6-b1b735256b79"/>
-<id>tag:eurobonus.chiq.se,2026:se/0189630b-9850-7399-84a6-b1b735256b79/2026-11-25</id>
-<updated>2026-11-25T00:00:00Z</updated>
-<summary>2026-11-25 · avslutad 2026-11-30</summary>
-</entry>
-<entry>
-<title>Stiga Sports: 75 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=0189630d-131c-72d8-a05d-bc63e8a266dd"/>
-<id>tag:eurobonus.chiq.se,2026:se/0189630d-131c-72d8-a05d-bc63e8a266dd/2026-11-24</id>
-<updated>2026-11-24T00:00:00Z</updated>
-<summary>2026-11-24 · avslutad 2026-11-30</summary>
-</entry>
-<entry>
-<title>Newport: 50 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=0189630d-4e7a-7014-9943-41d6625a52b9"/>
-<id>tag:eurobonus.chiq.se,2026:se/0189630d-4e7a-7014-9943-41d6625a52b9/2026-11-24</id>
-<updated>2026-11-24T00:00:00Z</updated>
-<summary>2026-11-24 · avslutad 2026-11-30</summary>
 </entry>
 </feed>

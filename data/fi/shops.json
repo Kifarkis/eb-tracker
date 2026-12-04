@@ -436,11 +436,12 @@
     "current_points_channel": 7,
     "description": "<p>At KitchenTime, you can find everything for your kitchen. Our product range includes kitchenware, kitchen equipment and furnishings for the kitchen.</p>",
     "first_seen": "2026-04-24",
+    "gone_since": "2026-12-04",
     "last_seen": "2026-12-04",
     "logo": "https://images.loyaltykey.com/onlineshopping/shops/images/KitchenTime-1689583719.jpg",
     "name": "KitchenTime",
     "slug": "kitchentime",
-    "status": "active",
+    "status": "gone",
     "uuid": "01896309-8d97-726b-baed-35342a0d0149"
   },
   "01896309-9c8d-708e-8df9-bdaffc9bd349": {
