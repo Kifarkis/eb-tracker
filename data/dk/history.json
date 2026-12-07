@@ -3923,5 +3923,85 @@
     "points_channel": 6,
     "started": "2026-11-20",
     "uuid": "01896311-78a2-734c-aec3-9f2c9fdb7339"
+  },
+  {
+    "ended": "2026-12-07",
+    "name": "Agoda",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-30",
+    "uuid": "018e3812-d948-725c-b796-8c3e17bf12d4"
+  },
+  {
+    "ended": "2026-12-07",
+    "name": "Bubliq",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-11-22",
+    "uuid": "01a0f1fd-d198-73ac-b68f-208dfa6c1c08"
+  },
+  {
+    "ended": "2026-12-07",
+    "name": "E-Wheels",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-30",
+    "uuid": "01896310-1e04-7083-b83b-6a19deed1cf1"
+  },
+  {
+    "ended": "2026-12-07",
+    "name": "Farnell",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-30",
+    "uuid": "0189630e-3572-7186-9686-3ccd8ac6130b"
+  },
+  {
+    "ended": "2026-12-07",
+    "name": "GANT",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-23",
+    "uuid": "01896312-beb2-7051-a0a1-ff2121e0dee9"
+  },
+  {
+    "ended": "2026-12-07",
+    "name": "Husqvarna",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-20",
+    "uuid": "019d713b-929f-7136-98ba-83fb547332ef"
+  },
+  {
+    "ended": "2026-12-07",
+    "name": "Oakley",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-30",
+    "uuid": "019d0b3a-53d6-73e2-9bb6-1136e90eaa28"
+  },
+  {
+    "ended": "2026-12-07",
+    "name": "Sif Jakobs",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-11-30",
+    "uuid": "01896311-0958-725c-b6df-4d2efeaf54c9"
+  },
+  {
+    "ended": "2026-12-07",
+    "name": "Skagenfood",
+    "points_campaign": 2000,
+    "points_channel": 400,
+    "started": "2026-11-30",
+    "uuid": "0195c822-fa45-739f-bb70-98d57db79ff0"
+  },
+  {
+    "ended": "2026-12-07",
+    "name": "Tiger of Sweden",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-12",
+    "uuid": "01a1b100-4c8c-7358-8d63-3a43843e3d2c"
   }
 ]
