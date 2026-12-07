@@ -1,6 +1,6 @@
 {
   "country": "se",
-  "updated": "2026-12-06T13:30:28.639707+00:00",
+  "updated": "2026-12-07T15:20:34.001942+00:00",
   "shop_count": 449,
   "shops": [
     {
@@ -1428,10 +1428,10 @@
       "category_id": 2,
       "points_per_100": 10,
       "currency": "SEK",
-      "website": "www.gotadental.se/eurobonus/",
+      "website": "https://gotadental.se/eurobonus/?utm_source=sas_eurobonus&utm_medium=partner&utm_campaign=eb_profil",
       "phone": "+46 (0)31-713 57 84",
       "email": "ali@gotadental.se",
-      "description": "Earn points following the below table when registering your EuroBonus number with Göta Dental prior to payment:<br><br>Between Sep 1 and Oct 31, 2026:<br><br>≥ 50 000 kr → 50 000 bonus points<br>≥ 30 000 kr → 30 000 bonus points<br><br>From Nov 1, 2026:<br><br>≥ 50 000 kr → 30 000 bonus points<br>≥ 30 000 kr → 20 000 bonus points<br><br>Göta Dental is a specialist dental clinic in Gothenburg, offering personalised orthodontic treatments for both adults and children. With specialist expertise and modern technology, the clinic focuses on creating healthy, functional and beautiful smiles.<br><br>Whether you are looking for discreet aligners or traditional braces, Göta Dental provides tailored treatment plans and professional guidance throughout your journey.",
+      "description": "Earn points following the below table when registering your EuroBonus number with Göta Dental prior to payment:<br><br>Between Dec 7, 2026 and Feb 28, 2027:<br><br>≥ 50 000 kr → 50 000 bonus points<br>≥ 30 000 kr → 30 000 bonus points<br><br>From Mar 1, 2027:<br><br>≥ 50 000 kr → 30 000 bonus points<br>≥ 30 000 kr → 20 000 bonus points<br><br>Göta Dental is a specialist dental clinic in Gothenburg, offering personalised orthodontic treatments for both adults and children. With specialist expertise and modern technology, the clinic focuses on creating healthy, functional and beautiful smiles.<br><br>Whether you are looking for discreet aligners or traditional braces, Göta Dental provides tailored treatment plans and professional guidance throughout your journey.",
       "cards_accepted": [],
       "has_fixed_reward": true,
       "coming_soon": false,

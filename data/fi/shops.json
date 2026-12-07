@@ -162,11 +162,12 @@
     "current_points_channel": 21,
     "description": "<p>Lux-Case is an online shop that sells thousands of different protective covers and other accessories for mobile phones. Great variety for everyone, regardless of any mobile phone brand.</p>",
     "first_seen": "2026-04-24",
+    "gone_since": "2026-12-07",
     "last_seen": "2026-12-07",
     "logo": "https://images.loyaltykey.com/onlineshopping/shops/images/Lux-case-1689583632.jpg",
     "name": "Lux-case",
     "slug": "lux-case",
-    "status": "active",
+    "status": "gone",
     "uuid": "01896308-35e5-7100-9665-4122177f0b78"
   },
   "01896308-4458-73c0-af45-951bf23f0479": {
@@ -330,11 +331,12 @@
     "current_points_channel": 18,
     "description": "<div>Waku Organics is a natural cosmetic and organic product import and distribution company. We import only high-quality products.</div>\n\n<div>&nbsp;</div>",
     "first_seen": "2026-04-24",
+    "gone_since": "2026-12-07",
     "last_seen": "2026-12-07",
     "logo": "https://images.loyaltykey.com/onlineshopping/shops/images/Waku_organics-1689583665.jpg",
     "name": "Waku organics",
     "slug": "waku-organics",
-    "status": "active",
+    "status": "gone",
     "uuid": "01896308-bf5c-72ef-8901-fa13c4d9ccfc"
   },
   "01896308-c0dd-71ea-935a-1c552258e655": {
@@ -1282,11 +1284,12 @@
     "current_points_channel": 10,
     "description": "<p>Sail Racing is known for their innovative and technical clothing made for sailing. The&nbsp;clothes are worn by some of the top sailing teams worldwide.</p>",
     "first_seen": "2026-04-24",
+    "gone_since": "2026-12-07",
     "last_seen": "2026-12-07",
     "logo": "https://images.loyaltykey.com/onlineshopping/shops/images/Sail_Racing-1689583977.jpg",
     "name": "Sail Racing",
     "slug": "sail-racing",
-    "status": "active",
+    "status": "gone",
     "uuid": "0189630d-7f2a-726e-829a-087102a2c6d5"
   },
   "0189630e-2ae5-7184-adab-1a84e70c6254": {
