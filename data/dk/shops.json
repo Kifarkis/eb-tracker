@@ -1760,17 +1760,22 @@
     "uuid": "0189630c-56c3-7074-8394-13e45ce5c745"
   },
   "0189630c-5cf0-73e4-8bad-757898565730": {
-    "active_campaign": null,
+    "active_campaign": {
+      "ends_date": "31.12.2026",
+      "points_campaign": 50,
+      "points_channel": 10,
+      "started": "2026-12-08"
+    },
     "all_time_high_date": "2026-04-27",
     "all_time_high_points": 75,
-    "campaign_ends_human": null,
-    "campaign_ends_human_en": null,
+    "campaign_ends_human": "om 3 uger",
+    "campaign_ends_human_en": "in 3 weeks",
     "category_id": 8,
     "commission_type": "variable",
     "currency": "%",
     "current_points": 25,
-    "current_points_campaign": 0,
-    "current_points_channel": 5,
+    "current_points_campaign": 50,
+    "current_points_channel": 10,
     "description": "<div>Oplev Sephoras fantastiske udvalg online - Sephora har alt til din makeup, hudpleje og duft. På Sephora finder du eksklusive mærker som Fenty Beauty by Rihanna, Too Faced, BECCA, Benefit, Sephora Collection og mange flere.<br><br><br></div><h1>Betingelser for denne partner</h1><div>Vær opmærksom på at du kan ikke optjene point i Sephora's fysiske butikker, men kun online via denne side. Du kan ikke optjene point på køb via Sephora app'en.</div>",
     "first_seen": "2026-04-24",
     "last_seen": "2026-12-08",

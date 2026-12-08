@@ -4452,17 +4452,22 @@
     "uuid": "018ce8ef-9005-73b2-9eab-aa62d65c537a"
   },
   "018d5538-6322-73d4-bba1-fead8cf1eb29": {
-    "active_campaign": null,
+    "active_campaign": {
+      "ends_date": "20.12.2026",
+      "points_campaign": 50,
+      "points_channel": 10,
+      "started": "2026-12-08"
+    },
     "all_time_high_date": "2026-09-28",
     "all_time_high_points": 50,
-    "campaign_ends_human": null,
-    "campaign_ends_human_en": null,
+    "campaign_ends_human": "om 1 uke",
+    "campaign_ends_human_en": "in 1 week",
     "category_id": 1,
     "commission_type": "variable",
     "currency": "%",
     "current_points": 25,
-    "current_points_campaign": 0,
-    "current_points_channel": 5,
+    "current_points_campaign": 50,
+    "current_points_channel": 10,
     "description": "<div>Klær for seiling, ski og friluftseventyr siden 1877. Våre klær er utviklet sammen med profesjonelle skiløpere, seilere og fjellførere, slik at du kan ha de riktige klærne for all slags vær og årstider.</div>",
     "first_seen": "2026-04-24",
     "last_seen": "2026-12-08",

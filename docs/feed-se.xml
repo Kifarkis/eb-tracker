@@ -5,8 +5,29 @@
 <link rel="self" href="https://eurobonus.chiq.se/feed-se.xml"/>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv"/>
 <id>https://eurobonus.chiq.se/feed-se.xml</id>
-<updated>2026-12-07T00:00:00Z</updated>
+<updated>2026-12-08T00:00:00Z</updated>
 <author><name>eurobonus.chiq.se</name></author>
+<entry>
+<title>Skidresor: 30 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=0191c679-2675-7288-b0fb-5471171490f8"/>
+<id>tag:eurobonus.chiq.se,2026:se/0191c679-2675-7288-b0fb-5471171490f8/2026-12-08</id>
+<updated>2026-12-08T00:00:00Z</updated>
+<summary>2026-12-08 · slutar 2026-12-31 · ordinarie 15</summary>
+</entry>
+<entry>
+<title>Sephora: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=0189630c-5cf0-73e4-8bad-757898565730"/>
+<id>tag:eurobonus.chiq.se,2026:se/0189630c-5cf0-73e4-8bad-757898565730/2026-12-08</id>
+<updated>2026-12-08T00:00:00Z</updated>
+<summary>2026-12-08 · slutar 2026-12-31 · ordinarie 25</summary>
+</entry>
+<entry>
+<title>Helly Hansen: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=018d5538-6322-73d4-bba1-fead8cf1eb29"/>
+<id>tag:eurobonus.chiq.se,2026:se/018d5538-6322-73d4-bba1-fead8cf1eb29/2026-12-08</id>
+<updated>2026-12-08T00:00:00Z</updated>
+<summary>2026-12-08 · slutar 2026-12-20 · ordinarie 25 · Bästa hittills</summary>
+</entry>
 <entry>
 <title>Watery: 50 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=0189630e-696e-72ee-9f35-c16d8e6c5924"/>
@@ -265,26 +286,5 @@
 <id>tag:eurobonus.chiq.se,2026:se/0189630d-4b5d-71a3-affd-112b7d1db7d7/2026-12-04</id>
 <updated>2026-12-04T00:00:00Z</updated>
 <summary>2026-12-04 · slutar 2026-12-31 · ordinarie 250 · Bästa hittills</summary>
-</entry>
-<entry>
-<title>Xplora: 50 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=019889d2-742e-7319-a547-5cd24be9ba52"/>
-<id>tag:eurobonus.chiq.se,2026:se/019889d2-742e-7319-a547-5cd24be9ba52/2026-12-03</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>2026-12-03 · slutar 2026-12-31 · ordinarie 25 · Bästa hittills</summary>
-</entry>
-<entry>
-<title>Smarteyes: 500 EB / köp</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=01a23168-8fcd-7122-bb78-a05f0e10c9d1"/>
-<id>tag:eurobonus.chiq.se,2026:se/01a23168-8fcd-7122-bb78-a05f0e10c9d1/2026-12-01</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<summary>2026-12-01 · slutar 2026-12-31 · ordinarie 250</summary>
-</entry>
-<entry>
-<title>NordVPN: 300 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=0189630e-2ae5-7184-adab-1a84e70c6254"/>
-<id>tag:eurobonus.chiq.se,2026:se/0189630e-2ae5-7184-adab-1a84e70c6254/2026-12-01</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<summary>2026-12-01 · slutar 2026-12-31 · ordinarie 100 · Bästa hittills</summary>
 </entry>
 </feed>
