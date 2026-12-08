@@ -4935,5 +4935,21 @@
     "points_channel": 10,
     "started": "2026-11-12",
     "uuid": "01a1b100-4c8c-7358-8d63-3a43843e3d2c"
+  },
+  {
+    "ended": "2026-12-08",
+    "name": "Dyson",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-11-30",
+    "uuid": "01896310-bb05-734c-87c7-a0d8eadfe399"
+  },
+  {
+    "ended": "2026-12-08",
+    "name": "Pergolux",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-11-12",
+    "uuid": "01a0b396-bcad-7228-b050-cc49a5084adb"
   }
 ]
