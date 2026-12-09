@@ -3572,7 +3572,7 @@
     "current_points": 25,
     "current_points_campaign": 0,
     "current_points_channel": 5,
-    "description": "<div>Hei og velkommen til AUTODOC! Du er i ferd med å bli en del av et fellesskap med over 21 millioner fornøyde kunder, fra bilentusiaster til profesjonelle mekanikere og folk som rett og slett elsker alt som har med biler å gjøre.<br><br><strong>Vennligst merk</strong>: Du kan ikke tjene poeng når du kjøper dekk.</div>",
+    "description": "<div>Autodoc er en av Europas ledende nettbutikker for bildeler og biltilbehør. Her finner du et stort utvalg av reservedeler, dekk, motorolje, verktøy og bilpleieprodukter til en rekke bilmerker. Det er enkelt å finne riktige deler til både vedlikehold og reparasjon.<br /><br /><br /></div><h1>Vilkår for denne partneren</h1><div>Du kan ikke tjene poeng på dekk.</div>",
     "first_seen": "2026-04-24",
     "last_seen": "2026-12-09",
     "logo": "https://images.loyaltykey.com/onlineshopping/shops/images/X8QAcJQL2m3svKU6BoT9JjogEbUyPgy9Krf2KXMc.jpg",
@@ -6500,11 +6500,12 @@
     "current_points_channel": 5,
     "description": "<div>Etsy er en internasjonal markedsplass som knytter kreative selvstendige selgere sammen med kunder på jakt etter noe unikt. Her finner du originale design, håndlagde produkter, personlige gaver og vintagefunn fra selgere over hele verden. Plattformen gir deg muligheten til å oppdage kreative produkter og støtte små bedrifter og gründere.</div>",
     "first_seen": "2026-11-06",
+    "gone_since": "2026-12-09",
     "last_seen": "2026-12-09",
     "logo": "https://images.loyaltykey.com/onlineshopping/shops/images/NKAbgVmyDxkPPV6MPYV5pV1QrBuhDaSyXyBlG3Sj.png",
     "name": "Etsy",
     "slug": "etsy",
-    "status": "active",
+    "status": "gone",
     "uuid": "01a1b0e6-f166-7385-90d7-fdede72c2d83"
   },
   "01a1b100-4c8c-7358-8d63-3a43843e3d2c": {
