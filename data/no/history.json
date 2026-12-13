@@ -4951,5 +4951,149 @@
     "points_channel": 10,
     "started": "2026-11-12",
     "uuid": "01a0b396-bcad-7228-b050-cc49a5084adb"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Bookbeat",
+    "points_campaign": 500,
+    "points_channel": 100,
+    "started": "2026-12-07",
+    "uuid": "0189630d-af8b-717b-b0cb-1f385bd015f5"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Db Journey",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "01896310-78d4-7290-bebb-ae80a7cd6ef1"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Dustin Bedrift",
+    "points_campaign": 20,
+    "points_channel": 4,
+    "started": "2026-12-07",
+    "uuid": "0189630b-a1fd-7133-b07a-084f91874cd8"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Fortum Strøm",
+    "points_campaign": 4000,
+    "points_channel": 800,
+    "started": "2026-12-07",
+    "uuid": "019e3b10-50e5-7328-907c-a44723c5beb0"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Fyndiq",
+    "points_campaign": 100,
+    "points_channel": 20,
+    "started": "2026-12-07",
+    "uuid": "0189630a-3059-73d7-9526-637d8af50232"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Haglöfs",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "018f1a0b-1749-708d-bbec-9aa03594b3b0"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "KICKS",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "01932f75-1211-7244-b60c-0fe79fd03b46"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Kjell & Company",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-07",
+    "uuid": "0189630d-b8f2-71cc-9d1f-3070ccc4c33a"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "L'Occitane",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-12-07",
+    "uuid": "019600e6-28a1-717b-aa0b-efdf752d8702"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Lampemesteren",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "01896308-b758-703a-8f2a-7d8ab49b690e"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "LEGO",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "01896310-5de4-71af-9cfa-190c9eebec97"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Mytheresa",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-07",
+    "uuid": "019edad6-5e38-7178-ae89-d222ff519417"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Outnorth",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-07",
+    "uuid": "01896307-cb70-7078-96e6-9379b454803c"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Philips Home Appliances",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "01896307-ce95-73ec-b705-8d5a7c4410b2"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Polarn O. Pyret",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "0189630a-4f00-71b4-b13a-6a93082439a9"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Revolution Race",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "019a5e2b-866b-702d-b295-e28101b5ba41"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Sofas & More",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "019acabe-1ceb-72e7-88b5-ef434d15ce09"
+  },
+  {
+    "ended": "2026-12-13",
+    "name": "Watery",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "0189630e-696e-72ee-9f35-c16d8e6c5924"
   }
 ]
