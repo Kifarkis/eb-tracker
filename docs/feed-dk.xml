@@ -5,8 +5,22 @@
 <link rel="self" href="https://eurobonus.chiq.se/feed-dk.xml"/>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da"/>
 <id>https://eurobonus.chiq.se/feed-dk.xml</id>
-<updated>2026-12-14T00:00:00Z</updated>
+<updated>2026-12-15T00:00:00Z</updated>
 <author><name>eurobonus.chiq.se</name></author>
+<entry>
+<title>OBJECT: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=01a27947-a496-7c7e-8615-ed05f821c658"/>
+<id>tag:eurobonus.chiq.se,2026:dk/01a27947-a496-7c7e-8615-ed05f821c658/2026-12-15</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<summary>2026-12-15 · slutter 31.12.2026 · normalt 25</summary>
+</entry>
+<entry>
+<title>H&amp;M Home: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=01a27910-751d-7743-baca-a7f1791925bb"/>
+<id>tag:eurobonus.chiq.se,2026:dk/01a27910-751d-7743-baca-a7f1791925bb/2026-12-15</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<summary>2026-12-15 · slutter 31.12.2026 · normalt 25</summary>
+</entry>
 <entry>
 <title>Stiga Sports: 50 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=0189630d-131c-72d8-a05d-bc63e8a266dd"/>
@@ -270,20 +284,6 @@
 <title>E-Wheels: 30 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=01896310-1e04-7083-b83b-6a19deed1cf1"/>
 <id>tag:eurobonus.chiq.se,2026:dk/01896310-1e04-7083-b83b-6a19deed1cf1/2026-11-30</id>
-<updated>2026-11-30T00:00:00Z</updated>
-<summary>2026-11-30 · afsluttet 2026-12-07</summary>
-</entry>
-<entry>
-<title>Dyson: 30 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=01896310-bb05-734c-87c7-a0d8eadfe399"/>
-<id>tag:eurobonus.chiq.se,2026:dk/01896310-bb05-734c-87c7-a0d8eadfe399/2026-11-30</id>
-<updated>2026-11-30T00:00:00Z</updated>
-<summary>2026-11-30 · afsluttet 2026-12-08</summary>
-</entry>
-<entry>
-<title>Agoda: 30 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=018e3812-d948-725c-b796-8c3e17bf12d4"/>
-<id>tag:eurobonus.chiq.se,2026:dk/018e3812-d948-725c-b796-8c3e17bf12d4/2026-11-30</id>
 <updated>2026-11-30T00:00:00Z</updated>
 <summary>2026-11-30 · afsluttet 2026-12-07</summary>
 </entry>

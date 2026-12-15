@@ -5,8 +5,15 @@
 <link rel="self" href="https://eurobonus.chiq.se/feed-no.xml"/>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb"/>
 <id>https://eurobonus.chiq.se/feed-no.xml</id>
-<updated>2026-12-14T00:00:00Z</updated>
+<updated>2026-12-15T00:00:00Z</updated>
 <author><name>eurobonus.chiq.se</name></author>
+<entry>
+<title>Vakre Vene: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=019be5ba-a3a8-7123-9165-fc4aa24f2604"/>
+<id>tag:eurobonus.chiq.se,2026:no/019be5ba-a3a8-7123-9165-fc4aa24f2604/2026-12-15</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<summary>2026-12-15 · slutter 20.12.2026 · ordinært 25 · Beste hittil</summary>
+</entry>
 <entry>
 <title>Trøndermobil: 3000 EB / kjøp</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=019fdc53-27e8-718c-96ec-7a21ea0cc9f2"/>
@@ -279,12 +286,5 @@
 <id>tag:eurobonus.chiq.se,2026:no/0189630d-af8b-717b-b0cb-1f385bd015f5/2026-12-07</id>
 <updated>2026-12-07T00:00:00Z</updated>
 <summary>2026-12-07 · avsluttet 2026-12-13</summary>
-</entry>
-<entry>
-<title>Aarke: 50 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=01a0d2cd-44b6-70e0-9d09-7fa13f871050"/>
-<id>tag:eurobonus.chiq.se,2026:no/01a0d2cd-44b6-70e0-9d09-7fa13f871050/2026-12-07</id>
-<updated>2026-12-07T00:00:00Z</updated>
-<summary>2026-12-07 · slutter 31.12.2026 · ordinært 25 · Beste hittil</summary>
 </entry>
 </feed>
