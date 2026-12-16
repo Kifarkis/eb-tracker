@@ -5,8 +5,29 @@
 <link rel="self" href="https://eurobonus.chiq.se/feed-dk.xml"/>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da"/>
 <id>https://eurobonus.chiq.se/feed-dk.xml</id>
-<updated>2026-12-15T00:00:00Z</updated>
+<updated>2026-12-16T00:00:00Z</updated>
 <author><name>eurobonus.chiq.se</name></author>
+<entry>
+<title>Puma: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=01896311-6dc5-71e3-913b-755e3e93a3f2"/>
+<id>tag:eurobonus.chiq.se,2026:dk/01896311-6dc5-71e3-913b-755e3e93a3f2/2026-12-16</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>2026-12-16 · slutter 31.12.2026 · normalt 25 · Bedste hidtil</summary>
+</entry>
+<entry>
+<title>Matas: 30 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=019c9982-a557-7050-963f-ed75c89bc565"/>
+<id>tag:eurobonus.chiq.se,2026:dk/019c9982-a557-7050-963f-ed75c89bc565/2026-12-16</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>2026-12-16 · slutter 31.12.2026 · normalt 15</summary>
+</entry>
+<entry>
+<title>Lensway: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=01896307-db4b-7046-b660-cca58f3d53f2"/>
+<id>tag:eurobonus.chiq.se,2026:dk/01896307-db4b-7046-b660-cca58f3d53f2/2026-12-16</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>2026-12-16 · slutter 21.12.2026 · normalt 25</summary>
+</entry>
 <entry>
 <title>OBJECT: 50 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=01a27947-a496-7c7e-8615-ed05f821c658"/>
@@ -250,7 +271,7 @@
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=0189630a-d108-712a-8856-644fdd60eedb"/>
 <id>tag:eurobonus.chiq.se,2026:dk/0189630a-d108-712a-8856-644fdd60eedb/2026-12-01</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<summary>2026-12-01 · slutter 31.12.2026 · normalt 25 · Bedste hidtil</summary>
+<summary>2026-12-01 · slutter 18.12.2026 · normalt 25 · Bedste hidtil</summary>
 </entry>
 <entry>
 <title>Skagenfood: 2000 EB / køb</title>
@@ -263,27 +284,6 @@
 <title>Sif Jakobs: 75 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=01896311-0958-725c-b6df-4d2efeaf54c9"/>
 <id>tag:eurobonus.chiq.se,2026:dk/01896311-0958-725c-b6df-4d2efeaf54c9/2026-11-30</id>
-<updated>2026-11-30T00:00:00Z</updated>
-<summary>2026-11-30 · afsluttet 2026-12-07</summary>
-</entry>
-<entry>
-<title>Oakley: 50 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=019d0b3a-53d6-73e2-9bb6-1136e90eaa28"/>
-<id>tag:eurobonus.chiq.se,2026:dk/019d0b3a-53d6-73e2-9bb6-1136e90eaa28/2026-11-30</id>
-<updated>2026-11-30T00:00:00Z</updated>
-<summary>2026-11-30 · afsluttet 2026-12-07</summary>
-</entry>
-<entry>
-<title>Farnell: 30 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=0189630e-3572-7186-9686-3ccd8ac6130b"/>
-<id>tag:eurobonus.chiq.se,2026:dk/0189630e-3572-7186-9686-3ccd8ac6130b/2026-11-30</id>
-<updated>2026-11-30T00:00:00Z</updated>
-<summary>2026-11-30 · afsluttet 2026-12-07</summary>
-</entry>
-<entry>
-<title>E-Wheels: 30 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=01896310-1e04-7083-b83b-6a19deed1cf1"/>
-<id>tag:eurobonus.chiq.se,2026:dk/01896310-1e04-7083-b83b-6a19deed1cf1/2026-11-30</id>
 <updated>2026-11-30T00:00:00Z</updated>
 <summary>2026-11-30 · afsluttet 2026-12-07</summary>
 </entry>

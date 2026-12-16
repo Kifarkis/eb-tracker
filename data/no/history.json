@@ -5095,5 +5095,13 @@
     "points_channel": 10,
     "started": "2026-12-07",
     "uuid": "0189630e-696e-72ee-9f35-c16d8e6c5924"
+  },
+  {
+    "ended": "2026-12-16",
+    "name": "Trøndermobil",
+    "points_campaign": 3000,
+    "points_channel": 600,
+    "started": "2026-12-14",
+    "uuid": "019fdc53-27e8-718c-96ec-7a21ea0cc9f2"
   }
 ]

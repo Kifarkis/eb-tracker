@@ -5,8 +5,29 @@
 <link rel="self" href="https://eurobonus.chiq.se/feed-no.xml"/>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb"/>
 <id>https://eurobonus.chiq.se/feed-no.xml</id>
-<updated>2026-12-15T00:00:00Z</updated>
+<updated>2026-12-16T00:00:00Z</updated>
 <author><name>eurobonus.chiq.se</name></author>
+<entry>
+<title>Puma: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=01896311-6dc5-71e3-913b-755e3e93a3f2"/>
+<id>tag:eurobonus.chiq.se,2026:no/01896311-6dc5-71e3-913b-755e3e93a3f2/2026-12-16</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>2026-12-16 · slutter 31.12.2026 · ordinært 25 · Beste hittil</summary>
+</entry>
+<entry>
+<title>Lensway: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=01896307-db4b-7046-b660-cca58f3d53f2"/>
+<id>tag:eurobonus.chiq.se,2026:no/01896307-db4b-7046-b660-cca58f3d53f2/2026-12-16</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>2026-12-16 · slutter 21.12.2026 · ordinært 25</summary>
+</entry>
+<entry>
+<title>Ishavskraft strøm: 4000 EB / kjøp</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=01896311-52f1-73e7-808c-3b4e7aea9371"/>
+<id>tag:eurobonus.chiq.se,2026:no/01896311-52f1-73e7-808c-3b4e7aea9371/2026-12-16</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>2026-12-16 · slutter 20.12.2026 · ordinært 2000</summary>
+</entry>
 <entry>
 <title>Vakre Vene: 50 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=019be5ba-a3a8-7123-9165-fc4aa24f2604"/>
@@ -19,7 +40,7 @@
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=019fdc53-27e8-718c-96ec-7a21ea0cc9f2"/>
 <id>tag:eurobonus.chiq.se,2026:no/019fdc53-27e8-718c-96ec-7a21ea0cc9f2/2026-12-14</id>
 <updated>2026-12-14T00:00:00Z</updated>
-<summary>2026-12-14 · slutter 20.12.2026 · ordinært 2000</summary>
+<summary>2026-12-14 · avsluttet 2026-12-16</summary>
 </entry>
 <entry>
 <title>Storytel: 500 EB / kjøp</title>
@@ -263,27 +284,6 @@
 <title>Fortum Strøm: 4000 EB / kjøp</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=019e3b10-50e5-7328-907c-a44723c5beb0"/>
 <id>tag:eurobonus.chiq.se,2026:no/019e3b10-50e5-7328-907c-a44723c5beb0/2026-12-07</id>
-<updated>2026-12-07T00:00:00Z</updated>
-<summary>2026-12-07 · avsluttet 2026-12-13</summary>
-</entry>
-<entry>
-<title>Dustin Bedrift: 20 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=0189630b-a1fd-7133-b07a-084f91874cd8"/>
-<id>tag:eurobonus.chiq.se,2026:no/0189630b-a1fd-7133-b07a-084f91874cd8/2026-12-07</id>
-<updated>2026-12-07T00:00:00Z</updated>
-<summary>2026-12-07 · avsluttet 2026-12-13</summary>
-</entry>
-<entry>
-<title>Db Journey: 50 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=01896310-78d4-7290-bebb-ae80a7cd6ef1"/>
-<id>tag:eurobonus.chiq.se,2026:no/01896310-78d4-7290-bebb-ae80a7cd6ef1/2026-12-07</id>
-<updated>2026-12-07T00:00:00Z</updated>
-<summary>2026-12-07 · avsluttet 2026-12-13</summary>
-</entry>
-<entry>
-<title>Bookbeat: 500 EB / kjøp</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=NO&amp;l=nb&amp;s=0189630d-af8b-717b-b0cb-1f385bd015f5"/>
-<id>tag:eurobonus.chiq.se,2026:no/0189630d-af8b-717b-b0cb-1f385bd015f5/2026-12-07</id>
 <updated>2026-12-07T00:00:00Z</updated>
 <summary>2026-12-07 · avsluttet 2026-12-13</summary>
 </entry>
