@@ -5,8 +5,15 @@
 <link rel="self" href="https://eurobonus.chiq.se/feed-se.xml"/>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv"/>
 <id>https://eurobonus.chiq.se/feed-se.xml</id>
-<updated>2026-12-16T00:00:00Z</updated>
+<updated>2026-12-17T00:00:00Z</updated>
 <author><name>eurobonus.chiq.se</name></author>
+<entry>
+<title>Otto Suenson: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=01a061f3-cf1c-72ff-b6a6-d838f5ed65ed"/>
+<id>tag:eurobonus.chiq.se,2026:se/01a061f3-cf1c-72ff-b6a6-d838f5ed65ed/2026-12-17</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<summary>2026-12-17 · slutar 2026-12-31 · ordinarie 25 · Bästa hittills</summary>
+</entry>
 <entry>
 <title>Puma: 50 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=01896311-6dc5-71e3-913b-755e3e93a3f2"/>
@@ -277,13 +284,6 @@
 <title>Repeats: 75 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=01a0c33c-1dff-7304-9155-5b575df8fc46"/>
 <id>tag:eurobonus.chiq.se,2026:se/01a0c33c-1dff-7304-9155-5b575df8fc46/2026-12-07</id>
-<updated>2026-12-07T00:00:00Z</updated>
-<summary>2026-12-07 · avslutad 2026-12-13</summary>
-</entry>
-<entry>
-<title>Philips Home Appliances: 50 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=SE&amp;l=sv&amp;s=01896307-ce95-73ec-b705-8d5a7c4410b2"/>
-<id>tag:eurobonus.chiq.se,2026:se/01896307-ce95-73ec-b705-8d5a7c4410b2/2026-12-07</id>
 <updated>2026-12-07T00:00:00Z</updated>
 <summary>2026-12-07 · avslutad 2026-12-13</summary>
 </entry>
