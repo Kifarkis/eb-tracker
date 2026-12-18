@@ -4107,5 +4107,13 @@
     "points_channel": 10,
     "started": "2026-12-07",
     "uuid": "0189630e-696e-72ee-9f35-c16d8e6c5924"
+  },
+  {
+    "ended": "2026-12-18",
+    "name": "HUGO BOSS",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-11",
+    "uuid": "01896310-13a3-7209-99fa-b9b39702de45"
   }
 ]
