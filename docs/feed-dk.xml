@@ -5,8 +5,15 @@
 <link rel="self" href="https://eurobonus.chiq.se/feed-dk.xml"/>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da"/>
 <id>https://eurobonus.chiq.se/feed-dk.xml</id>
-<updated>2026-12-17T00:00:00Z</updated>
+<updated>2026-12-18T00:00:00Z</updated>
 <author><name>eurobonus.chiq.se</name></author>
+<entry>
+<title>Home-Tex: 50 EB / 100 kr</title>
+<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=0189630f-3ad3-72cf-9292-513db790fab6"/>
+<id>tag:eurobonus.chiq.se,2026:dk/0189630f-3ad3-72cf-9292-513db790fab6/2026-12-18</id>
+<updated>2026-12-18T00:00:00Z</updated>
+<summary>2026-12-18 · slutter 20.12.2026 · normalt 25</summary>
+</entry>
 <entry>
 <title>Sif Jakobs: 100 EB / 100 kr</title>
 <link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=01896311-0958-725c-b6df-4d2efeaf54c9"/>
@@ -279,12 +286,5 @@
 <id>tag:eurobonus.chiq.se,2026:dk/01a0d2cd-44b6-70e0-9d09-7fa13f871050/2026-12-07</id>
 <updated>2026-12-07T00:00:00Z</updated>
 <summary>2026-12-07 · slutter 31.12.2026 · normalt 25 · Bedste hidtil</summary>
-</entry>
-<entry>
-<title>NordVPN: 300 EB / 100 kr</title>
-<link rel="alternate" href="https://eurobonus.chiq.se/?c=DK&amp;l=da&amp;s=0189630e-2ae5-7184-adab-1a84e70c6254"/>
-<id>tag:eurobonus.chiq.se,2026:dk/0189630e-2ae5-7184-adab-1a84e70c6254/2026-12-01</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<summary>2026-12-01 · slutter 31.12.2026 · normalt 100 · Bedste hidtil</summary>
 </entry>
 </feed>
