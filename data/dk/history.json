@@ -4115,5 +4115,133 @@
     "points_channel": 10,
     "started": "2026-12-11",
     "uuid": "01896310-13a3-7209-99fa-b9b39702de45"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Acer",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-13",
+    "uuid": "01896310-f77f-72c9-9b07-830ad79ad27f"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Adidas",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-14",
+    "uuid": "0189630e-5d7e-709b-a148-a7237fda75ee"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Björn Borg",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-14",
+    "uuid": "01896308-503c-73a5-9ec8-382fd13dc580"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Dyson",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-14",
+    "uuid": "01896310-bb05-734c-87c7-a0d8eadfe399"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Home-Tex",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-18",
+    "uuid": "0189630f-3ad3-72cf-9292-513db790fab6"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Homeroom",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-14",
+    "uuid": "0189630c-993e-7061-bb1a-d41d2272a9bf"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "InkClub",
+    "points_campaign": 100,
+    "points_channel": 20,
+    "started": "2026-12-14",
+    "uuid": "01896308-9acc-7096-9b2a-e74389673a4b"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Interflora",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "0189630a-26b4-72dd-ac2d-920f3deae927"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Lié Studio",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "01a1d035-3d43-700f-984b-7663abe1c67e"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Newport",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-14",
+    "uuid": "0189630d-4e7a-7014-9943-41d6625a52b9"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "OiSTER",
+    "points_campaign": 3000,
+    "points_channel": 600,
+    "started": "2026-11-20",
+    "uuid": "0189630b-8de2-7172-adb7-a5eb4bfb4aac"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "SAMSUNG",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-13",
+    "uuid": "018f3367-2401-704c-900c-526d7eecfc51"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Selected",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "01a13f61-6ad4-72e9-ac4e-524ced9b934a"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Shark Ninja",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-14",
+    "uuid": "019e4465-abe2-7069-a495-477ebb1168ba"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Stiga Sports",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-14",
+    "uuid": "0189630d-131c-72d8-a05d-bc63e8a266dd"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "Under Armour",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-11",
+    "uuid": "0189630a-c0fe-73f3-8174-eaf25c05c750"
   }
 ]
