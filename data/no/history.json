@@ -5103,5 +5103,13 @@
     "points_channel": 600,
     "started": "2026-12-14",
     "uuid": "019fdc53-27e8-718c-96ec-7a21ea0cc9f2"
+  },
+  {
+    "ended": "2026-12-20",
+    "name": "CS Megastore",
+    "points_campaign": 20,
+    "points_channel": 4,
+    "started": "2026-12-03",
+    "uuid": "0189630e-21d9-70b4-9f7a-92a6704964ac"
   }
 ]
