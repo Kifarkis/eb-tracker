@@ -6631,17 +6631,22 @@
     "uuid": "019d0b3a-53d6-73e2-9bb6-1136e90eaa28"
   },
   "019d713b-929f-7136-98ba-83fb547332ef": {
-    "active_campaign": null,
+    "active_campaign": {
+      "ends_date": "31.12.2026",
+      "points_campaign": 50,
+      "points_channel": 10,
+      "started": "2026-12-22"
+    },
     "all_time_high_date": "2026-04-24",
     "all_time_high_points": 50,
-    "campaign_ends_human": null,
-    "campaign_ends_human_en": null,
+    "campaign_ends_human": "om 1 uge",
+    "campaign_ends_human_en": "in 1 week",
     "category_id": 6,
     "commission_type": "variable",
     "currency": "%",
     "current_points": 25,
-    "current_points_campaign": 0,
-    "current_points_channel": 5,
+    "current_points_campaign": 50,
+    "current_points_channel": 10,
     "description": "<div>Opdag aktuelle tilbud fra Husqvarna til sæsonens haveprojekter. I vores sortiment finder du verdensførende robotplæneklippere, motorsave i høj kvalitet, effektive sneslynger og meget mere. Husqvarnas innovative og pålidelige løsninger gør havearbejdet nemmere året rundt.</div>",
     "first_seen": "2026-04-24",
     "last_seen": "2026-12-22",
