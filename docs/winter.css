@@ -1,0 +1,40 @@
+.w-sky, .w-snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.w-sky { z-index: -1; overflow: hidden; }
+.w-snow { z-index: 90; }
+.w-aurora { position: absolute; left: -20%; right: -20%; top: -10%; height: 62%; opacity: 0.55; }
+.w-aurora i { position: absolute; inset: 0; transform-origin: 50% 0; animation: w-sway 17s ease-in-out infinite alternate; }
+.w-aurora i:nth-child(1) { background: linear-gradient(100deg, transparent 5%, rgba(45,255,179,.75) 24%, transparent 43%, transparent 44%, rgba(41,211,255,.7) 62%, transparent 82%); }
+.w-aurora i:nth-child(2) { background: linear-gradient(80deg, transparent 20%, rgba(154,107,255,.8) 42%, transparent 60%, rgba(58,255,195,.6) 78%, transparent 97%); animation-duration: 23s; animation-direction: alternate-reverse; }
+.w-aurora { -webkit-mask-image: linear-gradient(#000 20%, transparent); mask-image: linear-gradient(#000 20%, transparent); }
+@keyframes w-sway { from { transform: translateX(-9%) skewX(-14deg) scaleY(0.9); } to { transform: translateX(9%) skewX(12deg) scaleY(1.12); } }
+.w-land { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 34vh; min-height: 190px; }
+.w-plane { position: absolute; top: 15%; left: 0; width: 190px; animation: w-fly 26s linear infinite; }
+@keyframes w-fly { 0% { transform: translate(-220px, 60px) rotate(-4deg); } 55%, 100% { transform: translate(calc(100vw + 60px), -40px) rotate(-4deg); } }
+
+html[data-theme="winter"] .sas-card, html[data-theme="winter"] .give, html[data-theme="winter"] .box { position: relative; overflow: visible; }
+html[data-theme="winter"] .sas-card::before, html[data-theme="winter"] .give::before, html[data-theme="winter"] .box::before {
+  content: ''; position: absolute; left: -4px; right: -4px; top: -12px; height: 30px; pointer-events: none; z-index: 1;
+  background: var(--w-cap) 0 0 / 300px 30px repeat-x; border-radius: 16px 16px 8px 8px;
+}
+html[data-theme="winter"] .sas-card:nth-child(3n+2)::before, html[data-theme="winter"] .give + .give::before, html[data-theme="winter"] .box:nth-child(even)::before { background-position: -80px 0; }
+html[data-theme="winter"] .sas-card:nth-child(3n)::before { background-position: -150px 0; }
+html[data-theme="winter"] .sas-grid { row-gap: 26px; padding-top: 14px; }
+html[data-theme="winter"] .sas-sticky-wrap { background: rgba(6, 20, 45, 0.82); backdrop-filter: blur(10px); z-index: 50; }
+@media (max-width: 640px) { html[data-theme="winter"] .sas-sticky-wrap { position: relative; } }
+html[data-theme="winter"] .sas-sticky-wrap::after {
+  content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 34px; pointer-events: none; background: var(--w-ice) 0 0 / 360px 34px repeat-x;
+}
+html[data-theme="winter"] .sas-title span { color: #fff; text-shadow: 0 0 18px rgba(143, 227, 255, 0.55); }
+html[data-theme="winter"] .sas-tab-btn.active, html[data-theme="winter"] .give-btn, html[data-theme="winter"] .sas-modal-primary, html[data-theme="winter"] .sas-mail-row button, html[data-theme="winter"] .sas-filter-count { color: #06224a; }
+html[data-theme="winter"] .sas-eyebrow { padding-top: 5px; }
+html[data-theme="winter"] .sas-mark { overflow: visible; }
+html[data-theme="winter"] .sas-menu-panel, html[data-theme="winter"] .sas-modal, html[data-theme="winter"] .sas-modal-footer, html[data-theme="winter"] .sas-to-top, html[data-theme="winter"] select option { background: #10305c; }
+html[data-theme="winter"] .sas-jumper { margin-top: 24px; }
+html[data-theme="winter"] .sas-footer { padding: 16px 20px; border: 0; border-radius: 14px; background: rgba(6, 20, 45, 0.86); }
+html[data-theme="winter"] body { padding-bottom: 84px; }
+.w-storm { position: fixed; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 95; display: inline-flex; align-items: center; gap: 8px; padding: 11px 17px; border: 0.5px solid rgba(255,255,255,.6); border-radius: 999px; background: #eaf7ff; color: #0b2a55; font: 500 14px/1 inherit; font-family: inherit; cursor: pointer; box-shadow: 0 6px 22px rgba(0, 10, 40, 0.45); }
+html.w-shake .sas-card, html.w-shake .give, html.w-shake .box { animation: w-shiver 0.16s linear infinite; }
+html.w-shake .sas-card:nth-child(even) { animation-delay: -0.07s; }
+@keyframes w-shiver { 0%, 100% { transform: translate(0) rotate(0); } 25% { transform: translate(-1.5px, 1px) rotate(-0.35deg); } 75% { transform: translate(1.5px, -1px) rotate(0.35deg); } }
+
+@media (prefers-reduced-motion: reduce) { .w-aurora i, html.w-shake .sas-card, html.w-shake .give, html.w-shake .box { animation: none; } .w-plane, html[data-theme="winter"] .w-storm { display: none; } }

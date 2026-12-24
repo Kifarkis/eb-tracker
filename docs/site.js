@@ -1,12 +1,12 @@
 (function () {
   var TEXT = {
-    sv: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mörkt', light: 'Ljust',
+    sv: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mörkt', light: 'Ljust', winter: 'Vinter',
           home: 'Startsidan', support: 'Stöd sidan', about: 'Om sidan', privacy: 'Integritet', rss: 'RSS-flöde' },
-    en: { menu: 'Menu', country: 'Country', language: 'Language', theme: 'Appearance', dark: 'Dark', light: 'Light',
+    en: { menu: 'Menu', country: 'Country', language: 'Language', theme: 'Appearance', dark: 'Dark', light: 'Light', winter: 'Winter',
           home: 'Start page', support: 'Support the site', about: 'About', privacy: 'Privacy', rss: 'RSS feed' },
-    da: { menu: 'Menu', country: 'Land', language: 'Sprog', theme: 'Udseende', dark: 'Mørkt', light: 'Lyst',
+    da: { menu: 'Menu', country: 'Land', language: 'Sprog', theme: 'Udseende', dark: 'Mørkt', light: 'Lyst', winter: 'Vinter',
           home: 'Forside', support: 'Støt siden', about: 'Om siden', privacy: 'Privatliv', rss: 'RSS-feed' },
-    nb: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mørkt', light: 'Lyst',
+    nb: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mørkt', light: 'Lyst', winter: 'Vinter',
           home: 'Forsiden', support: 'Støtt siden', about: 'Om siden', privacy: 'Personvern', rss: 'RSS-feed' }
   };
   var LANGUAGES = { sv: 'Svenska', en: 'English', da: 'Dansk', nb: 'Norsk' };
@@ -18,10 +18,28 @@
   function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
   function save(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
 
-  function isDark() {
-    var theme = root.getAttribute('data-theme');
-    if (theme === 'dark' || theme === 'light') return theme === 'dark';
-    return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  function theme() {
+    var t = root.getAttribute('data-theme');
+    if (t === 'dark' || t === 'light' || t === 'winter') return t;
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+
+  function snow() {
+    if (document.querySelector('script[src="winter.js"]')) return;
+    var css = document.createElement('link'), js = document.createElement('script');
+    css.rel = 'stylesheet';
+    css.href = 'winter.css';
+    js.src = 'winter.js';
+    document.head.appendChild(css);
+    document.head.appendChild(js);
+  }
+  function season() {
+    if (theme() === 'winter') { snow(); return; }
+    var now = new Date(), month = now.getMonth(), own = document.referrer.indexOf(window.location.origin + '/') === 0;
+    var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (own || calm || !(month === 11 || (month === 0 && now.getDate() <= 6))) return;
+    window.sasCalmSnow = true;
+    if (document.readyState === 'complete') snow(); else window.addEventListener('load', snow);
   }
 
   function textPage() {
@@ -113,11 +131,12 @@
       panel.appendChild(group(x.language, page.languages().map(function (l) { return [l, LANGUAGES[l] || l]; }), page.lang(),
         function (l) { close(true); if (l !== page.lang()) page.setLang(l); label(); }));
     }
-    panel.appendChild(group(x.theme, [['dark', x.dark], ['light', x.light]], isDark() ? 'dark' : 'light', function (theme) {
-      root.setAttribute('data-theme', theme);
-      save('sas-theme', theme);
+    panel.appendChild(group(x.theme, [['dark', x.dark], ['light', x.light], ['winter', x.winter]], theme(), function (t) {
+      root.setAttribute('data-theme', t);
+      save('sas-theme', t);
+      if (t === 'winter') snow();
       fill();
-      panel.querySelector('[data-value="' + theme + '"]').focus();
+      panel.querySelector('[data-value="' + t + '"]').focus();
     }));
     var links = document.createElement('div');
     var here = window.location.pathname.split('/').pop();
@@ -157,6 +176,7 @@
   var page = window.sasMenu || textPage();
   page.label = label;
   label();
+  season();
   btn.addEventListener('click', function () { if (panel && !panel.hidden) close(); else open(); });
   document.addEventListener('click', function (e) {
     if (!panel || panel.hidden || box.contains(e.target)) return;

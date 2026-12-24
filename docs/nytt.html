@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2JIXhwoiZLWd9DU3xXsUUDY/pE24Ksaapy/WPbtqPqM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Bm2fSwFU+/L6pEiLFeYgH7+YtfNH59k7WlB+NTYgjW4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -23,7 +23,7 @@
 (function () {
   try {
     var theme = localStorage.getItem('sas-theme');
-    if (theme === 'dark' || theme === 'light') document.documentElement.setAttribute('data-theme', theme);
+    if (theme === 'dark' || theme === 'light' || theme === 'winter') document.documentElement.setAttribute('data-theme', theme);
   } catch (e) {}
 })();
 </script>
@@ -48,6 +48,15 @@ html[data-theme="dark"] {
     --accent: #6ea8ff;
   }
 }
+:root[data-theme="winter"] {
+  color-scheme: dark;
+  --bg: #071630; --surface: rgba(18, 42, 80, 0.88);
+  --border: rgba(180, 220, 255, 0.16); --border-strong: rgba(190, 226, 255, 0.34);
+  --text: #f1f8ff; --text-muted: #bfd5ee; --text-faint: #9dbada;
+  --accent: #8fe3ff; --accent-bg: rgba(143, 227, 255, 0.16); --warn: #ffc48a;
+  --shadow-sticky: 0 10px 30px rgba(0, 8, 30, 0.45);
+}
+html[data-theme="winter"] body { background: linear-gradient(#050e22, #0a2147 55%, #143a6b) fixed; }
 * { box-sizing: border-box; }
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
@@ -114,6 +123,7 @@ a:hover { text-decoration: underline; }
   .sas-title { font-size: 17px; }
 }
 </style>
+<link rel="stylesheet" href="pages.css">
 </head>
 <body>
 
@@ -129,143 +139,171 @@ a:hover { text-decoration: underline; }
 
 <div class="article-container" id="news-page">
   <article id="sv">
-    <h1>Vad är nytt</h1>
+    <div class="hero">
+      <span class="hero-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2zM19 16v5M21.500 18.500h-5"/></svg></span>
+      <h1>Vad är nytt</h1>
+      <p>Nya funktioner på sidan, de senaste först.</p>
+    </div>
 
-    <p>Nya funktioner på sidan, de senaste först.</p>
-
-    <h2>24 december 2026</h2>
-    <ul class="news-list">
-      <li><strong>Ny meny:</strong> land, språk, mörkt eller ljust, Om sidan och Integritet finns nu bakom menyknappen uppe till höger, på alla sidor.</li>
-      <li><strong>Sidan minns ditt land:</strong> du behöver inte välja land och språk varje gång. Är din webbläsare på danska, norska eller finska börjar du i rätt land direkt.</li>
-      <li><strong>Mörkt läge följer din enhet:</strong> är telefonen eller datorn i mörkt läge blir startsidan också mörk från början. Har du valt själv gäller ditt val.</li>
-      <li><strong>Till toppen:</strong> i telefonen finns en knapp som tar dig tillbaka upp när du har rullat en bit.</li>
-      <li><strong>Stöd sidan:</strong> vill du bidra till arbetet med sidan kan du göra det med PayPal, kort eller Swish. Det är helt frivilligt och allt på sidan är gratis som förut.</li>
-      <li><strong>Rätt lands butik:</strong> knappen till SAS öppnar nu butiken i det land och på det språk du har valt. Tidigare öppnades alltid den svenska sidan, så butiker som bara finns i Danmark, Norge eller Finland ledde till startsidan.</li>
-      <li><strong>Rätt poäng i Finland:</strong> i Finland får du poäng per 10 euro, inte per 100. Nu står det rätt på sidan och i notiserna, och räknaren visar rätt. Sedan den 3 december har den visat en tiondel av de riktiga poängen för finska butiker.</li>
-      <li><strong>Nya ställen i butik:</strong> ställen som tillkommit de senaste 60 dagarna är märkta ”Nytt” och har ett eget filter.</li>
-      <li><strong>Bara riktiga kampanjer i butik:</strong> ren reklam och tävlingar utan extra poäng märks inte längre som kampanjer.</li>
-      <li><strong>Vad poängen är värda i Shoppen:</strong> överst står vad 1 000 poäng räcker till. Det är nästan samma för alla produkter. Presentkort där poäng och pris gäller olika belopp räknas inte med när du sorterar på värde.</li>
-    </ul>
-
-    <h2>23 december 2026</h2>
-    <ul class="news-list">
-      <li><strong>Uppdateras varannan timme på riktigt:</strong> många schemalagda uppdateringar blev aldrig av, ibland under ett halvt dygn. Nu ser sidan själv till att de körs, så nya kampanjer och bevakningsnotiser kommer fram inom ett par timmar.</li>
-      <li><strong>Se hur färsk datan är:</strong> överst står till exempel ”uppdaterad för 40 minuter sedan”, och en varning om datan är äldre än den borde vara.</li>
-      <li><strong>Veckobrevet direkt:</strong> när du bekräftar din mejladress kan du med ett klick också få veckans bästa kampanjer på måndagar.</li>
-      <li><strong>Tydligare notiser:</strong> när en kampanj förlängs på samma nivå står det ”Kampanjen fortsätter” i stället för ”Ny kampanj”.</li>
-      <li><strong>Logotyperna är tillbaka:</strong> sedan början av december hämtades de flesta från SAS servrar igen. Nu visas de från sidan själv, som det är tänkt.</li>
-    </ul>
-
-    <h2>3 december 2026</h2>
-    <ul class="news-list">
-      <li><strong>Räkna ut poäng:</strong> skriv ett belopp i butiksrutan och se ungefär hur många EB- och nivåpoäng köpet ger med dagens nivå.</li>
-      <li><strong>Kampanjgraf:</strong> butiksrutan visar det senaste årets kampanjer som staplar, mot butikens vanliga nivå.</li>
-      <li><strong>Påminnelse dagen innan:</strong> bevakar du en butik får du en notis eller ett mejl dagen innan kampanjen slutar.</li>
-      <li><strong>Ändra dina bevakningar:</strong> varje mejl har en länk där du ser dina butiker, ändrar lägstanivån eller tar bort butiker.</li>
-      <li><strong>Veckomejl, om du vill:</strong> på måndagar veckans fem bästa kampanjer och hur det ser ut hos dina bevakade butiker. Slå på det via länken i mejlet.</li>
-      <li><strong>Förhandsbild</strong> när du delar en länk till sidan.</li>
-      <li><strong>Snabbare sida:</strong> den laddar bara landet och fliken du tittar på – ungefär en femtedel så mycket som förut – och butikernas logotyper visas från sidan själv.</li>
-      <li><strong>Sök som förlåter:</strong> ”ahlens” hittar Åhléns och ”bodystore” hittar Body Store. Accenter, å/ä/ö och mellanslag spelar ingen roll.</li>
-      <li><strong>Se hur bra en kampanj är:</strong> kortet visar hur mycket kampanjen lägger till, t.ex. +100 % när poängen dubblas, och listan kan sorteras på störst kampanjökning.</li>
-      <li><strong>Lättare att läsa i mobilen:</strong> den minsta texten är något större.</li>
-      <li><strong>Säkrare:</strong> sidan tillåter bara sina egna skript, och mejlsidorna skyddas bättre.</li>
-    </ul>
-
-    <h2>3 november 2026</h2>
-    <ul class="news-list">
-      <li><strong>Ny logotyp:</strong> ett belöningsmärke med ett flygplan, även som ikon i webbläsarfliken och på hemskärmen.</li>
-      <li><strong>Snyggare mejl:</strong> bekräftelse- och bevakningsmejlen har fått logotyp och tydliga knappar som fungerar i alla vanliga mejlprogram.</li>
-    </ul>
-
-    <h2>28 oktober 2026</h2>
-    <ul class="news-list">
-      <li><strong>Bevaka butiker:</strong> få en notis i webbläsaren eller ett mejl när en butik får en ny eller höjd kampanj. Välj en lägstanivå, t.ex. ”bara från 75 EB”.</li>
-      <li><strong>Bevaka pris i Shoppen:</strong> få besked när poängpriset på ett presentkort sjunker.</li>
-      <li><strong>Bästa hittills:</strong> märkning på kampanjer som är lika bra som eller bättre än butikens bästa sedan vi började följa den.</li>
-      <li><strong>Kampanjhistorik i butiksrutan:</strong> bästa nivå, tidigare kampanjer och hur länge sedan senaste kampanjen.</li>
-      <li><strong>Favoriter:</strong> stjärnmärk butiker och filtrera på dem.</li>
-      <li><strong>Dela:</strong> länk direkt till en butik.</li>
-      <li><strong>Bäst värde per poäng:</strong> ny sortering i Shoppen.</li>
-      <li><strong>RSS-flöden</strong> med nya kampanjer per land.</li>
-      <li><strong>Snabbare mobilsida</strong> och kompaktare meny på mobilen.</li>
-      <li><strong>Kollar kampanjer varannan timme</strong> (tidigare var sjätte).</li>
-    </ul>
-
-    <h2>27 oktober 2026</h2>
-    <ul class="news-list">
-      <li><strong>Shoppen:</strong> presentkort och Månadens deals från EuroBonus Shop, med ”Nytt”-märkning på nya presentkort.</li>
-      <li><strong>Halverad sidvikt:</strong> butiksbeskrivningar laddas först när du öppnar en butik.</li>
-    </ul>
+    <div class="boxes">
+    <section class="box wide">
+      <h2>24 december 2026</h2>
+      <ul class="news-list">
+        <li><strong>Vinterläge:</strong> välj Vinter i menyn, bredvid Mörkt och Ljust, så får du norrsken, snötäckta kort och en snöstorm om du vågar.</li>
+        <li><strong>Lite snö:</strong> från 1 december till 6 januari faller det lite snö när du kommer till sidan. Den slutar av sig själv, och visas inte om din enhet är inställd på mindre rörelse.</li>
+        <li><strong>Nya kläder:</strong> Om sidan, Integritet, Nytt och Stöd sidan har fått ny form.</li>
+        <li><strong>Ny meny:</strong> land, språk, utseende, Om sidan och Integritet finns nu bakom menyknappen uppe till höger, på alla sidor.</li>
+        <li><strong>Sidan minns ditt land:</strong> du behöver inte välja land och språk varje gång. Är din webbläsare på danska, norska eller finska börjar du i rätt land direkt.</li>
+        <li><strong>Mörkt läge följer din enhet:</strong> är telefonen eller datorn i mörkt läge blir startsidan också mörk från början. Har du valt själv gäller ditt val.</li>
+        <li><strong>Till toppen:</strong> i telefonen finns en knapp som tar dig tillbaka upp när du har rullat en bit.</li>
+        <li><strong>Stöd sidan:</strong> vill du bidra till arbetet med sidan kan du göra det med PayPal, kort eller Swish. Det är helt frivilligt och allt på sidan är gratis som förut.</li>
+        <li><strong>Rätt lands butik:</strong> knappen till SAS öppnar nu butiken i det land och på det språk du har valt. Tidigare öppnades alltid den svenska sidan, så butiker som bara finns i Danmark, Norge eller Finland ledde till startsidan.</li>
+        <li><strong>Rätt poäng i Finland:</strong> i Finland får du poäng per 10 euro, inte per 100. Nu står det rätt på sidan och i notiserna, och räknaren visar rätt. Sedan den 3 december har den visat en tiondel av de riktiga poängen för finska butiker.</li>
+        <li><strong>Nya ställen i butik:</strong> ställen som tillkommit de senaste 60 dagarna är märkta ”Nytt” och har ett eget filter.</li>
+        <li><strong>Bara riktiga kampanjer i butik:</strong> ren reklam och tävlingar utan extra poäng märks inte längre som kampanjer.</li>
+        <li><strong>Vad poängen är värda i Shoppen:</strong> överst står vad 1 000 poäng räcker till. Det är nästan samma för alla produkter. Presentkort där poäng och pris gäller olika belopp räknas inte med när du sorterar på värde.</li>
+      </ul>
+    </section>
+    <section class="box wide">
+      <h2>23 december 2026</h2>
+      <ul class="news-list">
+        <li><strong>Uppdateras varannan timme på riktigt:</strong> många schemalagda uppdateringar blev aldrig av, ibland under ett halvt dygn. Nu ser sidan själv till att de körs, så nya kampanjer och bevakningsnotiser kommer fram inom ett par timmar.</li>
+        <li><strong>Se hur färsk datan är:</strong> överst står till exempel ”uppdaterad för 40 minuter sedan”, och en varning om datan är äldre än den borde vara.</li>
+        <li><strong>Veckobrevet direkt:</strong> när du bekräftar din mejladress kan du med ett klick också få veckans bästa kampanjer på måndagar.</li>
+        <li><strong>Tydligare notiser:</strong> när en kampanj förlängs på samma nivå står det ”Kampanjen fortsätter” i stället för ”Ny kampanj”.</li>
+        <li><strong>Logotyperna är tillbaka:</strong> sedan början av december hämtades de flesta från SAS servrar igen. Nu visas de från sidan själv, som det är tänkt.</li>
+      </ul>
+    </section>
+    <section class="box wide">
+      <h2>3 december 2026</h2>
+      <ul class="news-list">
+        <li><strong>Räkna ut poäng:</strong> skriv ett belopp i butiksrutan och se ungefär hur många EB- och nivåpoäng köpet ger med dagens nivå.</li>
+        <li><strong>Kampanjgraf:</strong> butiksrutan visar det senaste årets kampanjer som staplar, mot butikens vanliga nivå.</li>
+        <li><strong>Påminnelse dagen innan:</strong> bevakar du en butik får du en notis eller ett mejl dagen innan kampanjen slutar.</li>
+        <li><strong>Ändra dina bevakningar:</strong> varje mejl har en länk där du ser dina butiker, ändrar lägstanivån eller tar bort butiker.</li>
+        <li><strong>Veckomejl, om du vill:</strong> på måndagar veckans fem bästa kampanjer och hur det ser ut hos dina bevakade butiker. Slå på det via länken i mejlet.</li>
+        <li><strong>Förhandsbild</strong> när du delar en länk till sidan.</li>
+        <li><strong>Snabbare sida:</strong> den laddar bara landet och fliken du tittar på – ungefär en femtedel så mycket som förut – och butikernas logotyper visas från sidan själv.</li>
+        <li><strong>Sök som förlåter:</strong> ”ahlens” hittar Åhléns och ”bodystore” hittar Body Store. Accenter, å/ä/ö och mellanslag spelar ingen roll.</li>
+        <li><strong>Se hur bra en kampanj är:</strong> kortet visar hur mycket kampanjen lägger till, t.ex. +100 % när poängen dubblas, och listan kan sorteras på störst kampanjökning.</li>
+        <li><strong>Lättare att läsa i mobilen:</strong> den minsta texten är något större.</li>
+        <li><strong>Säkrare:</strong> sidan tillåter bara sina egna skript, och mejlsidorna skyddas bättre.</li>
+      </ul>
+    </section>
+    <section class="box wide">
+      <h2>3 november 2026</h2>
+      <ul class="news-list">
+        <li><strong>Ny logotyp:</strong> ett belöningsmärke med ett flygplan, även som ikon i webbläsarfliken och på hemskärmen.</li>
+        <li><strong>Snyggare mejl:</strong> bekräftelse- och bevakningsmejlen har fått logotyp och tydliga knappar som fungerar i alla vanliga mejlprogram.</li>
+      </ul>
+    </section>
+    <section class="box wide">
+      <h2>28 oktober 2026</h2>
+      <ul class="news-list">
+        <li><strong>Bevaka butiker:</strong> få en notis i webbläsaren eller ett mejl när en butik får en ny eller höjd kampanj. Välj en lägstanivå, t.ex. ”bara från 75 EB”.</li>
+        <li><strong>Bevaka pris i Shoppen:</strong> få besked när poängpriset på ett presentkort sjunker.</li>
+        <li><strong>Bästa hittills:</strong> märkning på kampanjer som är lika bra som eller bättre än butikens bästa sedan vi började följa den.</li>
+        <li><strong>Kampanjhistorik i butiksrutan:</strong> bästa nivå, tidigare kampanjer och hur länge sedan senaste kampanjen.</li>
+        <li><strong>Favoriter:</strong> stjärnmärk butiker och filtrera på dem.</li>
+        <li><strong>Dela:</strong> länk direkt till en butik.</li>
+        <li><strong>Bäst värde per poäng:</strong> ny sortering i Shoppen.</li>
+        <li><strong>RSS-flöden</strong> med nya kampanjer per land.</li>
+        <li><strong>Snabbare mobilsida</strong> och kompaktare meny på mobilen.</li>
+        <li><strong>Kollar kampanjer varannan timme</strong> (tidigare var sjätte).</li>
+      </ul>
+    </section>
+    <section class="box wide">
+      <h2>27 oktober 2026</h2>
+      <ul class="news-list">
+        <li><strong>Shoppen:</strong> presentkort och Månadens deals från EuroBonus Shop, med ”Nytt”-märkning på nya presentkort.</li>
+        <li><strong>Halverad sidvikt:</strong> butiksbeskrivningar laddas först när du öppnar en butik.</li>
+      </ul>
+    </section>
+    </div>
   </article>
 
   <article id="en" style="display: none;">
-    <h1>What’s new</h1>
+    <div class="hero">
+      <span class="hero-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2zM19 16v5M21.500 18.500h-5"/></svg></span>
+      <h1>What’s new</h1>
+      <p>New features on the site, newest first.</p>
+    </div>
 
-    <p>New features on the site, newest first.</p>
-
-    <h2>24 December 2026</h2>
-    <ul class="news-list">
-      <li><strong>New menu:</strong> country, language, dark or light, About and Privacy are now behind the menu button at the top right, on every page.</li>
-      <li><strong>The site remembers your country:</strong> you no longer have to choose country and language each time. If your browser is set to Danish, Norwegian or Finnish, you start in the right country.</li>
-      <li><strong>Dark mode follows your device:</strong> if your phone or computer is in dark mode, the start page is dark from the start too. If you have chosen yourself, your choice applies.</li>
-      <li><strong>To the top:</strong> on a phone, a button takes you back up once you have scrolled a while.</li>
-      <li><strong>Support the site:</strong> if you want to contribute, you can do so with PayPal, a card or Swish. It is entirely voluntary, and everything on the site is still free.</li>
-      <li><strong>The right country’s shop:</strong> the button to SAS now opens the shop in the country and language you have chosen. It used to open the Swedish site every time, so shops found only in Denmark, Norway or Finland led to the start page.</li>
-      <li><strong>The right points in Finland:</strong> in Finland you earn points per 10 euro, not per 100. The site, the alerts and the calculator now say so. Since 3 December the calculator had shown a tenth of the real points for Finnish shops.</li>
-      <li><strong>New places in store:</strong> places added in the last 60 days are marked “New” and have their own filter.</li>
-      <li><strong>Only real campaigns in store:</strong> plain adverts and competitions without extra points are no longer marked as campaigns.</li>
-      <li><strong>What points are worth in the Shop:</strong> the top says what 1,000 points buy. It is nearly the same for every product. Gift cards whose points and price are for different amounts are left out when you sort by value.</li>
-    </ul>
-
-    <h2>23 December 2026</h2>
-    <ul class="news-list">
-      <li><strong>Really updated every 2 hours:</strong> many scheduled updates never happened, sometimes for half a day. Now the site makes sure they run, so new campaigns and watch alerts arrive within a couple of hours.</li>
-      <li><strong>See how fresh the data is:</strong> the top says, for example, “updated 40 minutes ago”, with a warning if the data is older than it should be.</li>
-      <li><strong>Weekly e-mail right away:</strong> when you confirm your e-mail address, one click also gets you the best campaigns of the week on Mondays.</li>
-      <li><strong>Clearer alerts:</strong> when a campaign is extended at the same level, it says “Campaign continues” instead of “New campaign”.</li>
-      <li><strong>Logos are back:</strong> since early December most of them were loaded from the SAS servers again. Now the site shows its own copies, as intended.</li>
-    </ul>
-
-    <h2>3 December 2026</h2>
-    <ul class="news-list">
-      <li><strong>Work out your points:</strong> type an amount in the shop pop-up to see roughly how many EB and level points the purchase earns at today’s rate.</li>
-      <li><strong>Campaign chart:</strong> the shop pop-up shows the last year of campaigns as bars, against the shop’s usual level.</li>
-      <li><strong>Reminder the day before:</strong> if you watch a shop, you get a notification or an email the day before its campaign ends.</li>
-      <li><strong>Change your watches:</strong> every email has a link where you see your shops, change the minimum or remove shops.</li>
-      <li><strong>Weekly email, if you want it:</strong> on Mondays, the five best campaigns of the week and how your watched shops look. Turn it on from the link in the email.</li>
-      <li><strong>Preview image</strong> when you share a link to the site.</li>
-      <li><strong>Faster site:</strong> it loads only the country and tab you are looking at – about a fifth as much as before – and shop logos are served by the site itself.</li>
-      <li><strong>Forgiving search:</strong> “ahlens” finds Åhléns and “bodystore” finds Body Store. Accents, å/ä/ö and spaces don’t matter.</li>
-      <li><strong>See how good a campaign is:</strong> the card shows how much the campaign adds, e.g. +100 % when points double, and the list can be sorted by biggest campaign boost.</li>
-      <li><strong>Easier to read on phones:</strong> the smallest text is a little larger.</li>
-      <li><strong>Safer:</strong> the site only allows its own scripts, and the e-mail pages are better protected.</li>
-    </ul>
-
-    <h2>3 November 2026</h2>
-    <ul class="news-list">
-      <li><strong>New logo:</strong> a reward badge with a plane, also as the icon in the browser tab and on the home screen.</li>
-      <li><strong>Nicer emails:</strong> the confirmation and alert emails now have the logo and clear buttons that work in all common mail apps.</li>
-    </ul>
-
-    <h2>28 October 2026</h2>
-    <ul class="news-list">
-      <li><strong>Watch shops:</strong> get a browser notification or an email when a shop gets a new or higher campaign. Pick a minimum level, e.g. “only from 75 EB”.</li>
-      <li><strong>Watch prices in the Shop:</strong> get told when the points price of a gift card drops.</li>
-      <li><strong>Best so far:</strong> a label on campaigns that match or beat the shop’s best since we started tracking it.</li>
-      <li><strong>Campaign history in the shop pop-up:</strong> best level, earlier campaigns and how long since the last campaign.</li>
-      <li><strong>Favourites:</strong> star shops and filter on them.</li>
-      <li><strong>Share:</strong> link straight to a shop.</li>
-      <li><strong>Best value per point:</strong> new sort order in the Shop.</li>
-      <li><strong>RSS feeds</strong> with new campaigns per country.</li>
-      <li><strong>Faster mobile site</strong> and a more compact menu on phones.</li>
-      <li><strong>Checks campaigns every two hours</strong> (previously every six).</li>
-    </ul>
-
-    <h2>27 October 2026</h2>
-    <ul class="news-list">
-      <li><strong>Shop:</strong> gift cards and Deals of the Month from the EuroBonus Shop, with a “New” label on new gift cards.</li>
-      <li><strong>Half the page weight:</strong> shop descriptions load only when you open a shop.</li>
-    </ul>
+    <div class="boxes">
+    <section class="box wide">
+      <h2>24 December 2026</h2>
+      <ul class="news-list">
+        <li><strong>Winter mode:</strong> choose Winter in the menu, next to Dark and Light, for northern lights, snow on the cards and a snowstorm if you dare.</li>
+        <li><strong>A little snow:</strong> from 1 December to 6 January some snow falls when you arrive. It stops by itself, and does not show if your device is set to reduce motion.</li>
+        <li><strong>New look:</strong> About, Privacy, What’s new and Support the site have been given a new shape.</li>
+        <li><strong>New menu:</strong> country, language, appearance, About and Privacy are now behind the menu button at the top right, on every page.</li>
+        <li><strong>The site remembers your country:</strong> you no longer have to choose country and language each time. If your browser is set to Danish, Norwegian or Finnish, you start in the right country.</li>
+        <li><strong>Dark mode follows your device:</strong> if your phone or computer is in dark mode, the start page is dark from the start too. If you have chosen yourself, your choice applies.</li>
+        <li><strong>To the top:</strong> on a phone, a button takes you back up once you have scrolled a while.</li>
+        <li><strong>Support the site:</strong> if you want to contribute, you can do so with PayPal, a card or Swish. It is entirely voluntary, and everything on the site is still free.</li>
+        <li><strong>The right country’s shop:</strong> the button to SAS now opens the shop in the country and language you have chosen. It used to open the Swedish site every time, so shops found only in Denmark, Norway or Finland led to the start page.</li>
+        <li><strong>The right points in Finland:</strong> in Finland you earn points per 10 euro, not per 100. The site, the alerts and the calculator now say so. Since 3 December the calculator had shown a tenth of the real points for Finnish shops.</li>
+        <li><strong>New places in store:</strong> places added in the last 60 days are marked “New” and have their own filter.</li>
+        <li><strong>Only real campaigns in store:</strong> plain adverts and competitions without extra points are no longer marked as campaigns.</li>
+        <li><strong>What points are worth in the Shop:</strong> the top says what 1,000 points buy. It is nearly the same for every product. Gift cards whose points and price are for different amounts are left out when you sort by value.</li>
+      </ul>
+    </section>
+    <section class="box wide">
+      <h2>23 December 2026</h2>
+      <ul class="news-list">
+        <li><strong>Really updated every 2 hours:</strong> many scheduled updates never happened, sometimes for half a day. Now the site makes sure they run, so new campaigns and watch alerts arrive within a couple of hours.</li>
+        <li><strong>See how fresh the data is:</strong> the top says, for example, “updated 40 minutes ago”, with a warning if the data is older than it should be.</li>
+        <li><strong>Weekly e-mail right away:</strong> when you confirm your e-mail address, one click also gets you the best campaigns of the week on Mondays.</li>
+        <li><strong>Clearer alerts:</strong> when a campaign is extended at the same level, it says “Campaign continues” instead of “New campaign”.</li>
+        <li><strong>Logos are back:</strong> since early December most of them were loaded from the SAS servers again. Now the site shows its own copies, as intended.</li>
+      </ul>
+    </section>
+    <section class="box wide">
+      <h2>3 December 2026</h2>
+      <ul class="news-list">
+        <li><strong>Work out your points:</strong> type an amount in the shop pop-up to see roughly how many EB and level points the purchase earns at today’s rate.</li>
+        <li><strong>Campaign chart:</strong> the shop pop-up shows the last year of campaigns as bars, against the shop’s usual level.</li>
+        <li><strong>Reminder the day before:</strong> if you watch a shop, you get a notification or an email the day before its campaign ends.</li>
+        <li><strong>Change your watches:</strong> every email has a link where you see your shops, change the minimum or remove shops.</li>
+        <li><strong>Weekly email, if you want it:</strong> on Mondays, the five best campaigns of the week and how your watched shops look. Turn it on from the link in the email.</li>
+        <li><strong>Preview image</strong> when you share a link to the site.</li>
+        <li><strong>Faster site:</strong> it loads only the country and tab you are looking at – about a fifth as much as before – and shop logos are served by the site itself.</li>
+        <li><strong>Forgiving search:</strong> “ahlens” finds Åhléns and “bodystore” finds Body Store. Accents, å/ä/ö and spaces don’t matter.</li>
+        <li><strong>See how good a campaign is:</strong> the card shows how much the campaign adds, e.g. +100 % when points double, and the list can be sorted by biggest campaign boost.</li>
+        <li><strong>Easier to read on phones:</strong> the smallest text is a little larger.</li>
+        <li><strong>Safer:</strong> the site only allows its own scripts, and the e-mail pages are better protected.</li>
+      </ul>
+    </section>
+    <section class="box wide">
+      <h2>3 November 2026</h2>
+      <ul class="news-list">
+        <li><strong>New logo:</strong> a reward badge with a plane, also as the icon in the browser tab and on the home screen.</li>
+        <li><strong>Nicer emails:</strong> the confirmation and alert emails now have the logo and clear buttons that work in all common mail apps.</li>
+      </ul>
+    </section>
+    <section class="box wide">
+      <h2>28 October 2026</h2>
+      <ul class="news-list">
+        <li><strong>Watch shops:</strong> get a browser notification or an email when a shop gets a new or higher campaign. Pick a minimum level, e.g. “only from 75 EB”.</li>
+        <li><strong>Watch prices in the Shop:</strong> get told when the points price of a gift card drops.</li>
+        <li><strong>Best so far:</strong> a label on campaigns that match or beat the shop’s best since we started tracking it.</li>
+        <li><strong>Campaign history in the shop pop-up:</strong> best level, earlier campaigns and how long since the last campaign.</li>
+        <li><strong>Favourites:</strong> star shops and filter on them.</li>
+        <li><strong>Share:</strong> link straight to a shop.</li>
+        <li><strong>Best value per point:</strong> new sort order in the Shop.</li>
+        <li><strong>RSS feeds</strong> with new campaigns per country.</li>
+        <li><strong>Faster mobile site</strong> and a more compact menu on phones.</li>
+        <li><strong>Checks campaigns every two hours</strong> (previously every six).</li>
+      </ul>
+    </section>
+    <section class="box wide">
+      <h2>27 October 2026</h2>
+      <ul class="news-list">
+        <li><strong>Shop:</strong> gift cards and Deals of the Month from the EuroBonus Shop, with a “New” label on new gift cards.</li>
+        <li><strong>Half the page weight:</strong> shop descriptions load only when you open a shop.</li>
+      </ul>
+    </section>
+    </div>
   </article>
 </div>
 

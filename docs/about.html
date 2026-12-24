@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2JIXhwoiZLWd9DU3xXsUUDY/pE24Ksaapy/WPbtqPqM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Bm2fSwFU+/L6pEiLFeYgH7+YtfNH59k7WlB+NTYgjW4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -23,7 +23,7 @@
 (function () {
   try {
     var theme = localStorage.getItem('sas-theme');
-    if (theme === 'dark' || theme === 'light') document.documentElement.setAttribute('data-theme', theme);
+    if (theme === 'dark' || theme === 'light' || theme === 'winter') document.documentElement.setAttribute('data-theme', theme);
   } catch (e) {}
 })();
 </script>
@@ -48,6 +48,15 @@ html[data-theme="dark"] {
     --accent: #6ea8ff;
   }
 }
+:root[data-theme="winter"] {
+  color-scheme: dark;
+  --bg: #071630; --surface: rgba(18, 42, 80, 0.88);
+  --border: rgba(180, 220, 255, 0.16); --border-strong: rgba(190, 226, 255, 0.34);
+  --text: #f1f8ff; --text-muted: #bfd5ee; --text-faint: #9dbada;
+  --accent: #8fe3ff; --accent-bg: rgba(143, 227, 255, 0.16); --warn: #ffc48a;
+  --shadow-sticky: 0 10px 30px rgba(0, 8, 30, 0.45);
+}
+html[data-theme="winter"] body { background: linear-gradient(#050e22, #0a2147 55%, #143a6b) fixed; }
 * { box-sizing: border-box; }
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
@@ -112,6 +121,7 @@ a:hover { text-decoration: underline; }
   .sas-title { font-size: 17px; }
 }
 </style>
+<link rel="stylesheet" href="pages.css">
 </head>
 <body>
 
@@ -127,30 +137,40 @@ a:hover { text-decoration: underline; }
 
 <div class="article-container">
   <article id="sv">
-    <h1>Om sidan</h1>
+    <div class="hero">
+      <span class="hero-mark"><svg class="solid" viewBox="0 0 64 62" aria-hidden="true"><path transform="rotate(45 32 31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg></span>
+      <h1>Om sidan</h1>
+      <p>Det här är en automatisk spårare för SAS EuroBonus. Sidan har tre flikar. <strong>Online</strong> visar butiker med aktiva kampanjer i EuroBonus Shopping, vad som är på väg att ta slut och vilka butiker som försvunnit. <strong>I butik</strong> visar restauranger och butiker där du tjänar poäng när du betalar med ett kopplat kort. <strong>Shoppen</strong> visar presentkort och Månadens deals från EuroBonus Shop.</p>
+    </div>
 
-    <p>Det här är en automatisk spårare för SAS EuroBonus. Sidan har tre flikar. <strong>Online</strong> visar butiker med aktiva kampanjer i EuroBonus Shopping, vad som är på väg att ta slut och vilka butiker som försvunnit. <strong>I butik</strong> visar restauranger och butiker där du tjänar poäng när du betalar med ett kopplat kort. <strong>Shoppen</strong> visar presentkort och Månadens deals från EuroBonus Shop.</p>
-
-    <h2>Vem är jag?</h2>
-    <p>Hej, jag heter David. Jag byggde det här för mig själv för att jag är trött på att missa bra kampanjer. Tänkte att fler kanske har nytta av det.</p>
-    <p>Sidan är gratis och utan reklam. Vill du stödja den fortsatta utvecklingen kan du göra det på <a href="stod.html">Stöd sidan</a>. Det är helt frivilligt.</p>
-
-    <h2>Är det här officiellt?</h2>
-    <p><strong>Nej.</strong> Sidan är inte ansluten till, godkänd av eller sponsrad av SAS eller EuroBonus. Den är ett oberoende hobbyprojekt som använder offentligt tillgänglig data.</p>
-
-    <h2>Varifrån kommer datan?</h2>
-    <p>Alla tre flikarna hämtar data automatiskt från EuroBonus publika sidor. Online uppdateras varannan timme, I butik en gång om dagen och Shoppen en gång i veckan. Historiken, alltså när en kampanj startade och vilka butiker som försvunnit, räknas ut av den här sidan över tid.</p>
-
-    <h2>Vilka länder finns med?</h2>
-    <p>Det skiljer sig mellan flikarna eftersom SAS utbud ser olika ut. Online finns för Sverige, Danmark, Norge och Finland. I butik har samma länder plus Färöarna. Shoppen finns för Sverige, Danmark och Norge, samt en EUR-katalog för övriga länder, men inga presentkort där. Byt land och språk i menyn uppe till höger. Finland finns bara på engelska tills vidare.</p>
-
-    <h2>En sak om presentkorten</h2>
-    <p>Presentkort säljs i flera valörer, och valörerna ligger bakom inloggning hos SAS. Därför visas intjäningen som ett maxvärde, "tjäna upp till X poäng", och inte som poäng per hundralapp. På Månadens deals och på ett fåtal presentkort med fast valör visas den exakta siffran.</p>
-
-    <h2>Kontakt</h2>
-    <p>Har du hittat en bugg, har ett förslag eller bara vill säga hej? Mejla <a href="mailto:eurobonus@chiq.se">eurobonus@chiq.se</a>.</p>
-
-    <p>Shoppen-fliken kom till efter ett tips från en användare. Har du en idé, hör gärna av dig.</p>
+    <div class="boxes">
+    <section class="box wide">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Vem är jag?</h2>
+      <p>Hej, jag heter David. Jag byggde det här för mig själv för att jag är trött på att missa bra kampanjer. Tänkte att fler kanske har nytta av det.</p>
+      <p>Sidan är gratis och utan reklam. Vill du stödja den fortsatta utvecklingen kan du göra det på <a href="stod.html">Stöd sidan</a>. Det är helt frivilligt.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg>Är det här officiellt?</h2>
+      <p><strong>Nej.</strong> Sidan är inte ansluten till, godkänd av eller sponsrad av SAS eller EuroBonus. Den är ett oberoende hobbyprojekt som använder offentligt tillgänglig data.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg>Varifrån kommer datan?</h2>
+      <p>Alla tre flikarna hämtar data automatiskt från EuroBonus publika sidor. Online uppdateras varannan timme, I butik en gång om dagen och Shoppen en gång i veckan. Historiken, alltså när en kampanj startade och vilka butiker som försvunnit, räknas ut av den här sidan över tid.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c3.5 3 3.5 15 0 18M12 3c-3.5 3-3.5 15 0 18"/></svg>Vilka länder finns med?</h2>
+      <p>Det skiljer sig mellan flikarna eftersom SAS utbud ser olika ut. Online finns för Sverige, Danmark, Norge och Finland. I butik har samma länder plus Färöarna. Shoppen finns för Sverige, Danmark och Norge, samt en EUR-katalog för övriga länder, men inga presentkort där. Byt land och språk i menyn uppe till höger. Finland finns bara på engelska tills vidare.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11h16v10H4zM2.5 7h19v4h-19zM12 7v14M12 7C9 7 7 6 7 4.5S10 2 12 7c2-5 5-4 5-2.5S15 7 12 7"/></svg>En sak om presentkorten</h2>
+      <p>Presentkort säljs i flera valörer, och valörerna ligger bakom inloggning hos SAS. Därför visas intjäningen som ett maxvärde, "tjäna upp till X poäng", och inte som poäng per hundralapp. På Månadens deals och på ett fåtal presentkort med fast valör visas den exakta siffran.</p>
+    </section>
+    <section class="box wide">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Kontakt</h2>
+      <p>Har du hittat en bugg, har ett förslag eller bara vill säga hej? Mejla <a href="mailto:eurobonus@chiq.se">eurobonus@chiq.se</a>.</p>
+      <p>Shoppen-fliken kom till efter ett tips från en användare. Har du en idé, hör gärna av dig.</p>
+    </section>
+    </div>
 
     <div class="footer-note">
       <p>© 2026. Inget på sidan är finansiell rådgivning. Poängvärden kan ändras utan förvarning — kontrollera alltid direkt på SAS om du tänker göra ett stort köp.</p>
@@ -158,30 +178,40 @@ a:hover { text-decoration: underline; }
   </article>
 
   <article id="en" style="display: none;">
-    <h1>About</h1>
+    <div class="hero">
+      <span class="hero-mark"><svg class="solid" viewBox="0 0 64 62" aria-hidden="true"><path transform="rotate(45 32 31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg></span>
+      <h1>About</h1>
+      <p>This is an automated tracker for SAS EuroBonus. The site has three tabs. <strong>Online</strong> shows shops with active campaigns in EuroBonus Shopping, which ones are ending soon, and which shops have disappeared. <strong>In store</strong> shows restaurants and shops where you earn points when paying with a linked card. <strong>Shop</strong> shows gift cards and Deals of the Month from the EuroBonus Shop.</p>
+    </div>
 
-    <p>This is an automated tracker for SAS EuroBonus. The site has three tabs. <strong>Online</strong> shows shops with active campaigns in EuroBonus Shopping, which ones are ending soon, and which shops have disappeared. <strong>In store</strong> shows restaurants and shops where you earn points when paying with a linked card. <strong>Shop</strong> shows gift cards and Deals of the Month from the EuroBonus Shop.</p>
-
-    <h2>Who made this?</h2>
-    <p>Hi, I'm David. I built this for myself because I kept missing good campaigns. Figured others might find it useful too.</p>
-    <p>The site is free and has no ads. If you would like to support its further development, you can do so at <a href="stod.html">Support the site</a>. It is entirely voluntary.</p>
-
-    <h2>Is this official?</h2>
-    <p><strong>No.</strong> This site is not affiliated with, endorsed by, or sponsored by SAS or EuroBonus. It's an independent hobby project using publicly available data.</p>
-
-    <h2>Where does the data come from?</h2>
-    <p>All three tabs fetch data automatically from EuroBonus public pages. Online updates every two hours, In store once a day, and Shop once a week. Historical data, meaning when a campaign started and which shops have disappeared, is computed by this site over time.</p>
-
-    <h2>Which countries?</h2>
-    <p>It differs between the tabs because the SAS offering is not the same everywhere. Online covers Sweden, Denmark, Norway, and Finland. In store has the same countries plus the Faroe Islands. Shop covers Sweden, Denmark, and Norway, plus a EUR catalogue for other countries, though with no gift cards there. Switch country and language in the menu at the top right. Finland is English-only for now.</p>
-
-    <h2>One note on gift cards</h2>
-    <p>Gift cards are sold in several denominations, and the denominations sit behind a SAS login. Earning is therefore shown as a maximum, "earn up to X points", rather than as points per 100. On Deals of the Month, and on the few gift cards with a fixed denomination, the exact figure is shown.</p>
-
-    <h2>Contact</h2>
-    <p>Found a bug, got a suggestion, or just want to say hi? Email <a href="mailto:eurobonus@chiq.se">eurobonus@chiq.se</a>.</p>
-
-    <p>The Shop tab was built after a tip from a user. If you have an idea, get in touch.</p>
+    <div class="boxes">
+    <section class="box wide">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Who made this?</h2>
+      <p>Hi, I'm David. I built this for myself because I kept missing good campaigns. Figured others might find it useful too.</p>
+      <p>The site is free and has no ads. If you would like to support its further development, you can do so at <a href="stod.html">Support the site</a>. It is entirely voluntary.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg>Is this official?</h2>
+      <p><strong>No.</strong> This site is not affiliated with, endorsed by, or sponsored by SAS or EuroBonus. It's an independent hobby project using publicly available data.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg>Where does the data come from?</h2>
+      <p>All three tabs fetch data automatically from EuroBonus public pages. Online updates every two hours, In store once a day, and Shop once a week. Historical data, meaning when a campaign started and which shops have disappeared, is computed by this site over time.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c3.5 3 3.5 15 0 18M12 3c-3.5 3-3.5 15 0 18"/></svg>Which countries?</h2>
+      <p>It differs between the tabs because the SAS offering is not the same everywhere. Online covers Sweden, Denmark, Norway, and Finland. In store has the same countries plus the Faroe Islands. Shop covers Sweden, Denmark, and Norway, plus a EUR catalogue for other countries, though with no gift cards there. Switch country and language in the menu at the top right. Finland is English-only for now.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11h16v10H4zM2.5 7h19v4h-19zM12 7v14M12 7C9 7 7 6 7 4.5S10 2 12 7c2-5 5-4 5-2.5S15 7 12 7"/></svg>One note on gift cards</h2>
+      <p>Gift cards are sold in several denominations, and the denominations sit behind a SAS login. Earning is therefore shown as a maximum, "earn up to X points", rather than as points per 100. On Deals of the Month, and on the few gift cards with a fixed denomination, the exact figure is shown.</p>
+    </section>
+    <section class="box wide">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Contact</h2>
+      <p>Found a bug, got a suggestion, or just want to say hi? Email <a href="mailto:eurobonus@chiq.se">eurobonus@chiq.se</a>.</p>
+      <p>The Shop tab was built after a tip from a user. If you have an idea, get in touch.</p>
+    </section>
+    </div>
 
     <div class="footer-note">
       <p>© 2026. Nothing on this site is financial advice. Point values can change without notice — always verify directly with SAS before making a big purchase.</p>

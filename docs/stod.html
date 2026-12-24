@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2JIXhwoiZLWd9DU3xXsUUDY/pE24Ksaapy/WPbtqPqM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Bm2fSwFU+/L6pEiLFeYgH7+YtfNH59k7WlB+NTYgjW4=' 'sha256-bS1KtwsfEtt7bdGa+g5yE2y3Ss2PuHbXsyehLp++878='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -23,7 +23,7 @@
 (function () {
   try {
     var theme = localStorage.getItem('sas-theme');
-    if (theme === 'dark' || theme === 'light') document.documentElement.setAttribute('data-theme', theme);
+    if (theme === 'dark' || theme === 'light' || theme === 'winter') document.documentElement.setAttribute('data-theme', theme);
   } catch (e) {}
 })();
 </script>
@@ -48,6 +48,15 @@ html[data-theme="dark"] {
     --accent: #6ea8ff;
   }
 }
+:root[data-theme="winter"] {
+  color-scheme: dark;
+  --bg: #071630; --surface: rgba(18, 42, 80, 0.88);
+  --border: rgba(180, 220, 255, 0.16); --border-strong: rgba(190, 226, 255, 0.34);
+  --text: #f1f8ff; --text-muted: #bfd5ee; --text-faint: #9dbada;
+  --accent: #8fe3ff; --accent-bg: rgba(143, 227, 255, 0.16); --warn: #ffc48a;
+  --shadow-sticky: 0 10px 30px rgba(0, 8, 30, 0.45);
+}
+html[data-theme="winter"] body { background: linear-gradient(#050e22, #0a2147 55%, #143a6b) fixed; }
 * { box-sizing: border-box; }
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
@@ -87,26 +96,6 @@ p { margin: 0 0 16px 0; color: var(--text-muted); }
 strong { color: var(--text); font-weight: 500; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
-.ways { display: grid; gap: 24px; align-items: start; margin: 24px 0; }
-.give { padding: 20px; border: 0.5px solid var(--border-strong); border-radius: 14px; background: var(--surface); }
-.give h2 { margin-top: 0; }
-.give p:last-child { margin-bottom: 0; }
-.give-btn { display: block; padding: 13px 18px; border-radius: 999px; background: var(--accent); color: var(--bg); font-weight: 500; text-align: center; }
-.give-btn:hover { opacity: 0.92; text-decoration: none; }
-.code { margin-top: 14px; }
-.code summary { display: block; padding: 11px 18px; border: 0.5px solid var(--border-strong); border-radius: 999px; color: var(--text); font-size: 14px; text-align: center; cursor: pointer; list-style: none; }
-.code summary::-webkit-details-marker { display: none; }
-.code .hide, .code[open] .show { display: none; }
-.code[open] .hide { display: inline; }
-.scan { margin-top: 18px; color: var(--text-muted); font-size: 14px; text-align: center; }
-.scan span { display: block; margin-top: 10px; }
-.qr { display: block; width: 200px; height: 200px; margin: 0 auto; border-radius: 12px; background: #fff; }
-@media (min-width: 760px) {
-  .article-container { max-width: 820px; }
-  article > p { max-width: 640px; }
-  .ways:has(.give + .give) { grid-template-columns: 1fr 1fr; gap: 40px; }
-}
-.on-phone { display: none; margin: 0; }
 .footer-note { margin-top: 48px; padding-top: 24px; border-top: 0.5px solid var(--border); font-size: 12px; color: var(--text-faint); }
 
 .sas-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 64px; padding-top: 24px; border-top: 0.5px solid var(--border); gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--text-faint); }
@@ -115,8 +104,6 @@ a:hover { text-decoration: underline; }
 .sas-footer-right { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 
 @media (max-width: 640px) {
-  .code, .not-phone { display: none; }
-  .on-phone { display: block; }
   body { padding: 0 0 48px; }
   .sas-container { padding: 0 14px; }
   .article-container { padding: 24px 14px 0; }
@@ -134,6 +121,7 @@ a:hover { text-decoration: underline; }
   .sas-title { font-size: 17px; }
 }
 </style>
+<link rel="stylesheet" href="pages.css">
 </head>
 <body>
 
@@ -149,10 +137,12 @@ a:hover { text-decoration: underline; }
 
 <div class="article-container">
   <article id="sv">
-    <h1>Stöd sidan</h1>
-
-    <p>Sidan är gratis och utan reklam. Vill du bidra till arbetet med den är du varmt välkommen. Det är helt frivilligt, och du får inget extra för det.</p>
-    <p>Sidan drivs av mig, David. Den är oberoende och <strong>inte ansluten till SAS eller EuroBonus</strong>. Inget av bidraget går till dem.</p>
+    <div class="hero">
+      <svg class="big-heart" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg>
+      <h1>Stöd sidan</h1>
+      <p>Sidan är gratis och utan reklam. Vill du bidra till arbetet med den är du varmt välkommen. Det är helt frivilligt, och du får inget extra för det.</p>
+      <p>Sidan drivs av mig, David. Den är oberoende och <strong>inte ansluten till SAS eller EuroBonus</strong>. Inget av bidraget går till dem.</p>
+    </div>
 
     <div class="ways">
     <section class="give">
@@ -170,14 +160,16 @@ a:hover { text-decoration: underline; }
     </section>
     </div>
 
-    <p><strong>Tack!</strong></p>
+    <div class="thanks"><button type="button" aria-label="Tack!"><b>Tack</b><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg></button><p>/ David</p></div>
   </article>
 
   <article id="en" style="display: none;">
-    <h1>Support the site</h1>
-
-    <p>The site is free and has no ads. If you would like to contribute to the work, you are very welcome. It is entirely voluntary, and you get nothing extra for it.</p>
-    <p>The site is run by me, David. It is independent and <strong>not affiliated with SAS or EuroBonus</strong>. None of the money goes to them.</p>
+    <div class="hero">
+      <svg class="big-heart" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg>
+      <h1>Support the site</h1>
+      <p>The site is free and has no ads. If you would like to contribute to the work, you are very welcome. It is entirely voluntary, and you get nothing extra for it.</p>
+      <p>The site is run by me, David. It is independent and <strong>not affiliated with SAS or EuroBonus</strong>. None of the money goes to them.</p>
+    </div>
 
     <div class="ways">
     <section class="give">
@@ -195,14 +187,16 @@ a:hover { text-decoration: underline; }
     </section>
     </div>
 
-    <p><strong>Thank you!</strong></p>
+    <div class="thanks"><button type="button" class="long" aria-label="Thank you!"><b>Thank you</b><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg></button><p>/ David</p></div>
   </article>
 
   <article id="da" style="display: none;">
-    <h1>Støt siden</h1>
-
-    <p>Siden er gratis og uden reklamer. Vil du bidrage til arbejdet med den, er du meget velkommen. Det er helt frivilligt, og du får ikke noget ekstra for det.</p>
-    <p>Siden drives af mig, David. Den er uafhængig og <strong>ikke tilknyttet SAS eller EuroBonus</strong>. Intet af bidraget går til dem.</p>
+    <div class="hero">
+      <svg class="big-heart" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg>
+      <h1>Støt siden</h1>
+      <p>Siden er gratis og uden reklamer. Vil du bidrage til arbejdet med den, er du meget velkommen. Det er helt frivilligt, og du får ikke noget ekstra for det.</p>
+      <p>Siden drives af mig, David. Den er uafhængig og <strong>ikke tilknyttet SAS eller EuroBonus</strong>. Intet af bidraget går til dem.</p>
+    </div>
 
     <div class="ways">
     <section class="give">
@@ -213,14 +207,16 @@ a:hover { text-decoration: underline; }
     </section>
     </div>
 
-    <p><strong>Tak!</strong></p>
+    <div class="thanks"><button type="button" aria-label="Tak!"><b>Tak</b><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg></button><p>/ David</p></div>
   </article>
 
   <article id="nb" style="display: none;">
-    <h1>Støtt siden</h1>
-
-    <p>Siden er gratis og uten reklame. Vil du bidra til arbeidet med den, er du hjertelig velkommen. Det er helt frivillig, og du får ikke noe ekstra for det.</p>
-    <p>Siden drives av meg, David. Den er uavhengig og <strong>ikke tilknyttet SAS eller EuroBonus</strong>. Ingenting av bidraget går til dem.</p>
+    <div class="hero">
+      <svg class="big-heart" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg>
+      <h1>Støtt siden</h1>
+      <p>Siden er gratis og uten reklame. Vil du bidra til arbeidet med den, er du hjertelig velkommen. Det er helt frivillig, og du får ikke noe ekstra for det.</p>
+      <p>Siden drives av meg, David. Den er uavhengig og <strong>ikke tilknyttet SAS eller EuroBonus</strong>. Ingenting av bidraget går til dem.</p>
+    </div>
 
     <div class="ways">
     <section class="give">
@@ -231,7 +227,7 @@ a:hover { text-decoration: underline; }
     </section>
     </div>
 
-    <p><strong>Takk!</strong></p>
+    <div class="thanks"><button type="button" aria-label="Takk!"><b>Takk</b><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg></button><p>/ David</p></div>
   </article>
 </div>
 
@@ -259,6 +255,25 @@ a:hover { text-decoration: underline; }
   </footer>
 </div>
 
+<script>
+(function () {
+  function hearts(box) {
+    if (!box.animate || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    for (var i = 0; i < 22; i++) {
+      var h = box.querySelector('button svg').cloneNode(true);
+      h.setAttribute('class', 'fly');
+      box.appendChild(h);
+      var x = (Math.random() - 0.5) * Math.min(460, box.clientWidth - 60);
+      h.animate([
+        { transform: 'translate(-50%, -50%) scale(0.2)', opacity: 0 },
+        { opacity: 1, offset: 0.15 },
+        { transform: 'translate(calc(-50% + ' + x + 'px), ' + (-190 - Math.random() * 200) + 'px) scale(' + (0.6 + Math.random() * 1.5) + ') rotate(' + x / 9 + 'deg)', opacity: 0 }
+      ], { duration: 1700 + Math.random() * 1300, delay: i * 45, easing: 'cubic-bezier(0.2, 0.7, 0.4, 1)', fill: 'both' }).onfinish = (function (el) { return function () { el.remove(); }; })(h);
+    }
+  }
+  document.querySelectorAll('.thanks button').forEach(function (b) { b.addEventListener('click', function () { hearts(b.parentNode); }); });
+})();
+</script>
 <script src="site.js"></script>
 <script src="news.js" defer></script>
 
