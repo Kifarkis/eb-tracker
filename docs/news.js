@@ -1,5 +1,5 @@
 (function () {
-  var LATEST = '2026-12-23';
+  var LATEST = '2026-12-24';
   var KEY = 'sas-news-seen';
   var seen;
   try { seen = localStorage.getItem(KEY) || ''; } catch (e) { return; }
