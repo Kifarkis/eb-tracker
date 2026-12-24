@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2JIXhwoiZLWd9DU3xXsUUDY/pE24Ksaapy/WPbtqPqM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Stöd sidan — EuroBonus Shopping</title>
+<meta name="description" content="Bidra frivilligt till arbetet med den oberoende sidan EuroBonus Shopping.">
+<meta property="og:title" content="Stöd sidan — EuroBonus Shopping">
+<meta property="og:description" content="Bidra frivilligt till arbetet med den oberoende sidan EuroBonus Shopping.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EuroBonus Shopping">
+<meta property="og:url" content="https://eurobonus.chiq.se/stod.html">
+<meta property="og:image" content="https://eurobonus.chiq.se/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>
+(function () {
+  try {
+    var theme = localStorage.getItem('sas-theme');
+    if (theme === 'dark' || theme === 'light') document.documentElement.setAttribute('data-theme', theme);
+  } catch (e) {}
+})();
+</script>
+<style>
+:root {
+  --bg: #faf9f7; --surface: #ffffff;
+  --border: rgba(0, 0, 0, 0.08); --border-strong: rgba(0, 0, 0, 0.16);
+  --text: #1a1a1a; --text-muted: #595959; --text-faint: #707070;
+  --accent: #1858c7;
+}
+html[data-theme="dark"] {
+  --bg: #0f0f10; --surface: #1a1a1c;
+  --border: rgba(255, 255, 255, 0.08); --border-strong: rgba(255, 255, 255, 0.18);
+  --text: #ededed; --text-muted: #b3b3b3; --text-faint: #8a8a8a;
+  --accent: #6ea8ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f0f10; --surface: #1a1a1c;
+    --border: rgba(255, 255, 255, 0.08); --border-strong: rgba(255, 255, 255, 0.18);
+    --text: #ededed; --text-muted: #b3b3b3; --text-faint: #8a8a8a;
+    --accent: #6ea8ff;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  background: var(--bg); color: var(--text);
+  margin: 0; padding: 0 0 64px;
+  font-size: 15px; line-height: 1.65;
+  min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column;
+}
+.sas-container { width: 100%; max-width: 1500px; margin: 0 auto; padding: 0 24px; }
+.article-container { width: 100%; max-width: 640px; margin: 0 auto; padding: 32px 24px 0; flex: 1 0 auto; }
+
+.sas-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; gap: 24px; flex-wrap: wrap; padding-top: 32px; }
+.sas-menu { position: relative; }
+.sas-toggle.sas-menu-btn { display: inline-flex; align-items: center; gap: 9px; color: var(--text); }
+.sas-menu-btn svg { width: 18px; height: 18px; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.sas-title > span { display: block; text-box: trim-both cap alphabetic; }
+@supports not (text-box: trim-both cap alphabetic) { .sas-title .sas-mark { position: relative; top: 0.06em; } }
+.sas-title { min-height: 1.5em; line-height: 1.5; display: inline-flex; align-items: center; gap: 0.35em; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; margin: 0; color: var(--text); text-decoration: none; }
+.sas-mark { width: 1.15em; height: 1.15em; flex: none; }
+.sas-mark-r { fill: var(--accent); stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.sas-mark-p { fill: var(--accent); }
+.sas-mark-i { fill: var(--bg); }
+.sas-title:hover { color: var(--accent); }
+.sas-header-controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.sas-toggle { background: none; border: 0.5px solid var(--border-strong); color: var(--text-muted); padding: 7px 14px; border-radius: 999px; font-size: 13px; cursor: pointer; font-family: inherit; }
+.sas-toggle:hover { color: var(--text); }
+.sas-news { position: relative; }
+a.sas-news:hover { text-decoration: none; }
+.sas-news[aria-current] { color: var(--text); border-color: var(--text-faint); }
+.sas-news-dot { display: none; position: absolute; top: 3px; right: 3px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.sas-news.is-unseen .sas-news-dot { display: block; }
+.sas-news-short { display: none; }
+
+h1 { font-size: 28px; font-weight: 500; letter-spacing: -0.02em; margin: 0 0 32px 0; }
+h2 { font-size: 18px; font-weight: 500; letter-spacing: -0.01em; margin: 32px 0 8px 0; }
+p { margin: 0 0 16px 0; color: var(--text-muted); }
+strong { color: var(--text); font-weight: 500; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.ways { display: grid; gap: 24px; align-items: start; margin: 24px 0; }
+.give { padding: 20px; border: 0.5px solid var(--border-strong); border-radius: 14px; background: var(--surface); }
+.give h2 { margin-top: 0; }
+.give p:last-child { margin-bottom: 0; }
+.give-btn { display: block; padding: 13px 18px; border-radius: 999px; background: var(--accent); color: var(--bg); font-weight: 500; text-align: center; }
+.give-btn:hover { opacity: 0.92; text-decoration: none; }
+.code { margin-top: 14px; }
+.code summary { display: block; padding: 11px 18px; border: 0.5px solid var(--border-strong); border-radius: 999px; color: var(--text); font-size: 14px; text-align: center; cursor: pointer; list-style: none; }
+.code summary::-webkit-details-marker { display: none; }
+.code .hide, .code[open] .show { display: none; }
+.code[open] .hide { display: inline; }
+.scan { margin-top: 18px; color: var(--text-muted); font-size: 14px; text-align: center; }
+.scan span { display: block; margin-top: 10px; }
+.qr { display: block; width: 200px; height: 200px; margin: 0 auto; border-radius: 12px; background: #fff; }
+@media (min-width: 760px) {
+  .article-container { max-width: 820px; }
+  article > p { max-width: 640px; }
+  .ways:has(.give + .give) { grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+.on-phone { display: none; margin: 0; }
+.footer-note { margin-top: 48px; padding-top: 24px; border-top: 0.5px solid var(--border); font-size: 12px; color: var(--text-faint); }
+
+.sas-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 64px; padding-top: 24px; border-top: 0.5px solid var(--border); gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--text-faint); }
+.sas-footer a { color: var(--text-muted); text-decoration: none; }
+.sas-footer a:hover { color: var(--text); text-decoration: underline; }
+.sas-footer-right { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+@media (max-width: 640px) {
+  .code, .not-phone { display: none; }
+  .on-phone { display: block; }
+  body { padding: 0 0 48px; }
+  .sas-container { padding: 0 14px; }
+  .article-container { padding: 24px 14px 0; }
+  .sas-header { padding-top: 12px; gap: 8px; align-items: center; flex-wrap: nowrap; }
+  .sas-title { font-size: 20px; white-space: nowrap; }
+  .sas-title .sas-mark { display: none; }
+  .sas-header-controls { flex-wrap: nowrap; }
+  .sas-toggle { padding: 6px 10px; font-size: 12px; }
+  .sas-news { padding: 6px 6px; border-color: transparent; }
+  .sas-news-long { display: none; }
+  .sas-news-short { display: inline; }
+  .sas-footer { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+@media (max-width: 340px) {
+  .sas-title { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+
+<div class="sas-container">
+  <div class="sas-header">
+    <a class="sas-title" href="/"><svg class="sas-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><polygon class="sas-mark-r" points="32,3 37.67,7.14 44.58,5.87 47.9,12.06 54.67,13.92 54.97,20.94 60.27,25.55 57.5,32 60.27,38.45 54.97,43.06 54.67,50.08 47.9,51.94 44.58,58.13 37.67,56.86 32,61 26.33,56.86 19.42,58.13 16.1,51.94 9.33,50.08 9.03,43.06 3.73,38.45 6.5,32 3.73,25.55 9.03,20.94 9.33,13.92 16.1,12.06 19.42,5.87 26.33,7.14"/><circle class="sas-mark-i" cx="32" cy="32" r="19"/><path class="sas-mark-p" transform="translate(32 32) rotate(45) scale(0.5) translate(-32 -31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg><span>EuroBonus Shopping</span></a>
+    <div class="sas-header-controls">
+      <a class="sas-toggle sas-news" href="nytt.html"><span id="nav-news-sv">Nytt</span><span id="nav-news-da" style="display: none;">Nyt</span><span id="nav-news-nb" style="display: none;">Nytt</span><span id="nav-news-en" style="display: none;"><span class="sas-news-long">What's new</span><span class="sas-news-short">News</span></span><span class="sas-news-dot"></span></a>
+      <div class="sas-menu" id="menu"><button class="sas-toggle sas-menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Meny (SE)"><span id="menu-country">SE</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg></button></div>
+    </div>
+  </div>
+</div>
+
+<div class="article-container">
+  <article id="sv">
+    <h1>Stöd sidan</h1>
+
+    <p>Sidan är gratis och utan reklam. Vill du bidra till arbetet med den är du varmt välkommen. Det är helt frivilligt, och du får inget extra för det.</p>
+    <p>Sidan drivs av mig, David. Den är oberoende och <strong>inte ansluten till SAS eller EuroBonus</strong>. Inget av bidraget går till dem.</p>
+
+    <div class="ways">
+    <section class="give">
+      <h2>PayPal eller kort</h2>
+      <p>Du väljer själv beloppet. Du behöver inget PayPal-konto om du betalar med kort.</p>
+      <a class="give-btn" href="https://www.paypal.com/donate/?business=D3A3CTX77AMCC&amp;no_recurring=1&amp;item_name=Tack+f%C3%B6r+ditt+st%C3%B6d+till+eurobonus.chiq.se+och+den+fortsatta+utvecklingen%21&amp;currency_code=SEK" target="_blank" rel="noopener">Bidra med PayPal eller kort</a>
+      <details class="code" name="code-sv"><summary><span class="show">Visa QR-kod</span><span class="hide">Dölj QR-kod</span></summary><div class="scan"><svg class="qr" viewBox="-4 -4 49 49" role="img" aria-label="QR-kod till PayPal" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM9 0h1v1h-1zM11 0h1v1h-1zM13 0h1v1h-1zM16 0h2v1h-2zM19 0h1v1h-1zM21 0h3v1h-3zM25 0h1v1h-1zM28 0h1v1h-1zM30 0h2v1h-2zM34 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM13 1h3v1h-3zM17 1h1v1h-1zM20 1h3v1h-3zM25 1h3v1h-3zM29 1h2v1h-2zM34 1h1v1h-1zM40 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM10 2h1v1h-1zM13 2h1v1h-1zM19 2h6v1h-6zM27 2h2v1h-2zM30 2h1v1h-1zM32 2h1v1h-1zM34 2h1v1h-1zM36 2h3v1h-3zM40 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM20 3h1v1h-1zM24 3h4v1h-4zM29 3h3v1h-3zM34 3h1v1h-1zM36 3h3v1h-3zM40 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h2v1h-2zM12 4h1v1h-1zM15 4h1v1h-1zM18 4h1v1h-1zM20 4h2v1h-2zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h2v1h-2zM32 4h1v1h-1zM34 4h1v1h-1zM36 4h3v1h-3zM40 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h4v1h-4zM14 5h2v1h-2zM17 5h1v1h-1zM20 5h1v1h-1zM26 5h4v1h-4zM32 5h1v1h-1zM34 5h1v1h-1zM40 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM34 6h7v1h-7zM9 7h4v1h-4zM14 7h2v1h-2zM21 7h4v1h-4zM26 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM0 8h5v1h-5zM6 8h3v1h-3zM10 8h2v1h-2zM13 8h4v1h-4zM19 8h2v1h-2zM25 8h1v1h-1zM28 8h2v1h-2zM33 8h1v1h-1zM35 8h1v1h-1zM37 8h1v1h-1zM39 8h1v1h-1zM1 9h2v1h-2zM4 9h2v1h-2zM8 9h1v1h-1zM11 9h2v1h-2zM16 9h1v1h-1zM18 9h2v1h-2zM21 9h3v1h-3zM28 9h1v1h-1zM30 9h3v1h-3zM34 9h4v1h-4zM40 9h1v1h-1zM0 10h3v1h-3zM5 10h2v1h-2zM9 10h1v1h-1zM11 10h2v1h-2zM15 10h4v1h-4zM22 10h1v1h-1zM26 10h4v1h-4zM32 10h1v1h-1zM35 10h1v1h-1zM1 11h1v1h-1zM3 11h3v1h-3zM8 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM21 11h1v1h-1zM26 11h2v1h-2zM30 11h1v1h-1zM35 11h3v1h-3zM2 12h3v1h-3zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM17 12h1v1h-1zM19 12h2v1h-2zM22 12h1v1h-1zM25 12h3v1h-3zM29 12h1v1h-1zM33 12h1v1h-1zM37 12h4v1h-4zM0 13h2v1h-2zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h2v1h-2zM14 13h2v1h-2zM18 13h3v1h-3zM23 13h1v1h-1zM25 13h2v1h-2zM28 13h1v1h-1zM30 13h2v1h-2zM34 13h4v1h-4zM40 13h1v1h-1zM0 14h2v1h-2zM6 14h2v1h-2zM9 14h5v1h-5zM15 14h2v1h-2zM18 14h1v1h-1zM20 14h3v1h-3zM24 14h4v1h-4zM29 14h2v1h-2zM32 14h1v1h-1zM35 14h2v1h-2zM0 15h3v1h-3zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM19 15h1v1h-1zM21 15h3v1h-3zM26 15h1v1h-1zM31 15h1v1h-1zM34 15h2v1h-2zM37 15h1v1h-1zM39 15h1v1h-1zM2 16h6v1h-6zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM16 16h1v1h-1zM20 16h6v1h-6zM27 16h1v1h-1zM29 16h1v1h-1zM33 16h1v1h-1zM35 16h1v1h-1zM38 16h1v1h-1zM0 17h2v1h-2zM3 17h2v1h-2zM9 17h1v1h-1zM11 17h8v1h-8zM20 17h2v1h-2zM23 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM30 17h7v1h-7zM39 17h2v1h-2zM0 18h1v1h-1zM3 18h4v1h-4zM8 18h3v1h-3zM13 18h5v1h-5zM24 18h2v1h-2zM27 18h1v1h-1zM34 18h2v1h-2zM0 19h1v1h-1zM2 19h1v1h-1zM5 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM20 19h4v1h-4zM26 19h1v1h-1zM28 19h1v1h-1zM30 19h1v1h-1zM35 19h3v1h-3zM39 19h2v1h-2zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM22 20h4v1h-4zM29 20h2v1h-2zM32 20h1v1h-1zM37 20h2v1h-2zM0 21h1v1h-1zM3 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM15 21h11v1h-11zM28 21h4v1h-4zM35 21h3v1h-3zM40 21h1v1h-1zM0 22h1v1h-1zM2 22h2v1h-2zM6 22h1v1h-1zM8 22h2v1h-2zM14 22h3v1h-3zM21 22h2v1h-2zM25 22h5v1h-5zM32 22h1v1h-1zM34 22h4v1h-4zM0 23h1v1h-1zM2 23h1v1h-1zM4 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM14 23h3v1h-3zM19 23h3v1h-3zM24 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM31 23h1v1h-1zM33 23h2v1h-2zM36 23h2v1h-2zM39 23h1v1h-1zM0 24h1v1h-1zM2 24h2v1h-2zM5 24h4v1h-4zM10 24h1v1h-1zM12 24h4v1h-4zM19 24h2v1h-2zM24 24h3v1h-3zM29 24h1v1h-1zM32 24h1v1h-1zM35 24h1v1h-1zM38 24h3v1h-3zM4 25h2v1h-2zM11 25h1v1h-1zM14 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM20 25h4v1h-4zM25 25h1v1h-1zM28 25h5v1h-5zM34 25h3v1h-3zM39 25h2v1h-2zM0 26h4v1h-4zM5 26h3v1h-3zM10 26h1v1h-1zM12 26h1v1h-1zM15 26h1v1h-1zM20 26h3v1h-3zM25 26h6v1h-6zM32 26h2v1h-2zM35 26h1v1h-1zM37 26h3v1h-3zM0 27h2v1h-2zM4 27h2v1h-2zM10 27h2v1h-2zM14 27h1v1h-1zM16 27h1v1h-1zM18 27h2v1h-2zM21 27h2v1h-2zM24 27h1v1h-1zM28 27h1v1h-1zM34 27h2v1h-2zM0 28h1v1h-1zM3 28h1v1h-1zM5 28h2v1h-2zM10 28h3v1h-3zM17 28h1v1h-1zM22 28h2v1h-2zM25 28h2v1h-2zM29 28h1v1h-1zM31 28h1v1h-1zM37 28h3v1h-3zM0 29h5v1h-5zM7 29h1v1h-1zM9 29h2v1h-2zM14 29h3v1h-3zM18 29h6v1h-6zM28 29h3v1h-3zM32 29h1v1h-1zM34 29h7v1h-7zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h4v1h-4zM11 30h3v1h-3zM15 30h4v1h-4zM20 30h1v1h-1zM25 30h1v1h-1zM27 30h1v1h-1zM32 30h2v1h-2zM37 30h1v1h-1zM0 31h1v1h-1zM3 31h2v1h-2zM7 31h1v1h-1zM9 31h3v1h-3zM20 31h3v1h-3zM24 31h1v1h-1zM32 31h2v1h-2zM35 31h1v1h-1zM37 31h1v1h-1zM39 31h1v1h-1zM0 32h1v1h-1zM5 32h2v1h-2zM8 32h2v1h-2zM11 32h5v1h-5zM21 32h7v1h-7zM29 32h2v1h-2zM32 32h6v1h-6zM40 32h1v1h-1zM8 33h4v1h-4zM13 33h2v1h-2zM16 33h1v1h-1zM18 33h1v1h-1zM20 33h2v1h-2zM23 33h1v1h-1zM26 33h1v1h-1zM28 33h1v1h-1zM30 33h3v1h-3zM36 33h1v1h-1zM38 33h1v1h-1zM40 33h1v1h-1zM0 34h7v1h-7zM8 34h3v1h-3zM13 34h3v1h-3zM20 34h1v1h-1zM25 34h1v1h-1zM27 34h1v1h-1zM31 34h2v1h-2zM34 34h1v1h-1zM36 34h1v1h-1zM38 34h2v1h-2zM0 35h1v1h-1zM6 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM16 35h1v1h-1zM19 35h1v1h-1zM21 35h1v1h-1zM23 35h2v1h-2zM26 35h3v1h-3zM31 35h2v1h-2zM36 35h1v1h-1zM0 36h1v1h-1zM2 36h3v1h-3zM6 36h1v1h-1zM8 36h4v1h-4zM14 36h5v1h-5zM22 36h1v1h-1zM24 36h6v1h-6zM32 36h5v1h-5zM38 36h1v1h-1zM40 36h1v1h-1zM0 37h1v1h-1zM2 37h3v1h-3zM6 37h1v1h-1zM8 37h2v1h-2zM12 37h1v1h-1zM15 37h2v1h-2zM19 37h5v1h-5zM28 37h2v1h-2zM31 37h1v1h-1zM37 37h2v1h-2zM40 37h1v1h-1zM0 38h1v1h-1zM2 38h3v1h-3zM6 38h1v1h-1zM8 38h1v1h-1zM10 38h1v1h-1zM13 38h1v1h-1zM15 38h4v1h-4zM21 38h1v1h-1zM24 38h1v1h-1zM26 38h4v1h-4zM33 38h2v1h-2zM36 38h3v1h-3zM0 39h1v1h-1zM6 39h1v1h-1zM8 39h2v1h-2zM12 39h1v1h-1zM15 39h2v1h-2zM19 39h1v1h-1zM21 39h2v1h-2zM24 39h1v1h-1zM26 39h3v1h-3zM32 39h1v1h-1zM35 39h1v1h-1zM37 39h1v1h-1zM39 39h1v1h-1zM0 40h7v1h-7zM8 40h1v1h-1zM12 40h3v1h-3zM17 40h2v1h-2zM20 40h1v1h-1zM23 40h1v1h-1zM25 40h3v1h-3zM29 40h1v1h-1zM33 40h1v1h-1zM35 40h1v1h-1zM38 40h1v1h-1z"/></svg><span>Skanna med telefonen</span></div></details>
+    </section>
+
+    <section class="give">
+      <h2>Swish</h2>
+      <p class="not-phone">Du behöver Swish-appen i telefonen.</p>
+      <details class="code" name="code-sv" open><summary><span class="show">Visa QR-kod</span><span class="hide">Dölj QR-kod</span></summary><div class="scan"><svg class="qr" viewBox="-4 -4 33 33" role="img" aria-label="QR-kod för Swish" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM9 0h1v1h-1zM11 0h1v1h-1zM14 0h3v1h-3zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM13 1h2v1h-2zM16 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h2v1h-2zM14 2h2v1h-2zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h2v1h-2zM15 4h1v1h-1zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h4v1h-4zM15 5h2v1h-2zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h7v1h-7zM8 7h1v1h-1zM10 7h1v1h-1zM16 7h1v1h-1zM4 8h4v1h-4zM9 8h1v1h-1zM13 8h1v1h-1zM18 8h2v1h-2zM23 8h1v1h-1zM1 9h1v1h-1zM3 9h2v1h-2zM10 9h4v1h-4zM15 9h2v1h-2zM18 9h2v1h-2zM21 9h1v1h-1zM23 9h1v1h-1zM0 10h1v1h-1zM2 10h5v1h-5zM8 10h2v1h-2zM12 10h1v1h-1zM14 10h1v1h-1zM17 10h1v1h-1zM20 10h3v1h-3zM1 11h1v1h-1zM5 11h1v1h-1zM10 11h3v1h-3zM14 11h1v1h-1zM16 11h2v1h-2zM22 11h1v1h-1zM1 12h3v1h-3zM5 12h2v1h-2zM10 12h2v1h-2zM13 12h4v1h-4zM18 12h3v1h-3zM24 12h1v1h-1zM0 13h3v1h-3zM4 13h2v1h-2zM7 13h1v1h-1zM10 13h3v1h-3zM18 13h1v1h-1zM20 13h3v1h-3zM5 14h6v1h-6zM13 14h3v1h-3zM18 14h2v1h-2zM21 14h1v1h-1zM23 14h2v1h-2zM2 15h1v1h-1zM4 15h2v1h-2zM8 15h1v1h-1zM10 15h4v1h-4zM15 15h4v1h-4zM23 15h2v1h-2zM0 16h4v1h-4zM5 16h2v1h-2zM8 16h4v1h-4zM14 16h1v1h-1zM16 16h5v1h-5zM23 16h1v1h-1zM8 17h3v1h-3zM16 17h1v1h-1zM20 17h2v1h-2zM23 17h2v1h-2zM0 18h7v1h-7zM8 18h3v1h-3zM15 18h2v1h-2zM18 18h1v1h-1zM20 18h5v1h-5zM0 19h1v1h-1zM6 19h1v1h-1zM8 19h2v1h-2zM11 19h4v1h-4zM16 19h1v1h-1zM20 19h1v1h-1zM22 19h3v1h-3zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM8 20h3v1h-3zM12 20h1v1h-1zM15 20h10v1h-10zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM10 21h4v1h-4zM16 21h2v1h-2zM20 21h1v1h-1zM24 21h1v1h-1zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM9 22h2v1h-2zM12 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM21 22h3v1h-3zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM11 23h4v1h-4zM16 23h2v1h-2zM19 23h1v1h-1zM22 23h3v1h-3zM0 24h7v1h-7zM13 24h2v1h-2zM17 24h4v1h-4zM22 24h1v1h-1zM24 24h1v1h-1z"/></svg><span>Skanna med Swish-appen. Numret slutar på 335.</span></div></details>
+      <p class="on-phone">Vill du swisha? Öppna den här sidan på en dator och skanna koden därifrån.</p>
+    </section>
+    </div>
+
+    <p><strong>Tack!</strong></p>
+  </article>
+
+  <article id="en" style="display: none;">
+    <h1>Support the site</h1>
+
+    <p>The site is free and has no ads. If you would like to contribute to the work, you are very welcome. It is entirely voluntary, and you get nothing extra for it.</p>
+    <p>The site is run by me, David. It is independent and <strong>not affiliated with SAS or EuroBonus</strong>. None of the money goes to them.</p>
+
+    <div class="ways">
+    <section class="give">
+      <h2>PayPal or card</h2>
+      <p>You choose the amount. You don't need a PayPal account to pay by card.</p>
+      <a class="give-btn" href="https://www.paypal.com/donate/?business=D3A3CTX77AMCC&amp;no_recurring=1&amp;item_name=Thank+you+for+supporting+eurobonus.chiq.se+and+its+further+development%21&amp;currency_code=SEK" target="_blank" rel="noopener">Contribute with PayPal or card</a>
+      <details class="code" name="code-en"><summary><span class="show">Show QR code</span><span class="hide">Hide QR code</span></summary><div class="scan"><svg class="qr" viewBox="-4 -4 49 49" role="img" aria-label="QR code for PayPal" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM9 0h1v1h-1zM11 0h1v1h-1zM13 0h1v1h-1zM16 0h2v1h-2zM19 0h1v1h-1zM21 0h3v1h-3zM25 0h1v1h-1zM28 0h1v1h-1zM30 0h2v1h-2zM34 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM13 1h3v1h-3zM17 1h1v1h-1zM20 1h3v1h-3zM25 1h3v1h-3zM29 1h2v1h-2zM34 1h1v1h-1zM40 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM10 2h1v1h-1zM13 2h1v1h-1zM19 2h6v1h-6zM27 2h2v1h-2zM30 2h1v1h-1zM32 2h1v1h-1zM34 2h1v1h-1zM36 2h3v1h-3zM40 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM20 3h1v1h-1zM24 3h4v1h-4zM29 3h3v1h-3zM34 3h1v1h-1zM36 3h3v1h-3zM40 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h2v1h-2zM12 4h1v1h-1zM15 4h1v1h-1zM18 4h1v1h-1zM20 4h2v1h-2zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h2v1h-2zM32 4h1v1h-1zM34 4h1v1h-1zM36 4h3v1h-3zM40 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h4v1h-4zM14 5h2v1h-2zM17 5h1v1h-1zM20 5h1v1h-1zM26 5h4v1h-4zM32 5h1v1h-1zM34 5h1v1h-1zM40 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM34 6h7v1h-7zM9 7h4v1h-4zM14 7h2v1h-2zM21 7h4v1h-4zM26 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM0 8h5v1h-5zM6 8h3v1h-3zM10 8h2v1h-2zM13 8h4v1h-4zM19 8h2v1h-2zM25 8h1v1h-1zM28 8h2v1h-2zM33 8h1v1h-1zM35 8h1v1h-1zM37 8h1v1h-1zM39 8h1v1h-1zM1 9h2v1h-2zM4 9h2v1h-2zM8 9h1v1h-1zM11 9h2v1h-2zM16 9h1v1h-1zM18 9h2v1h-2zM21 9h3v1h-3zM28 9h1v1h-1zM30 9h3v1h-3zM34 9h4v1h-4zM40 9h1v1h-1zM0 10h3v1h-3zM5 10h2v1h-2zM9 10h1v1h-1zM11 10h2v1h-2zM15 10h4v1h-4zM22 10h1v1h-1zM26 10h4v1h-4zM32 10h1v1h-1zM35 10h1v1h-1zM1 11h1v1h-1zM3 11h3v1h-3zM8 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM21 11h1v1h-1zM26 11h2v1h-2zM30 11h1v1h-1zM35 11h3v1h-3zM2 12h3v1h-3zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM17 12h1v1h-1zM19 12h2v1h-2zM22 12h1v1h-1zM25 12h3v1h-3zM29 12h1v1h-1zM33 12h1v1h-1zM37 12h4v1h-4zM0 13h2v1h-2zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h2v1h-2zM14 13h2v1h-2zM18 13h3v1h-3zM23 13h1v1h-1zM25 13h2v1h-2zM28 13h1v1h-1zM30 13h2v1h-2zM34 13h4v1h-4zM40 13h1v1h-1zM0 14h2v1h-2zM6 14h2v1h-2zM9 14h5v1h-5zM15 14h2v1h-2zM18 14h1v1h-1zM20 14h3v1h-3zM24 14h4v1h-4zM29 14h2v1h-2zM32 14h1v1h-1zM35 14h2v1h-2zM0 15h3v1h-3zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM19 15h1v1h-1zM21 15h3v1h-3zM26 15h1v1h-1zM31 15h1v1h-1zM34 15h2v1h-2zM37 15h1v1h-1zM39 15h1v1h-1zM2 16h6v1h-6zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM16 16h1v1h-1zM20 16h6v1h-6zM27 16h1v1h-1zM29 16h1v1h-1zM33 16h1v1h-1zM35 16h1v1h-1zM38 16h1v1h-1zM0 17h2v1h-2zM3 17h2v1h-2zM9 17h1v1h-1zM11 17h8v1h-8zM20 17h2v1h-2zM23 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM30 17h7v1h-7zM39 17h2v1h-2zM0 18h1v1h-1zM3 18h4v1h-4zM8 18h3v1h-3zM13 18h5v1h-5zM24 18h2v1h-2zM27 18h1v1h-1zM34 18h2v1h-2zM0 19h1v1h-1zM2 19h1v1h-1zM5 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM20 19h4v1h-4zM26 19h1v1h-1zM28 19h1v1h-1zM30 19h1v1h-1zM35 19h3v1h-3zM39 19h2v1h-2zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM22 20h4v1h-4zM29 20h2v1h-2zM32 20h1v1h-1zM37 20h2v1h-2zM0 21h1v1h-1zM3 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM15 21h11v1h-11zM28 21h4v1h-4zM35 21h3v1h-3zM40 21h1v1h-1zM0 22h1v1h-1zM2 22h2v1h-2zM6 22h1v1h-1zM8 22h2v1h-2zM14 22h3v1h-3zM21 22h2v1h-2zM25 22h5v1h-5zM32 22h1v1h-1zM34 22h4v1h-4zM0 23h1v1h-1zM2 23h1v1h-1zM4 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM14 23h3v1h-3zM19 23h3v1h-3zM24 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM31 23h1v1h-1zM33 23h2v1h-2zM36 23h2v1h-2zM39 23h1v1h-1zM0 24h1v1h-1zM2 24h2v1h-2zM5 24h4v1h-4zM10 24h1v1h-1zM12 24h4v1h-4zM19 24h2v1h-2zM24 24h3v1h-3zM29 24h1v1h-1zM32 24h1v1h-1zM35 24h1v1h-1zM38 24h3v1h-3zM4 25h2v1h-2zM11 25h1v1h-1zM14 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM20 25h4v1h-4zM25 25h1v1h-1zM28 25h5v1h-5zM34 25h3v1h-3zM39 25h2v1h-2zM0 26h4v1h-4zM5 26h3v1h-3zM10 26h1v1h-1zM12 26h1v1h-1zM15 26h1v1h-1zM20 26h3v1h-3zM25 26h6v1h-6zM32 26h2v1h-2zM35 26h1v1h-1zM37 26h3v1h-3zM0 27h2v1h-2zM4 27h2v1h-2zM10 27h2v1h-2zM14 27h1v1h-1zM16 27h1v1h-1zM18 27h2v1h-2zM21 27h2v1h-2zM24 27h1v1h-1zM28 27h1v1h-1zM34 27h2v1h-2zM0 28h1v1h-1zM3 28h1v1h-1zM5 28h2v1h-2zM10 28h3v1h-3zM17 28h1v1h-1zM22 28h2v1h-2zM25 28h2v1h-2zM29 28h1v1h-1zM31 28h1v1h-1zM37 28h3v1h-3zM0 29h5v1h-5zM7 29h1v1h-1zM9 29h2v1h-2zM14 29h3v1h-3zM18 29h6v1h-6zM28 29h3v1h-3zM32 29h1v1h-1zM34 29h7v1h-7zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h4v1h-4zM11 30h3v1h-3zM15 30h4v1h-4zM20 30h1v1h-1zM25 30h1v1h-1zM27 30h1v1h-1zM32 30h2v1h-2zM37 30h1v1h-1zM0 31h1v1h-1zM3 31h2v1h-2zM7 31h1v1h-1zM9 31h3v1h-3zM20 31h3v1h-3zM24 31h1v1h-1zM32 31h2v1h-2zM35 31h1v1h-1zM37 31h1v1h-1zM39 31h1v1h-1zM0 32h1v1h-1zM5 32h2v1h-2zM8 32h2v1h-2zM11 32h5v1h-5zM21 32h7v1h-7zM29 32h2v1h-2zM32 32h6v1h-6zM40 32h1v1h-1zM8 33h4v1h-4zM13 33h2v1h-2zM16 33h1v1h-1zM18 33h1v1h-1zM20 33h2v1h-2zM23 33h1v1h-1zM26 33h1v1h-1zM28 33h1v1h-1zM30 33h3v1h-3zM36 33h1v1h-1zM38 33h1v1h-1zM40 33h1v1h-1zM0 34h7v1h-7zM8 34h3v1h-3zM13 34h3v1h-3zM20 34h1v1h-1zM25 34h1v1h-1zM27 34h1v1h-1zM31 34h2v1h-2zM34 34h1v1h-1zM36 34h1v1h-1zM38 34h2v1h-2zM0 35h1v1h-1zM6 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM16 35h1v1h-1zM19 35h1v1h-1zM21 35h1v1h-1zM23 35h2v1h-2zM26 35h3v1h-3zM31 35h2v1h-2zM36 35h1v1h-1zM0 36h1v1h-1zM2 36h3v1h-3zM6 36h1v1h-1zM8 36h4v1h-4zM14 36h5v1h-5zM22 36h1v1h-1zM24 36h6v1h-6zM32 36h5v1h-5zM38 36h1v1h-1zM40 36h1v1h-1zM0 37h1v1h-1zM2 37h3v1h-3zM6 37h1v1h-1zM8 37h2v1h-2zM12 37h1v1h-1zM15 37h2v1h-2zM19 37h5v1h-5zM28 37h2v1h-2zM31 37h1v1h-1zM37 37h2v1h-2zM40 37h1v1h-1zM0 38h1v1h-1zM2 38h3v1h-3zM6 38h1v1h-1zM8 38h1v1h-1zM10 38h1v1h-1zM13 38h1v1h-1zM15 38h4v1h-4zM21 38h1v1h-1zM24 38h1v1h-1zM26 38h4v1h-4zM33 38h2v1h-2zM36 38h3v1h-3zM0 39h1v1h-1zM6 39h1v1h-1zM8 39h2v1h-2zM12 39h1v1h-1zM15 39h2v1h-2zM19 39h1v1h-1zM21 39h2v1h-2zM24 39h1v1h-1zM26 39h3v1h-3zM32 39h1v1h-1zM35 39h1v1h-1zM37 39h1v1h-1zM39 39h1v1h-1zM0 40h7v1h-7zM8 40h1v1h-1zM12 40h3v1h-3zM17 40h2v1h-2zM20 40h1v1h-1zM23 40h1v1h-1zM25 40h3v1h-3zM29 40h1v1h-1zM33 40h1v1h-1zM35 40h1v1h-1zM38 40h1v1h-1z"/></svg><span>Scan with your phone</span></div></details>
+    </section>
+
+    <section class="give">
+      <h2>Swish</h2>
+      <p class="not-phone">For people with a Swedish bank account.</p>
+      <details class="code" name="code-en" open><summary><span class="show">Show QR code</span><span class="hide">Hide QR code</span></summary><div class="scan"><svg class="qr" viewBox="-4 -4 33 33" role="img" aria-label="QR code for Swish" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM9 0h1v1h-1zM11 0h1v1h-1zM14 0h3v1h-3zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM13 1h2v1h-2zM16 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h2v1h-2zM14 2h2v1h-2zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h2v1h-2zM15 4h1v1h-1zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h4v1h-4zM15 5h2v1h-2zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h7v1h-7zM8 7h1v1h-1zM10 7h1v1h-1zM16 7h1v1h-1zM4 8h4v1h-4zM9 8h1v1h-1zM13 8h1v1h-1zM18 8h2v1h-2zM23 8h1v1h-1zM1 9h1v1h-1zM3 9h2v1h-2zM10 9h4v1h-4zM15 9h2v1h-2zM18 9h2v1h-2zM21 9h1v1h-1zM23 9h1v1h-1zM0 10h1v1h-1zM2 10h5v1h-5zM8 10h2v1h-2zM12 10h1v1h-1zM14 10h1v1h-1zM17 10h1v1h-1zM20 10h3v1h-3zM1 11h1v1h-1zM5 11h1v1h-1zM10 11h3v1h-3zM14 11h1v1h-1zM16 11h2v1h-2zM22 11h1v1h-1zM1 12h3v1h-3zM5 12h2v1h-2zM10 12h2v1h-2zM13 12h4v1h-4zM18 12h3v1h-3zM24 12h1v1h-1zM0 13h3v1h-3zM4 13h2v1h-2zM7 13h1v1h-1zM10 13h3v1h-3zM18 13h1v1h-1zM20 13h3v1h-3zM5 14h6v1h-6zM13 14h3v1h-3zM18 14h2v1h-2zM21 14h1v1h-1zM23 14h2v1h-2zM2 15h1v1h-1zM4 15h2v1h-2zM8 15h1v1h-1zM10 15h4v1h-4zM15 15h4v1h-4zM23 15h2v1h-2zM0 16h4v1h-4zM5 16h2v1h-2zM8 16h4v1h-4zM14 16h1v1h-1zM16 16h5v1h-5zM23 16h1v1h-1zM8 17h3v1h-3zM16 17h1v1h-1zM20 17h2v1h-2zM23 17h2v1h-2zM0 18h7v1h-7zM8 18h3v1h-3zM15 18h2v1h-2zM18 18h1v1h-1zM20 18h5v1h-5zM0 19h1v1h-1zM6 19h1v1h-1zM8 19h2v1h-2zM11 19h4v1h-4zM16 19h1v1h-1zM20 19h1v1h-1zM22 19h3v1h-3zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM8 20h3v1h-3zM12 20h1v1h-1zM15 20h10v1h-10zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM10 21h4v1h-4zM16 21h2v1h-2zM20 21h1v1h-1zM24 21h1v1h-1zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM9 22h2v1h-2zM12 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM21 22h3v1h-3zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM11 23h4v1h-4zM16 23h2v1h-2zM19 23h1v1h-1zM22 23h3v1h-3zM0 24h7v1h-7zM13 24h2v1h-2zM17 24h4v1h-4zM22 24h1v1h-1zM24 24h1v1h-1z"/></svg><span>Scan with the Swish app. The number ends in 335.</span></div></details>
+      <p class="on-phone">Prefer Swish? Open this page on a computer and scan the code from there.</p>
+    </section>
+    </div>
+
+    <p><strong>Thank you!</strong></p>
+  </article>
+
+  <article id="da" style="display: none;">
+    <h1>Støt siden</h1>
+
+    <p>Siden er gratis og uden reklamer. Vil du bidrage til arbejdet med den, er du meget velkommen. Det er helt frivilligt, og du får ikke noget ekstra for det.</p>
+    <p>Siden drives af mig, David. Den er uafhængig og <strong>ikke tilknyttet SAS eller EuroBonus</strong>. Intet af bidraget går til dem.</p>
+
+    <div class="ways">
+    <section class="give">
+      <h2>PayPal eller kort</h2>
+      <p>Du vælger selv beløbet. Du behøver ikke en PayPal-konto, hvis du betaler med kort.</p>
+      <a class="give-btn" href="https://www.paypal.com/donate/?business=D3A3CTX77AMCC&amp;no_recurring=1&amp;item_name=Tak+for+din+st%C3%B8tte+til+eurobonus.chiq.se+og+den+videre+udvikling%21&amp;currency_code=SEK" target="_blank" rel="noopener">Bidrag med PayPal eller kort</a>
+      <details class="code" name="code-da" open><summary><span class="show">Vis QR-kode</span><span class="hide">Skjul QR-kode</span></summary><div class="scan"><svg class="qr" viewBox="-4 -4 49 49" role="img" aria-label="QR-kode til PayPal" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM9 0h1v1h-1zM11 0h1v1h-1zM13 0h1v1h-1zM16 0h2v1h-2zM19 0h1v1h-1zM21 0h3v1h-3zM25 0h1v1h-1zM28 0h1v1h-1zM30 0h2v1h-2zM34 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM13 1h3v1h-3zM17 1h1v1h-1zM20 1h3v1h-3zM25 1h3v1h-3zM29 1h2v1h-2zM34 1h1v1h-1zM40 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM10 2h1v1h-1zM13 2h1v1h-1zM19 2h6v1h-6zM27 2h2v1h-2zM30 2h1v1h-1zM32 2h1v1h-1zM34 2h1v1h-1zM36 2h3v1h-3zM40 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM20 3h1v1h-1zM24 3h4v1h-4zM29 3h3v1h-3zM34 3h1v1h-1zM36 3h3v1h-3zM40 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h2v1h-2zM12 4h1v1h-1zM15 4h1v1h-1zM18 4h1v1h-1zM20 4h2v1h-2zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h2v1h-2zM32 4h1v1h-1zM34 4h1v1h-1zM36 4h3v1h-3zM40 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h4v1h-4zM14 5h2v1h-2zM17 5h1v1h-1zM20 5h1v1h-1zM26 5h4v1h-4zM32 5h1v1h-1zM34 5h1v1h-1zM40 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM34 6h7v1h-7zM9 7h4v1h-4zM14 7h2v1h-2zM21 7h4v1h-4zM26 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM0 8h5v1h-5zM6 8h3v1h-3zM10 8h2v1h-2zM13 8h4v1h-4zM19 8h2v1h-2zM25 8h1v1h-1zM28 8h2v1h-2zM33 8h1v1h-1zM35 8h1v1h-1zM37 8h1v1h-1zM39 8h1v1h-1zM1 9h2v1h-2zM4 9h2v1h-2zM8 9h1v1h-1zM11 9h2v1h-2zM16 9h1v1h-1zM18 9h2v1h-2zM21 9h3v1h-3zM28 9h1v1h-1zM30 9h3v1h-3zM34 9h4v1h-4zM40 9h1v1h-1zM0 10h3v1h-3zM5 10h2v1h-2zM9 10h1v1h-1zM11 10h2v1h-2zM15 10h4v1h-4zM22 10h1v1h-1zM26 10h4v1h-4zM32 10h1v1h-1zM35 10h1v1h-1zM1 11h1v1h-1zM3 11h3v1h-3zM8 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM21 11h1v1h-1zM26 11h2v1h-2zM30 11h1v1h-1zM35 11h3v1h-3zM2 12h3v1h-3zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM17 12h1v1h-1zM19 12h2v1h-2zM22 12h1v1h-1zM25 12h3v1h-3zM29 12h1v1h-1zM33 12h1v1h-1zM37 12h4v1h-4zM0 13h2v1h-2zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h2v1h-2zM14 13h2v1h-2zM18 13h3v1h-3zM23 13h1v1h-1zM25 13h2v1h-2zM28 13h1v1h-1zM30 13h2v1h-2zM34 13h4v1h-4zM40 13h1v1h-1zM0 14h2v1h-2zM6 14h2v1h-2zM9 14h5v1h-5zM15 14h2v1h-2zM18 14h1v1h-1zM20 14h3v1h-3zM24 14h4v1h-4zM29 14h2v1h-2zM32 14h1v1h-1zM35 14h2v1h-2zM0 15h3v1h-3zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM19 15h1v1h-1zM21 15h3v1h-3zM26 15h1v1h-1zM31 15h1v1h-1zM34 15h2v1h-2zM37 15h1v1h-1zM39 15h1v1h-1zM2 16h6v1h-6zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM16 16h1v1h-1zM20 16h6v1h-6zM27 16h1v1h-1zM29 16h1v1h-1zM33 16h1v1h-1zM35 16h1v1h-1zM38 16h1v1h-1zM0 17h2v1h-2zM3 17h2v1h-2zM9 17h1v1h-1zM11 17h8v1h-8zM20 17h2v1h-2zM23 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM30 17h7v1h-7zM39 17h2v1h-2zM0 18h1v1h-1zM3 18h4v1h-4zM8 18h3v1h-3zM13 18h5v1h-5zM24 18h2v1h-2zM27 18h1v1h-1zM34 18h2v1h-2zM0 19h1v1h-1zM2 19h1v1h-1zM5 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM20 19h4v1h-4zM26 19h1v1h-1zM28 19h1v1h-1zM30 19h1v1h-1zM35 19h3v1h-3zM39 19h2v1h-2zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM22 20h4v1h-4zM29 20h2v1h-2zM32 20h1v1h-1zM37 20h2v1h-2zM0 21h1v1h-1zM3 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM15 21h11v1h-11zM28 21h4v1h-4zM35 21h3v1h-3zM40 21h1v1h-1zM0 22h1v1h-1zM2 22h2v1h-2zM6 22h1v1h-1zM8 22h2v1h-2zM14 22h3v1h-3zM21 22h2v1h-2zM25 22h5v1h-5zM32 22h1v1h-1zM34 22h4v1h-4zM0 23h1v1h-1zM2 23h1v1h-1zM4 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM14 23h3v1h-3zM19 23h3v1h-3zM24 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM31 23h1v1h-1zM33 23h2v1h-2zM36 23h2v1h-2zM39 23h1v1h-1zM0 24h1v1h-1zM2 24h2v1h-2zM5 24h4v1h-4zM10 24h1v1h-1zM12 24h4v1h-4zM19 24h2v1h-2zM24 24h3v1h-3zM29 24h1v1h-1zM32 24h1v1h-1zM35 24h1v1h-1zM38 24h3v1h-3zM4 25h2v1h-2zM11 25h1v1h-1zM14 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM20 25h4v1h-4zM25 25h1v1h-1zM28 25h5v1h-5zM34 25h3v1h-3zM39 25h2v1h-2zM0 26h4v1h-4zM5 26h3v1h-3zM10 26h1v1h-1zM12 26h1v1h-1zM15 26h1v1h-1zM20 26h3v1h-3zM25 26h6v1h-6zM32 26h2v1h-2zM35 26h1v1h-1zM37 26h3v1h-3zM0 27h2v1h-2zM4 27h2v1h-2zM10 27h2v1h-2zM14 27h1v1h-1zM16 27h1v1h-1zM18 27h2v1h-2zM21 27h2v1h-2zM24 27h1v1h-1zM28 27h1v1h-1zM34 27h2v1h-2zM0 28h1v1h-1zM3 28h1v1h-1zM5 28h2v1h-2zM10 28h3v1h-3zM17 28h1v1h-1zM22 28h2v1h-2zM25 28h2v1h-2zM29 28h1v1h-1zM31 28h1v1h-1zM37 28h3v1h-3zM0 29h5v1h-5zM7 29h1v1h-1zM9 29h2v1h-2zM14 29h3v1h-3zM18 29h6v1h-6zM28 29h3v1h-3zM32 29h1v1h-1zM34 29h7v1h-7zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h4v1h-4zM11 30h3v1h-3zM15 30h4v1h-4zM20 30h1v1h-1zM25 30h1v1h-1zM27 30h1v1h-1zM32 30h2v1h-2zM37 30h1v1h-1zM0 31h1v1h-1zM3 31h2v1h-2zM7 31h1v1h-1zM9 31h3v1h-3zM20 31h3v1h-3zM24 31h1v1h-1zM32 31h2v1h-2zM35 31h1v1h-1zM37 31h1v1h-1zM39 31h1v1h-1zM0 32h1v1h-1zM5 32h2v1h-2zM8 32h2v1h-2zM11 32h5v1h-5zM21 32h7v1h-7zM29 32h2v1h-2zM32 32h6v1h-6zM40 32h1v1h-1zM8 33h4v1h-4zM13 33h2v1h-2zM16 33h1v1h-1zM18 33h1v1h-1zM20 33h2v1h-2zM23 33h1v1h-1zM26 33h1v1h-1zM28 33h1v1h-1zM30 33h3v1h-3zM36 33h1v1h-1zM38 33h1v1h-1zM40 33h1v1h-1zM0 34h7v1h-7zM8 34h3v1h-3zM13 34h3v1h-3zM20 34h1v1h-1zM25 34h1v1h-1zM27 34h1v1h-1zM31 34h2v1h-2zM34 34h1v1h-1zM36 34h1v1h-1zM38 34h2v1h-2zM0 35h1v1h-1zM6 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM16 35h1v1h-1zM19 35h1v1h-1zM21 35h1v1h-1zM23 35h2v1h-2zM26 35h3v1h-3zM31 35h2v1h-2zM36 35h1v1h-1zM0 36h1v1h-1zM2 36h3v1h-3zM6 36h1v1h-1zM8 36h4v1h-4zM14 36h5v1h-5zM22 36h1v1h-1zM24 36h6v1h-6zM32 36h5v1h-5zM38 36h1v1h-1zM40 36h1v1h-1zM0 37h1v1h-1zM2 37h3v1h-3zM6 37h1v1h-1zM8 37h2v1h-2zM12 37h1v1h-1zM15 37h2v1h-2zM19 37h5v1h-5zM28 37h2v1h-2zM31 37h1v1h-1zM37 37h2v1h-2zM40 37h1v1h-1zM0 38h1v1h-1zM2 38h3v1h-3zM6 38h1v1h-1zM8 38h1v1h-1zM10 38h1v1h-1zM13 38h1v1h-1zM15 38h4v1h-4zM21 38h1v1h-1zM24 38h1v1h-1zM26 38h4v1h-4zM33 38h2v1h-2zM36 38h3v1h-3zM0 39h1v1h-1zM6 39h1v1h-1zM8 39h2v1h-2zM12 39h1v1h-1zM15 39h2v1h-2zM19 39h1v1h-1zM21 39h2v1h-2zM24 39h1v1h-1zM26 39h3v1h-3zM32 39h1v1h-1zM35 39h1v1h-1zM37 39h1v1h-1zM39 39h1v1h-1zM0 40h7v1h-7zM8 40h1v1h-1zM12 40h3v1h-3zM17 40h2v1h-2zM20 40h1v1h-1zM23 40h1v1h-1zM25 40h3v1h-3zM29 40h1v1h-1zM33 40h1v1h-1zM35 40h1v1h-1zM38 40h1v1h-1z"/></svg><span>Scan med telefonen</span></div></details>
+    </section>
+    </div>
+
+    <p><strong>Tak!</strong></p>
+  </article>
+
+  <article id="nb" style="display: none;">
+    <h1>Støtt siden</h1>
+
+    <p>Siden er gratis og uten reklame. Vil du bidra til arbeidet med den, er du hjertelig velkommen. Det er helt frivillig, og du får ikke noe ekstra for det.</p>
+    <p>Siden drives av meg, David. Den er uavhengig og <strong>ikke tilknyttet SAS eller EuroBonus</strong>. Ingenting av bidraget går til dem.</p>
+
+    <div class="ways">
+    <section class="give">
+      <h2>PayPal eller kort</h2>
+      <p>Du velger selv beløpet. Du trenger ikke PayPal-konto hvis du betaler med kort.</p>
+      <a class="give-btn" href="https://www.paypal.com/donate/?business=D3A3CTX77AMCC&amp;no_recurring=1&amp;item_name=Takk+for+st%C3%B8tten+til+eurobonus.chiq.se+og+den+videre+utviklingen%21&amp;currency_code=SEK" target="_blank" rel="noopener">Bidra med PayPal eller kort</a>
+      <details class="code" name="code-nb" open><summary><span class="show">Vis QR-kode</span><span class="hide">Skjul QR-kode</span></summary><div class="scan"><svg class="qr" viewBox="-4 -4 49 49" role="img" aria-label="QR-kode til PayPal" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM9 0h1v1h-1zM11 0h1v1h-1zM13 0h1v1h-1zM16 0h2v1h-2zM19 0h1v1h-1zM21 0h3v1h-3zM25 0h1v1h-1zM28 0h1v1h-1zM30 0h2v1h-2zM34 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM13 1h3v1h-3zM17 1h1v1h-1zM20 1h3v1h-3zM25 1h3v1h-3zM29 1h2v1h-2zM34 1h1v1h-1zM40 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM10 2h1v1h-1zM13 2h1v1h-1zM19 2h6v1h-6zM27 2h2v1h-2zM30 2h1v1h-1zM32 2h1v1h-1zM34 2h1v1h-1zM36 2h3v1h-3zM40 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM20 3h1v1h-1zM24 3h4v1h-4zM29 3h3v1h-3zM34 3h1v1h-1zM36 3h3v1h-3zM40 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h2v1h-2zM12 4h1v1h-1zM15 4h1v1h-1zM18 4h1v1h-1zM20 4h2v1h-2zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h2v1h-2zM32 4h1v1h-1zM34 4h1v1h-1zM36 4h3v1h-3zM40 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h4v1h-4zM14 5h2v1h-2zM17 5h1v1h-1zM20 5h1v1h-1zM26 5h4v1h-4zM32 5h1v1h-1zM34 5h1v1h-1zM40 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM34 6h7v1h-7zM9 7h4v1h-4zM14 7h2v1h-2zM21 7h4v1h-4zM26 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM0 8h5v1h-5zM6 8h3v1h-3zM10 8h2v1h-2zM13 8h4v1h-4zM19 8h2v1h-2zM25 8h1v1h-1zM28 8h2v1h-2zM33 8h1v1h-1zM35 8h1v1h-1zM37 8h1v1h-1zM39 8h1v1h-1zM1 9h2v1h-2zM4 9h2v1h-2zM8 9h1v1h-1zM11 9h2v1h-2zM16 9h1v1h-1zM18 9h2v1h-2zM21 9h3v1h-3zM28 9h1v1h-1zM30 9h3v1h-3zM34 9h4v1h-4zM40 9h1v1h-1zM0 10h3v1h-3zM5 10h2v1h-2zM9 10h1v1h-1zM11 10h2v1h-2zM15 10h4v1h-4zM22 10h1v1h-1zM26 10h4v1h-4zM32 10h1v1h-1zM35 10h1v1h-1zM1 11h1v1h-1zM3 11h3v1h-3zM8 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM21 11h1v1h-1zM26 11h2v1h-2zM30 11h1v1h-1zM35 11h3v1h-3zM2 12h3v1h-3zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM17 12h1v1h-1zM19 12h2v1h-2zM22 12h1v1h-1zM25 12h3v1h-3zM29 12h1v1h-1zM33 12h1v1h-1zM37 12h4v1h-4zM0 13h2v1h-2zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h2v1h-2zM14 13h2v1h-2zM18 13h3v1h-3zM23 13h1v1h-1zM25 13h2v1h-2zM28 13h1v1h-1zM30 13h2v1h-2zM34 13h4v1h-4zM40 13h1v1h-1zM0 14h2v1h-2zM6 14h2v1h-2zM9 14h5v1h-5zM15 14h2v1h-2zM18 14h1v1h-1zM20 14h3v1h-3zM24 14h4v1h-4zM29 14h2v1h-2zM32 14h1v1h-1zM35 14h2v1h-2zM0 15h3v1h-3zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM19 15h1v1h-1zM21 15h3v1h-3zM26 15h1v1h-1zM31 15h1v1h-1zM34 15h2v1h-2zM37 15h1v1h-1zM39 15h1v1h-1zM2 16h6v1h-6zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM16 16h1v1h-1zM20 16h6v1h-6zM27 16h1v1h-1zM29 16h1v1h-1zM33 16h1v1h-1zM35 16h1v1h-1zM38 16h1v1h-1zM0 17h2v1h-2zM3 17h2v1h-2zM9 17h1v1h-1zM11 17h8v1h-8zM20 17h2v1h-2zM23 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM30 17h7v1h-7zM39 17h2v1h-2zM0 18h1v1h-1zM3 18h4v1h-4zM8 18h3v1h-3zM13 18h5v1h-5zM24 18h2v1h-2zM27 18h1v1h-1zM34 18h2v1h-2zM0 19h1v1h-1zM2 19h1v1h-1zM5 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM20 19h4v1h-4zM26 19h1v1h-1zM28 19h1v1h-1zM30 19h1v1h-1zM35 19h3v1h-3zM39 19h2v1h-2zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM22 20h4v1h-4zM29 20h2v1h-2zM32 20h1v1h-1zM37 20h2v1h-2zM0 21h1v1h-1zM3 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM15 21h11v1h-11zM28 21h4v1h-4zM35 21h3v1h-3zM40 21h1v1h-1zM0 22h1v1h-1zM2 22h2v1h-2zM6 22h1v1h-1zM8 22h2v1h-2zM14 22h3v1h-3zM21 22h2v1h-2zM25 22h5v1h-5zM32 22h1v1h-1zM34 22h4v1h-4zM0 23h1v1h-1zM2 23h1v1h-1zM4 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM14 23h3v1h-3zM19 23h3v1h-3zM24 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM31 23h1v1h-1zM33 23h2v1h-2zM36 23h2v1h-2zM39 23h1v1h-1zM0 24h1v1h-1zM2 24h2v1h-2zM5 24h4v1h-4zM10 24h1v1h-1zM12 24h4v1h-4zM19 24h2v1h-2zM24 24h3v1h-3zM29 24h1v1h-1zM32 24h1v1h-1zM35 24h1v1h-1zM38 24h3v1h-3zM4 25h2v1h-2zM11 25h1v1h-1zM14 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM20 25h4v1h-4zM25 25h1v1h-1zM28 25h5v1h-5zM34 25h3v1h-3zM39 25h2v1h-2zM0 26h4v1h-4zM5 26h3v1h-3zM10 26h1v1h-1zM12 26h1v1h-1zM15 26h1v1h-1zM20 26h3v1h-3zM25 26h6v1h-6zM32 26h2v1h-2zM35 26h1v1h-1zM37 26h3v1h-3zM0 27h2v1h-2zM4 27h2v1h-2zM10 27h2v1h-2zM14 27h1v1h-1zM16 27h1v1h-1zM18 27h2v1h-2zM21 27h2v1h-2zM24 27h1v1h-1zM28 27h1v1h-1zM34 27h2v1h-2zM0 28h1v1h-1zM3 28h1v1h-1zM5 28h2v1h-2zM10 28h3v1h-3zM17 28h1v1h-1zM22 28h2v1h-2zM25 28h2v1h-2zM29 28h1v1h-1zM31 28h1v1h-1zM37 28h3v1h-3zM0 29h5v1h-5zM7 29h1v1h-1zM9 29h2v1h-2zM14 29h3v1h-3zM18 29h6v1h-6zM28 29h3v1h-3zM32 29h1v1h-1zM34 29h7v1h-7zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h4v1h-4zM11 30h3v1h-3zM15 30h4v1h-4zM20 30h1v1h-1zM25 30h1v1h-1zM27 30h1v1h-1zM32 30h2v1h-2zM37 30h1v1h-1zM0 31h1v1h-1zM3 31h2v1h-2zM7 31h1v1h-1zM9 31h3v1h-3zM20 31h3v1h-3zM24 31h1v1h-1zM32 31h2v1h-2zM35 31h1v1h-1zM37 31h1v1h-1zM39 31h1v1h-1zM0 32h1v1h-1zM5 32h2v1h-2zM8 32h2v1h-2zM11 32h5v1h-5zM21 32h7v1h-7zM29 32h2v1h-2zM32 32h6v1h-6zM40 32h1v1h-1zM8 33h4v1h-4zM13 33h2v1h-2zM16 33h1v1h-1zM18 33h1v1h-1zM20 33h2v1h-2zM23 33h1v1h-1zM26 33h1v1h-1zM28 33h1v1h-1zM30 33h3v1h-3zM36 33h1v1h-1zM38 33h1v1h-1zM40 33h1v1h-1zM0 34h7v1h-7zM8 34h3v1h-3zM13 34h3v1h-3zM20 34h1v1h-1zM25 34h1v1h-1zM27 34h1v1h-1zM31 34h2v1h-2zM34 34h1v1h-1zM36 34h1v1h-1zM38 34h2v1h-2zM0 35h1v1h-1zM6 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM16 35h1v1h-1zM19 35h1v1h-1zM21 35h1v1h-1zM23 35h2v1h-2zM26 35h3v1h-3zM31 35h2v1h-2zM36 35h1v1h-1zM0 36h1v1h-1zM2 36h3v1h-3zM6 36h1v1h-1zM8 36h4v1h-4zM14 36h5v1h-5zM22 36h1v1h-1zM24 36h6v1h-6zM32 36h5v1h-5zM38 36h1v1h-1zM40 36h1v1h-1zM0 37h1v1h-1zM2 37h3v1h-3zM6 37h1v1h-1zM8 37h2v1h-2zM12 37h1v1h-1zM15 37h2v1h-2zM19 37h5v1h-5zM28 37h2v1h-2zM31 37h1v1h-1zM37 37h2v1h-2zM40 37h1v1h-1zM0 38h1v1h-1zM2 38h3v1h-3zM6 38h1v1h-1zM8 38h1v1h-1zM10 38h1v1h-1zM13 38h1v1h-1zM15 38h4v1h-4zM21 38h1v1h-1zM24 38h1v1h-1zM26 38h4v1h-4zM33 38h2v1h-2zM36 38h3v1h-3zM0 39h1v1h-1zM6 39h1v1h-1zM8 39h2v1h-2zM12 39h1v1h-1zM15 39h2v1h-2zM19 39h1v1h-1zM21 39h2v1h-2zM24 39h1v1h-1zM26 39h3v1h-3zM32 39h1v1h-1zM35 39h1v1h-1zM37 39h1v1h-1zM39 39h1v1h-1zM0 40h7v1h-7zM8 40h1v1h-1zM12 40h3v1h-3zM17 40h2v1h-2zM20 40h1v1h-1zM23 40h1v1h-1zM25 40h3v1h-3zM29 40h1v1h-1zM33 40h1v1h-1zM35 40h1v1h-1zM38 40h1v1h-1z"/></svg><span>Skann med telefonen</span></div></details>
+    </section>
+    </div>
+
+    <p><strong>Takk!</strong></p>
+  </article>
+</div>
+
+<div class="sas-container">
+  <footer class="sas-footer">
+    <div>
+      <span id="footer-unaffiliated-sv">Oberoende sida, inte ansluten till SAS eller EuroBonus.</span><span id="footer-unaffiliated-da" style="display: none;">Uafhængig side, ikke tilknyttet SAS eller EuroBonus.</span><span id="footer-unaffiliated-nb" style="display: none;">Uavhengig side, ikke tilknyttet SAS eller EuroBonus.</span>
+      <span id="footer-unaffiliated-en" style="display: none;">Independent site, not affiliated with SAS or EuroBonus.</span>
+    </div>
+    <div class="sas-footer-right">
+      <a href="/"><span id="footer-home-sv">Hem</span><span id="footer-home-da" style="display: none;">Forside</span><span id="footer-home-nb" style="display: none;">Forsiden</span><span id="footer-home-en" style="display: none;">Home</span></a>
+      ·
+      <a href="about.html"><span id="footer-about-sv">Om sidan</span><span id="footer-about-da" style="display: none;">Om siden</span><span id="footer-about-nb" style="display: none;">Om siden</span><span id="footer-about-en" style="display: none;">About</span></a>
+      ·
+      <a href="nytt.html"><span id="footer-news-sv">Nytt</span><span id="footer-news-da" style="display: none;">Nyt</span><span id="footer-news-nb" style="display: none;">Nytt</span><span id="footer-news-en" style="display: none;">What's new</span></a>
+      ·
+      <a href="privacy.html"><span id="footer-privacy-sv">Integritet</span><span id="footer-privacy-da" style="display: none;">Privatliv</span><span id="footer-privacy-nb" style="display: none;">Personvern</span><span id="footer-privacy-en" style="display: none;">Privacy</span></a>
+      ·
+      <span aria-current="page"><span id="footer-support-sv">Stöd sidan</span><span id="footer-support-da" style="display: none;">Støt siden</span><span id="footer-support-nb" style="display: none;">Støtt siden</span><span id="footer-support-en" style="display: none;">Support the site</span></span>
+      ·
+      <a href="feed-se.xml"><span id="footer-rss-sv">RSS-flöde</span><span id="footer-rss-da" style="display: none;">RSS-feed</span><span id="footer-rss-nb" style="display: none;">RSS-feed</span><span id="footer-rss-en" style="display: none;">RSS feed</span></a>
+      ·
+      <span>© 2026 David Kifarkis</span>
+    </div>
+  </footer>
+</div>
+
+<script src="site.js"></script>
+<script src="news.js" defer></script>
+
+
+</body>
+</html>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-H1yQL3+5WwkxHqAUI+V9NzNc79TIXiGMQo6Gins31Nw='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2JIXhwoiZLWd9DU3xXsUUDY/pE24Ksaapy/WPbtqPqM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -19,6 +19,14 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>
+(function () {
+  try {
+    var theme = localStorage.getItem('sas-theme');
+    if (theme === 'dark' || theme === 'light') document.documentElement.setAttribute('data-theme', theme);
+  } catch (e) {}
+})();
+</script>
 <style>
 :root {
   --bg: #faf9f7; --surface: #ffffff;
@@ -52,14 +60,18 @@ body {
 .article-container { width: 100%; max-width: 640px; margin: 0 auto; padding: 32px 24px 0; flex: 1 0 auto; }
 
 .sas-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; gap: 24px; flex-wrap: wrap; padding-top: 32px; }
-.sas-title { display: inline-flex; align-items: center; gap: 0.35em; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; margin: 0; color: var(--text); text-decoration: none; }
+.sas-menu { position: relative; }
+.sas-toggle.sas-menu-btn { display: inline-flex; align-items: center; gap: 9px; color: var(--text); }
+.sas-menu-btn svg { width: 18px; height: 18px; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.sas-title > span { display: block; text-box: trim-both cap alphabetic; }
+@supports not (text-box: trim-both cap alphabetic) { .sas-title .sas-mark { position: relative; top: 0.06em; } }
+.sas-title { min-height: 1.5em; line-height: 1.5; display: inline-flex; align-items: center; gap: 0.35em; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; margin: 0; color: var(--text); text-decoration: none; }
 .sas-mark { width: 1.15em; height: 1.15em; flex: none; }
 .sas-mark-r { fill: var(--accent); stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
 .sas-mark-p { fill: var(--accent); }
 .sas-mark-i { fill: var(--bg); }
 .sas-title:hover { color: var(--accent); }
 .sas-header-controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.sas-header-select { font-family: inherit; font-size: 13px; padding: 7px 12px; border: 0.5px solid var(--border-strong); border-radius: 999px; background: var(--surface); color: var(--text); cursor: pointer; }
 .sas-toggle { background: none; border: 0.5px solid var(--border-strong); color: var(--text-muted); padding: 7px 14px; border-radius: 999px; font-size: 13px; cursor: pointer; font-family: inherit; }
 .sas-toggle:hover { color: var(--text); }
 .sas-news { position: relative; }
@@ -87,13 +99,18 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
   body { padding: 0 0 48px; }
   .sas-container { padding: 0 14px; }
   .article-container { padding: 24px 14px 0; }
-  .sas-header { padding-top: 20px; }
-  .sas-header-select { padding: 6px 8px; font-size: 12px; }
+  .sas-header { padding-top: 12px; gap: 8px; align-items: center; flex-wrap: nowrap; }
+  .sas-title { font-size: 20px; white-space: nowrap; }
+  .sas-title .sas-mark { display: none; }
+  .sas-header-controls { flex-wrap: nowrap; }
   .sas-toggle { padding: 6px 10px; font-size: 12px; }
   .sas-news { padding: 6px 6px; border-color: transparent; }
   .sas-news-long { display: none; }
   .sas-news-short { display: inline; }
   .sas-footer { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+@media (max-width: 340px) {
+  .sas-title { font-size: 17px; }
 }
 </style>
 </head>
@@ -101,12 +118,10 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
 
 <div class="sas-container">
   <div class="sas-header">
-    <a class="sas-title" href="/"><svg class="sas-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><polygon class="sas-mark-r" points="32,3 37.67,7.14 44.58,5.87 47.9,12.06 54.67,13.92 54.97,20.94 60.27,25.55 57.5,32 60.27,38.45 54.97,43.06 54.67,50.08 47.9,51.94 44.58,58.13 37.67,56.86 32,61 26.33,56.86 19.42,58.13 16.1,51.94 9.33,50.08 9.03,43.06 3.73,38.45 6.5,32 3.73,25.55 9.03,20.94 9.33,13.92 16.1,12.06 19.42,5.87 26.33,7.14"/><circle class="sas-mark-i" cx="32" cy="32" r="19"/><path class="sas-mark-p" transform="translate(32 32) rotate(45) scale(0.5) translate(-32 -31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg>EuroBonus Shopping</a>
+    <a class="sas-title" href="/"><svg class="sas-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><polygon class="sas-mark-r" points="32,3 37.67,7.14 44.58,5.87 47.9,12.06 54.67,13.92 54.97,20.94 60.27,25.55 57.5,32 60.27,38.45 54.97,43.06 54.67,50.08 47.9,51.94 44.58,58.13 37.67,56.86 32,61 26.33,56.86 19.42,58.13 16.1,51.94 9.33,50.08 9.03,43.06 3.73,38.45 6.5,32 3.73,25.55 9.03,20.94 9.33,13.92 16.1,12.06 19.42,5.87 26.33,7.14"/><circle class="sas-mark-i" cx="32" cy="32" r="19"/><path class="sas-mark-p" transform="translate(32 32) rotate(45) scale(0.5) translate(-32 -31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg><span>EuroBonus Shopping</span></a>
     <div class="sas-header-controls">
-      <select class="sas-header-select" id="country-select" aria-label="Country"></select>
-      <select class="sas-header-select" id="language-select" aria-label="Language"></select>
       <a class="sas-toggle sas-news" href="nytt.html"><span id="nav-news-sv">Nytt</span><span id="nav-news-en" style="display: none;"><span class="sas-news-long">What's new</span><span class="sas-news-short">News</span></span><span class="sas-news-dot"></span></a>
-      <button class="sas-toggle" id="theme-toggle">Dark mode</button>
+      <div class="sas-menu" id="menu"><button class="sas-toggle sas-menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Meny (SE)"><span id="menu-country">SE</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg></button></div>
     </div>
   </div>
 </div>
@@ -118,7 +133,8 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <p>Kort version: inga namn eller konton. Slår du på notiser eller mejl sparas bara det som behövs för att skicka dem — se Notiser och Mejl nedan.</p>
 
     <h2>Vad lagras i din webbläsare?</h2>
-    <p>Bara det du själv använder: vilket tema du valt (mörkt eller ljust), vilka butiker du sparat som favoriter och — om du slagit på notiser — vilka butiker du bevakar och ett slumpat id. Bevakar du via mejl sparas även din e-postadress lokalt, så att den är ifylld nästa gång. Allt sparas lokalt med <code>localStorage</code>. Tema och favoriter skickas aldrig till mig; bevakningarna skickas bara om du slår på notiser eller mejl.</p>
+    <p>Bara det du själv använder: vilket tema du valt (mörkt eller ljust), vilket land och språk du valt, vilka butiker du sparat som favoriter och — om du slagit på notiser — vilka butiker du bevakar och ett slumpat id. Bevakar du via mejl sparas även din e-postadress lokalt, så att den är ifylld nästa gång. Allt sparas lokalt med <code>localStorage</code>. Tema, land, språk och favoriter sparas inte hos mig; bevakningarna skickas bara om du slår på notiser eller mejl.</p>
+    <p>Har du inte valt land tittar sidan på vilket språk webbläsaren är inställd på, för att börja i Danmark, Norge eller Finland. Det sker i din webbläsare och sparas inte.</p>
 
     <h2>Notiser</h2>
     <p>Trycker du på Bevaka i en butik frågar webbläsaren om lov att visa notiser. Säger du ja skapar webbläsarens push-tjänst (Google, Apple eller Mozilla beroende på webbläsare) en push-adress för just den här sidan. Den adressen, ett slumpat id, vilka butiker du bevakar, en eventuell lägstanivå och ditt språk sparas hos Cloudflare så att sidan kan skicka notisen när en bevakad butik får en kampanj eller ett lägre pris. Inget namn, ingen e-post och ingen IP-adress sparas.</p>
@@ -147,6 +163,9 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <h2>E-post</h2>
     <p>Om du mejlar <a href="mailto:eurobonus@chiq.se">eurobonus@chiq.se</a> hanteras din e-post bara för att svara dig. Den säljs inte, delas inte och används inte till något annat.</p>
 
+    <h2>Stöd till sidan</h2>
+    <p>Väljer du att stödja sidan med PayPal eller Swish sker betalningen hos dem, inte här. Ingenting laddas från dem innan du själv klickar eller skannar. Jag ser det de visar mottagaren, till exempel ditt namn, beloppet och din e-postadress eller ditt telefonnummer. Uppgifterna används bara för att hantera bidraget och bokföra det. PayPal, Swish och din bank har egna integritetspolicyer.</p>
+
     <h2>Extern data</h2>
     <p>Butiks- och produktdatan hämtas automatiskt från EuroBonus publika sidor, en källa per flik. Den hämtningen sker på en server, inte i din webbläsare.</p>
 
@@ -168,7 +187,8 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <p>Short version: no names or accounts. If you turn on notifications or e-mails, only what is needed to send them is stored — see Notifications and E-mail below.</p>
 
     <h2>What's stored in your browser?</h2>
-    <p>Only what you use: your chosen theme (dark or light), the shops you've saved as favourites and — if you've turned on notifications — the shops you watch and a random id. If you watch by e-mail, your e-mail address is also saved locally so it's filled in next time. All of it is saved locally with <code>localStorage</code>. Theme and favourites are never sent to me; your watched shops are only sent if you turn on notifications or e-mails.</p>
+    <p>Only what you use: your chosen theme (dark or light), the country and language you chose, the shops you've saved as favourites and — if you've turned on notifications — the shops you watch and a random id. If you watch by e-mail, your e-mail address is also saved locally so it's filled in next time. All of it is saved locally with <code>localStorage</code>. Theme, country, language and favourites are not stored by me; your watched shops are only sent if you turn on notifications or e-mails.</p>
+    <p>If you haven't chosen a country, the site looks at which language your browser is set to, so it can start in Denmark, Norway or Finland. This happens in your browser and is not stored.</p>
 
     <h2>Notifications</h2>
     <p>When you tap Watch on a shop, your browser asks for permission to show notifications. If you agree, your browser's push service (Google, Apple or Mozilla, depending on the browser) creates a push address for this site. That address, a random id, the shops you watch, an optional minimum level and your language are stored with Cloudflare so the site can notify you when a watched shop starts a campaign or lowers its price. No name, e-mail or IP address is stored.</p>
@@ -196,6 +216,9 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
 
     <h2>Email</h2>
     <p>If you email <a href="mailto:eurobonus@chiq.se">eurobonus@chiq.se</a>, your email is used only to reply to you. Not sold, not shared, not used for anything else.</p>
+
+    <h2>Supporting the site</h2>
+    <p>If you choose to support the site with PayPal or Swish, the payment happens with them, not here. Nothing is loaded from them until you click or scan. I see what they show the recipient, such as your name, the amount and your e-mail address or phone number. That is only used to handle the contribution and keep the accounts. PayPal, Swish and your bank have their own privacy policies.</p>
 
     <h2>External data</h2>
     <p>Shop and product data is fetched automatically from the EuroBonus public pages, one source per tab. That fetching happens on a server, not in your browser.</p>
@@ -228,6 +251,8 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
       ·
       <span aria-current="page"><span id="footer-privacy-sv">Integritet</span><span id="footer-privacy-en" style="display: none;">Privacy</span></span>
       ·
+      <a href="stod.html"><span id="footer-support-sv">Stöd sidan</span><span id="footer-support-en" style="display: none;">Support the site</span></a>
+      ·
       <a href="feed-se.xml"><span id="footer-rss-sv">RSS-flöde</span><span id="footer-rss-en" style="display: none;">RSS feed</span></a>
       ·
       <span>© 2026 David Kifarkis</span>
@@ -235,77 +260,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
   </footer>
 </div>
 
-<script>
-(function() {
-  var COUNTRIES = [
-    { code: 'SE', local_lang: 'sv', name: 'Sverige', languages: ['sv', 'en'] },
-    { code: 'DK', local_lang: 'da', name: 'Danmark', languages: ['da', 'en'] },
-    { code: 'NO', local_lang: 'nb', name: 'Norge',   languages: ['nb', 'en'] },
-    { code: 'FI', local_lang: 'en', name: 'Suomi',   languages: ['en'] }
-  ];
-
-  var root = document.documentElement;
-  var toggle = document.getElementById('theme-toggle');
-  function prefersDark() { return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches; }
-  function isDark() {
-    var t = root.getAttribute('data-theme');
-    if (t === 'dark') return true;
-    if (t === 'light') return false;
-    return prefersDark();
-  }
-  function setToggleLabel() { toggle.textContent = isDark() ? 'Light mode' : 'Dark mode'; }
-  try {
-    var stored = localStorage.getItem('sas-theme');
-    if (stored === 'dark' || stored === 'light') root.setAttribute('data-theme', stored);
-  } catch (e) {}
-  setToggleLabel();
-  toggle.addEventListener('click', function() {
-    var next = isDark() ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    try { localStorage.setItem('sas-theme', next); } catch (e) {}
-    setToggleLabel();
-  });
-
-  var current = 'sv';
-
-  function applyLang() {
-    document.querySelectorAll('#sv, #en, [id$="-sv"], [id$="-en"]').forEach(function(el) {
-      var l = el.id.slice(-2);
-      el.style.display = l === current ? '' : 'none';
-    });
-    document.documentElement.lang = current;
-  }
-
-  var countrySel = document.getElementById('country-select');
-  COUNTRIES.forEach(function(c) {
-    var o = document.createElement('option');
-    o.value = c.code; o.textContent = c.name;
-    countrySel.appendChild(o);
-  });
-  countrySel.value = 'SE';
-  countrySel.addEventListener('change', function() {
-    var c = COUNTRIES.find(function(x) { return x.code === countrySel.value; });
-    var lang = c ? c.local_lang : 'sv';
-    window.location.href = '/?c=' + countrySel.value + '&l=' + lang;
-  });
-
-  var langSel = document.getElementById('language-select');
-  ['sv', 'en'].forEach(function(l) {
-    var o = document.createElement('option');
-    o.value = l;
-    o.textContent = l === 'sv' ? 'Svenska' : 'English';
-    langSel.appendChild(o);
-  });
-  langSel.value = 'sv';
-  langSel.addEventListener('change', function() {
-    current = langSel.value;
-    applyLang();
-  });
-
-  applyLang();
-})();
-</script>
-
+<script src="site.js"></script>
 <script src="news.js" defer></script>
 
 

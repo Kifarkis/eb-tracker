@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-H1yQL3+5WwkxHqAUI+V9NzNc79TIXiGMQo6Gins31Nw='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2JIXhwoiZLWd9DU3xXsUUDY/pE24Ksaapy/WPbtqPqM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -19,6 +19,14 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>
+(function () {
+  try {
+    var theme = localStorage.getItem('sas-theme');
+    if (theme === 'dark' || theme === 'light') document.documentElement.setAttribute('data-theme', theme);
+  } catch (e) {}
+})();
+</script>
 <style>
 :root {
   --bg: #faf9f7; --surface: #ffffff;
@@ -52,14 +60,18 @@ body {
 .article-container { width: 100%; max-width: 640px; margin: 0 auto; padding: 32px 24px 0; flex: 1 0 auto; }
 
 .sas-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; gap: 24px; flex-wrap: wrap; padding-top: 32px; }
-.sas-title { display: inline-flex; align-items: center; gap: 0.35em; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; margin: 0; color: var(--text); text-decoration: none; }
+.sas-menu { position: relative; }
+.sas-toggle.sas-menu-btn { display: inline-flex; align-items: center; gap: 9px; color: var(--text); }
+.sas-menu-btn svg { width: 18px; height: 18px; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.sas-title > span { display: block; text-box: trim-both cap alphabetic; }
+@supports not (text-box: trim-both cap alphabetic) { .sas-title .sas-mark { position: relative; top: 0.06em; } }
+.sas-title { min-height: 1.5em; line-height: 1.5; display: inline-flex; align-items: center; gap: 0.35em; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; margin: 0; color: var(--text); text-decoration: none; }
 .sas-mark { width: 1.15em; height: 1.15em; flex: none; }
 .sas-mark-r { fill: var(--accent); stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
 .sas-mark-p { fill: var(--accent); }
 .sas-mark-i { fill: var(--bg); }
 .sas-title:hover { color: var(--accent); }
 .sas-header-controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.sas-header-select { font-family: inherit; font-size: 13px; padding: 7px 12px; border: 0.5px solid var(--border-strong); border-radius: 999px; background: var(--surface); color: var(--text); cursor: pointer; }
 .sas-toggle { background: none; border: 0.5px solid var(--border-strong); color: var(--text-muted); padding: 7px 14px; border-radius: 999px; font-size: 13px; cursor: pointer; font-family: inherit; }
 .sas-toggle:hover { color: var(--text); }
 .sas-news { position: relative; }
@@ -88,13 +100,18 @@ a:hover { text-decoration: underline; }
   body { padding: 0 0 48px; }
   .sas-container { padding: 0 14px; }
   .article-container { padding: 24px 14px 0; }
-  .sas-header { padding-top: 20px; }
-  .sas-header-select { padding: 6px 8px; font-size: 12px; }
+  .sas-header { padding-top: 12px; gap: 8px; align-items: center; flex-wrap: nowrap; }
+  .sas-title { font-size: 20px; white-space: nowrap; }
+  .sas-title .sas-mark { display: none; }
+  .sas-header-controls { flex-wrap: nowrap; }
   .sas-toggle { padding: 6px 10px; font-size: 12px; }
   .sas-news { padding: 6px 6px; border-color: transparent; }
   .sas-news-long { display: none; }
   .sas-news-short { display: inline; }
   .sas-footer { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+@media (max-width: 340px) {
+  .sas-title { font-size: 17px; }
 }
 </style>
 </head>
@@ -102,12 +119,10 @@ a:hover { text-decoration: underline; }
 
 <div class="sas-container">
   <div class="sas-header">
-    <a class="sas-title" href="/"><svg class="sas-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><polygon class="sas-mark-r" points="32,3 37.67,7.14 44.58,5.87 47.9,12.06 54.67,13.92 54.97,20.94 60.27,25.55 57.5,32 60.27,38.45 54.97,43.06 54.67,50.08 47.9,51.94 44.58,58.13 37.67,56.86 32,61 26.33,56.86 19.42,58.13 16.1,51.94 9.33,50.08 9.03,43.06 3.73,38.45 6.5,32 3.73,25.55 9.03,20.94 9.33,13.92 16.1,12.06 19.42,5.87 26.33,7.14"/><circle class="sas-mark-i" cx="32" cy="32" r="19"/><path class="sas-mark-p" transform="translate(32 32) rotate(45) scale(0.5) translate(-32 -31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg>EuroBonus Shopping</a>
+    <a class="sas-title" href="/"><svg class="sas-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><polygon class="sas-mark-r" points="32,3 37.67,7.14 44.58,5.87 47.9,12.06 54.67,13.92 54.97,20.94 60.27,25.55 57.5,32 60.27,38.45 54.97,43.06 54.67,50.08 47.9,51.94 44.58,58.13 37.67,56.86 32,61 26.33,56.86 19.42,58.13 16.1,51.94 9.33,50.08 9.03,43.06 3.73,38.45 6.5,32 3.73,25.55 9.03,20.94 9.33,13.92 16.1,12.06 19.42,5.87 26.33,7.14"/><circle class="sas-mark-i" cx="32" cy="32" r="19"/><path class="sas-mark-p" transform="translate(32 32) rotate(45) scale(0.5) translate(-32 -31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg><span>EuroBonus Shopping</span></a>
     <div class="sas-header-controls">
-      <select class="sas-header-select" id="country-select" aria-label="Country"></select>
-      <select class="sas-header-select" id="language-select" aria-label="Language"></select>
       <a class="sas-toggle sas-news" href="nytt.html" aria-current="page"><span id="nav-news-sv">Nytt</span><span id="nav-news-en" style="display: none;"><span class="sas-news-long">What's new</span><span class="sas-news-short">News</span></span><span class="sas-news-dot"></span></a>
-      <button class="sas-toggle" id="theme-toggle">Dark mode</button>
+      <div class="sas-menu" id="menu"><button class="sas-toggle sas-menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Meny (SE)"><span id="menu-country">SE</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg></button></div>
     </div>
   </div>
 </div>
@@ -120,6 +135,11 @@ a:hover { text-decoration: underline; }
 
     <h2>24 december 2026</h2>
     <ul class="news-list">
+      <li><strong>Ny meny:</strong> land, språk, mörkt eller ljust, Om sidan och Integritet finns nu bakom menyknappen uppe till höger, på alla sidor.</li>
+      <li><strong>Sidan minns ditt land:</strong> du behöver inte välja land och språk varje gång. Är din webbläsare på danska, norska eller finska börjar du i rätt land direkt.</li>
+      <li><strong>Mörkt läge följer din enhet:</strong> är telefonen eller datorn i mörkt läge blir startsidan också mörk från början. Har du valt själv gäller ditt val.</li>
+      <li><strong>Till toppen:</strong> i telefonen finns en knapp som tar dig tillbaka upp när du har rullat en bit.</li>
+      <li><strong>Stöd sidan:</strong> vill du bidra till arbetet med sidan kan du göra det med PayPal, kort eller Swish. Det är helt frivilligt och allt på sidan är gratis som förut.</li>
       <li><strong>Rätt lands butik:</strong> knappen till SAS öppnar nu butiken i det land och på det språk du har valt. Tidigare öppnades alltid den svenska sidan, så butiker som bara finns i Danmark, Norge eller Finland ledde till startsidan.</li>
       <li><strong>Rätt poäng i Finland:</strong> i Finland får du poäng per 10 euro, inte per 100. Nu står det rätt på sidan och i notiserna, och räknaren visar rätt. Sedan den 3 december har den visat en tiondel av de riktiga poängen för finska butiker.</li>
       <li><strong>Nya ställen i butik:</strong> ställen som tillkommit de senaste 60 dagarna är märkta ”Nytt” och har ett eget filter.</li>
@@ -185,6 +205,11 @@ a:hover { text-decoration: underline; }
 
     <h2>24 December 2026</h2>
     <ul class="news-list">
+      <li><strong>New menu:</strong> country, language, dark or light, About and Privacy are now behind the menu button at the top right, on every page.</li>
+      <li><strong>The site remembers your country:</strong> you no longer have to choose country and language each time. If your browser is set to Danish, Norwegian or Finnish, you start in the right country.</li>
+      <li><strong>Dark mode follows your device:</strong> if your phone or computer is in dark mode, the start page is dark from the start too. If you have chosen yourself, your choice applies.</li>
+      <li><strong>To the top:</strong> on a phone, a button takes you back up once you have scrolled a while.</li>
+      <li><strong>Support the site:</strong> if you want to contribute, you can do so with PayPal, a card or Swish. It is entirely voluntary, and everything on the site is still free.</li>
       <li><strong>The right country’s shop:</strong> the button to SAS now opens the shop in the country and language you have chosen. It used to open the Swedish site every time, so shops found only in Denmark, Norway or Finland led to the start page.</li>
       <li><strong>The right points in Finland:</strong> in Finland you earn points per 10 euro, not per 100. The site, the alerts and the calculator now say so. Since 3 December the calculator had shown a tenth of the real points for Finnish shops.</li>
       <li><strong>New places in store:</strong> places added in the last 60 days are marked “New” and have their own filter.</li>
@@ -259,6 +284,8 @@ a:hover { text-decoration: underline; }
       ·
       <a href="privacy.html"><span id="footer-privacy-sv">Integritet</span><span id="footer-privacy-en" style="display: none;">Privacy</span></a>
       ·
+      <a href="stod.html"><span id="footer-support-sv">Stöd sidan</span><span id="footer-support-en" style="display: none;">Support the site</span></a>
+      ·
       <a href="feed-se.xml"><span id="footer-rss-sv">RSS-flöde</span><span id="footer-rss-en" style="display: none;">RSS feed</span></a>
       ·
       <span>© 2026 David Kifarkis</span>
@@ -266,77 +293,7 @@ a:hover { text-decoration: underline; }
   </footer>
 </div>
 
-<script>
-(function() {
-  var COUNTRIES = [
-    { code: 'SE', local_lang: 'sv', name: 'Sverige', languages: ['sv', 'en'] },
-    { code: 'DK', local_lang: 'da', name: 'Danmark', languages: ['da', 'en'] },
-    { code: 'NO', local_lang: 'nb', name: 'Norge',   languages: ['nb', 'en'] },
-    { code: 'FI', local_lang: 'en', name: 'Suomi',   languages: ['en'] }
-  ];
-
-  var root = document.documentElement;
-  var toggle = document.getElementById('theme-toggle');
-  function prefersDark() { return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches; }
-  function isDark() {
-    var t = root.getAttribute('data-theme');
-    if (t === 'dark') return true;
-    if (t === 'light') return false;
-    return prefersDark();
-  }
-  function setToggleLabel() { toggle.textContent = isDark() ? 'Light mode' : 'Dark mode'; }
-  try {
-    var stored = localStorage.getItem('sas-theme');
-    if (stored === 'dark' || stored === 'light') root.setAttribute('data-theme', stored);
-  } catch (e) {}
-  setToggleLabel();
-  toggle.addEventListener('click', function() {
-    var next = isDark() ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    try { localStorage.setItem('sas-theme', next); } catch (e) {}
-    setToggleLabel();
-  });
-
-  var current = 'sv';
-
-  function applyLang() {
-    document.querySelectorAll('#sv, #en, [id$="-sv"], [id$="-en"]').forEach(function(el) {
-      var l = el.id.slice(-2);
-      el.style.display = l === current ? '' : 'none';
-    });
-    document.documentElement.lang = current;
-  }
-
-  var countrySel = document.getElementById('country-select');
-  COUNTRIES.forEach(function(c) {
-    var o = document.createElement('option');
-    o.value = c.code; o.textContent = c.name;
-    countrySel.appendChild(o);
-  });
-  countrySel.value = 'SE';
-  countrySel.addEventListener('change', function() {
-    var c = COUNTRIES.find(function(x) { return x.code === countrySel.value; });
-    var lang = c ? c.local_lang : 'sv';
-    window.location.href = '/?c=' + countrySel.value + '&l=' + lang;
-  });
-
-  var langSel = document.getElementById('language-select');
-  ['sv', 'en'].forEach(function(l) {
-    var o = document.createElement('option');
-    o.value = l;
-    o.textContent = l === 'sv' ? 'Svenska' : 'English';
-    langSel.appendChild(o);
-  });
-  langSel.value = 'sv';
-  langSel.addEventListener('change', function() {
-    current = langSel.value;
-    applyLang();
-  });
-
-  applyLang();
-})();
-</script>
-
+<script src="site.js"></script>
 <script src="news.js" defer></script>
 
 
