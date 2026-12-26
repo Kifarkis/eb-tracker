@@ -29,7 +29,8 @@ html[data-theme="winter"] .give-btn { color: #06224a; }
 html[data-theme="winter"] .sas-eyebrow { padding-top: 5px; }
 html[data-theme="winter"] .sas-mark { overflow: visible; }
 html[data-theme="winter"] .sas-menu-panel, html[data-theme="winter"] .sas-modal, html[data-theme="winter"] .sas-modal-footer, html[data-theme="winter"] .sas-to-top, html[data-theme="winter"] select option { background: #10305c; }
-html[data-theme="winter"] .sas-jumper { margin-top: 24px; }
+html[data-theme="winter"] .sas-amount { margin-top: 30px; }
+html[data-theme="winter"] .sas-amount.sas-hidden + .sas-jumper { margin-top: 24px; }
 html[data-theme="winter"] .sas-footer { padding: 16px 20px; border: 0; border-radius: 14px; background: rgba(6, 20, 45, 0.86); }
 html[data-theme="winter"] body { padding-bottom: 84px; }
 .w-storm { position: fixed; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 95; display: inline-flex; align-items: center; gap: 8px; padding: 11px 17px; border: 0.5px solid rgba(255,255,255,.6); border-radius: 999px; background: #eaf7ff; color: #0b2a55; font: 500 14px/1 inherit; font-family: inherit; cursor: pointer; box-shadow: 0 6px 22px rgba(0, 10, 40, 0.45); }

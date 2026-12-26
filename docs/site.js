@@ -1,13 +1,13 @@
 (function () {
   var TEXT = {
     sv: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mörkt', light: 'Ljust', winter: 'Vinter',
-          home: 'Startsidan', all: 'Alla butiker', support: 'Stöd sidan', about: 'Om sidan', privacy: 'Integritet', rss: 'RSS-flöde' },
+          home: 'Startsidan', now: 'Kampanjer just nu', all: 'Alla butiker', support: 'Stöd sidan', about: 'Om sidan', privacy: 'Integritet', rss: 'RSS-flöde' },
     en: { menu: 'Menu', country: 'Country', language: 'Language', theme: 'Appearance', dark: 'Dark', light: 'Light', winter: 'Winter',
-          home: 'Start page', all: 'All shops', support: 'Support the site', about: 'About', privacy: 'Privacy', rss: 'RSS feed' },
+          home: 'Start page', now: 'Campaigns right now', all: 'All shops', support: 'Support the site', about: 'About', privacy: 'Privacy', rss: 'RSS feed' },
     da: { menu: 'Menu', country: 'Land', language: 'Sprog', theme: 'Udseende', dark: 'Mørkt', light: 'Lyst', winter: 'Vinter',
-          home: 'Forside', all: 'Alle butikker', support: 'Støt siden', about: 'Om siden', privacy: 'Privatliv', rss: 'RSS-feed' },
+          home: 'Forside', now: 'Kampagner lige nu', all: 'Alle butikker', support: 'Støt siden', about: 'Om siden', privacy: 'Privatliv', rss: 'RSS-feed' },
     nb: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mørkt', light: 'Lyst', winter: 'Vinter',
-          home: 'Forsiden', all: 'Alle butikker', support: 'Støtt siden', about: 'Om siden', privacy: 'Personvern', rss: 'RSS-feed' }
+          home: 'Forsiden', now: 'Kampanjer akkurat nå', all: 'Alle butikker', support: 'Støtt siden', about: 'Om siden', privacy: 'Personvern', rss: 'RSS-feed' }
   };
   var LANGUAGES = { sv: 'Svenska', en: 'English', da: 'Dansk', nb: 'Norsk' };
   var root = document.documentElement;
@@ -142,9 +142,10 @@
     }));
     var links = document.createElement('div');
     var here = window.location.pathname, cc = page.country();
-    var all = '/' + (/^(SE|DK|NO|FI)$/.test(cc) ? cc : 'SE').toLowerCase() + '/';
+    var names = { SE: 'kampanjer', DK: 'kampagner', NO: 'kampanjer', FI: 'campaigns' };
+    var all = '/' + (names[cc] ? cc : 'SE').toLowerCase() + '/';
     links.className = 'sas-menu-links';
-    [['/', page.text ? x.home : ''], [all, x.all], ['/stod.html', x.support], ['/about.html', x.about], ['/privacy.html', x.privacy], ['/' + page.feed().replace(/^\//, ''), x.rss]].forEach(function (l) {
+    [['/', page.text ? x.home : ''], [all + (names[cc] || names.SE) + '.html', x.now], [all, x.all], ['/stod.html', x.support], ['/about.html', x.about], ['/privacy.html', x.privacy], ['/' + page.feed().replace(/^\//, ''), x.rss]].forEach(function (l) {
       if (!l[1]) return;
       var a = document.createElement('a');
       a.href = l[0];

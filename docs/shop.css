@@ -115,3 +115,26 @@ a:hover { text-decoration: underline; }
 .shops b { color: var(--text); font-weight: 500; }
 .shops i { margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: var(--accent-bg); color: var(--accent); font-size: 12px; font-style: normal; }
 @media (min-width: 640px) { .shops { display: grid; grid-template-columns: 1fr 1fr; column-gap: 34px; } }
+
+.camps, .rank, .months { margin: 0; padding: 0; list-style: none; font-size: 15px; }
+.camps li { display: grid; grid-template-columns: 40px 1fr auto; align-items: center; gap: 14px; padding: 12px 0; border-top: 0.5px solid var(--border); }
+.camps li:first-child { padding-top: 0; border-top: 0; }
+.camps li:last-child { padding-bottom: 0; }
+.camps img { display: block; width: 40px; height: 40px; border-radius: 10px; object-fit: cover; background: #fff; }
+.camps div { min-width: 0; }
+.camps a { font-weight: 500; overflow-wrap: anywhere; }
+.camps p { margin: 2px 0 0; font-size: 14px; }
+.camps b { white-space: nowrap; }
+.camps b { color: var(--text); font-weight: 500; }
+.camps i { display: inline-block; margin: 3px 4px 0 0; padding: 1px 8px; border-radius: 999px; background: var(--accent-bg); color: var(--accent); font-size: 12px; font-style: normal; }
+.camps i.soon { background: none; border: 0.5px solid currentColor; color: var(--text); }
+.camps .up { margin: 0; font-weight: 500; }
+.fact .big strong { margin: 0; font-size: clamp(28px, 6vw, 40px); }
+.rank { counter-reset: n; }
+.rank li { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0; border-top: 0.5px solid var(--border); counter-increment: n; }
+.rank span::before { content: counter(n) '. '; color: var(--text-faint); }
+.rank small { color: var(--text-muted); font-size: 13px; white-space: nowrap; }
+.rank strong { flex: none; }
+.months li { display: grid; grid-template-columns: 6.2em 1fr 2.4em; align-items: center; gap: 10px; padding: 6px 0; color: var(--text-muted); }
+.months b { display: block; min-width: 2px; height: 14px; border-radius: 4px; background: var(--accent); }
+.months strong { text-align: right; }
