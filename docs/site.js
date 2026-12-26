@@ -1,13 +1,13 @@
 (function () {
   var TEXT = {
     sv: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mörkt', light: 'Ljust', winter: 'Vinter',
-          home: 'Startsidan', support: 'Stöd sidan', about: 'Om sidan', privacy: 'Integritet', rss: 'RSS-flöde' },
+          home: 'Startsidan', all: 'Alla butiker', support: 'Stöd sidan', about: 'Om sidan', privacy: 'Integritet', rss: 'RSS-flöde' },
     en: { menu: 'Menu', country: 'Country', language: 'Language', theme: 'Appearance', dark: 'Dark', light: 'Light', winter: 'Winter',
-          home: 'Start page', support: 'Support the site', about: 'About', privacy: 'Privacy', rss: 'RSS feed' },
+          home: 'Start page', all: 'All shops', support: 'Support the site', about: 'About', privacy: 'Privacy', rss: 'RSS feed' },
     da: { menu: 'Menu', country: 'Land', language: 'Sprog', theme: 'Udseende', dark: 'Mørkt', light: 'Lyst', winter: 'Vinter',
-          home: 'Forside', support: 'Støt siden', about: 'Om siden', privacy: 'Privatliv', rss: 'RSS-feed' },
+          home: 'Forside', all: 'Alle butikker', support: 'Støt siden', about: 'Om siden', privacy: 'Privatliv', rss: 'RSS-feed' },
     nb: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mørkt', light: 'Lyst', winter: 'Vinter',
-          home: 'Forsiden', support: 'Støtt siden', about: 'Om siden', privacy: 'Personvern', rss: 'RSS-feed' }
+          home: 'Forsiden', all: 'Alle butikker', support: 'Støtt siden', about: 'Om siden', privacy: 'Personvern', rss: 'RSS-feed' }
   };
   var LANGUAGES = { sv: 'Svenska', en: 'English', da: 'Dansk', nb: 'Norsk' };
   var root = document.documentElement;
@@ -25,11 +25,11 @@
   }
 
   function snow() {
-    if (document.querySelector('script[src="winter.js"]')) return;
+    if (document.querySelector('script[src="/winter.js"]')) return;
     var css = document.createElement('link'), js = document.createElement('script');
     css.rel = 'stylesheet';
-    css.href = 'winter.css';
-    js.src = 'winter.js';
+    css.href = '/winter.css';
+    js.src = '/winter.js';
     document.head.appendChild(css);
     document.head.appendChild(js);
   }
@@ -51,9 +51,10 @@
     ];
     var available = ['sv', 'da', 'nb', 'en'].filter(function (l) { return document.getElementById(l); });
     var browser = ((navigator.languages && navigator.languages[0]) || navigator.language || '').slice(0, 2).toLowerCase();
+    var own = root.getAttribute('data-country');
     var wanted = load('sas-lang') || { da: 'da', nb: 'nb', nn: 'nb', no: 'nb', fi: 'en' }[browser] || 'sv';
-    var current = available.indexOf(wanted) !== -1 ? wanted : 'en';
-    var country = load('sas-country') || { da: 'DK', nb: 'NO', nn: 'NO', no: 'NO', fi: 'FI' }[browser] || 'SE';
+    var current = available.indexOf(wanted) !== -1 ? wanted : (available.indexOf('en') !== -1 ? 'en' : available[0]);
+    var country = own || load('sas-country') || { da: 'DK', nb: 'NO', nn: 'NO', no: 'NO', fi: 'FI' }[browser] || 'SE';
 
     function apply() {
       document.querySelectorAll('#sv, #en, #da, #nb, [id$="-sv"], [id$="-en"], [id$="-da"], [id$="-nb"]').forEach(function (el) {
@@ -70,14 +71,15 @@
       languages: function () { return available; },
       lang: function () { return current; },
       feed: function () {
-        return 'feed-' + (countries.some(function (c) { return c.code === country; }) ? country : 'SE').toLowerCase() + '.xml';
+        return '/feed-' + (countries.some(function (c) { return c.code === country; }) ? country : 'SE').toLowerCase() + '.xml';
       },
       setCountry: function (code) {
         var c = countries.filter(function (x) { return x.code === code; })[0];
         var l = c.languages.indexOf(current) !== -1 ? current : c.local_lang;
         save('sas-country', code);
         save('sas-lang', l);
-        window.location.href = '/?c=' + code + '&l=' + l;
+        var same = own && document.querySelector('link[rel="alternate"][hreflang$="-' + code + '"]');
+        window.location.href = same ? same.getAttribute('href').replace(/^https:\/\/[^/]+/, '') : '/?c=' + code + '&l=' + l;
       },
       setLang: function (l) { current = l; save('sas-lang', l); apply(); label(); }
     };
@@ -139,9 +141,10 @@
       panel.querySelector('[data-value="' + t + '"]').focus();
     }));
     var links = document.createElement('div');
-    var here = window.location.pathname.split('/').pop();
+    var here = window.location.pathname, cc = page.country();
+    var all = '/' + (/^(SE|DK|NO|FI)$/.test(cc) ? cc : 'SE').toLowerCase() + '/';
     links.className = 'sas-menu-links';
-    [['/', page.text ? x.home : ''], ['stod.html', x.support], ['about.html', x.about], ['privacy.html', x.privacy], [page.feed(), x.rss]].forEach(function (l) {
+    [['/', page.text ? x.home : ''], [all, x.all], ['/stod.html', x.support], ['/about.html', x.about], ['/privacy.html', x.privacy], ['/' + page.feed().replace(/^\//, ''), x.rss]].forEach(function (l) {
       if (!l[1]) return;
       var a = document.createElement('a');
       a.href = l[0];
@@ -177,6 +180,7 @@
   page.label = label;
   label();
   season();
+  document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   btn.addEventListener('click', function () { if (panel && !panel.hidden) close(); else open(); });
   document.addEventListener('click', function (e) {
     if (!panel || panel.hidden || box.contains(e.target)) return;

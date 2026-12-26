@@ -129,7 +129,7 @@ a:hover { text-decoration: underline; }
   <div class="sas-header">
     <a class="sas-title" href="/"><svg class="sas-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><polygon class="sas-mark-r" points="32,3 37.67,7.14 44.58,5.87 47.9,12.06 54.67,13.92 54.97,20.94 60.27,25.55 57.5,32 60.27,38.45 54.97,43.06 54.67,50.08 47.9,51.94 44.58,58.13 37.67,56.86 32,61 26.33,56.86 19.42,58.13 16.1,51.94 9.33,50.08 9.03,43.06 3.73,38.45 6.5,32 3.73,25.55 9.03,20.94 9.33,13.92 16.1,12.06 19.42,5.87 26.33,7.14"/><circle class="sas-mark-i" cx="32" cy="32" r="19"/><path class="sas-mark-p" transform="translate(32 32) rotate(45) scale(0.5) translate(-32 -31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg><span>EuroBonus Shopping</span></a>
     <div class="sas-header-controls">
-      <a class="sas-toggle sas-news" href="nytt.html"><span id="nav-news-sv">Nytt</span><span id="nav-news-en" style="display: none;"><span class="sas-news-long">What's new</span><span class="sas-news-short">News</span></span><span class="sas-news-dot"></span></a>
+      <a class="sas-toggle sas-news" href="nytt.html"><span id="nav-news-sv">Nytt</span><span id="nav-news-da" style="display: none;">Nyt</span><span id="nav-news-nb" style="display: none;">Nytt</span><span id="nav-news-en" style="display: none;"><span class="sas-news-long">What's new</span><span class="sas-news-short">News</span></span><span class="sas-news-dot"></span></a>
       <div class="sas-menu" id="menu"><button class="sas-toggle sas-menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Meny (SE)"><span id="menu-country">SE</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg></button></div>
     </div>
   </div>
@@ -173,7 +173,7 @@ a:hover { text-decoration: underline; }
     </div>
 
     <div class="footer-note">
-      <p>© 2026. Inget på sidan är finansiell rådgivning. Poängvärden kan ändras utan förvarning — kontrollera alltid direkt på SAS om du tänker göra ett stort köp.</p>
+      <p>© <span data-year>2026</span>. Inget på sidan är finansiell rådgivning. Poängvärden kan ändras utan förvarning — kontrollera alltid direkt på SAS om du tänker göra ett stort köp.</p>
     </div>
   </article>
 
@@ -214,7 +214,89 @@ a:hover { text-decoration: underline; }
     </div>
 
     <div class="footer-note">
-      <p>© 2026. Nothing on this site is financial advice. Point values can change without notice — always verify directly with SAS before making a big purchase.</p>
+      <p>© <span data-year>2026</span>. Nothing on this site is financial advice. Point values can change without notice — always verify directly with SAS before making a big purchase.</p>
+    </div>
+  </article>
+
+  <article id="da" style="display: none;">
+    <div class="hero">
+      <span class="hero-mark"><svg class="solid" viewBox="0 0 64 62" aria-hidden="true"><path transform="rotate(45 32 31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg></span>
+      <h1>Om siden</h1>
+      <p>Det her er en automatisk tracker for SAS EuroBonus. Siden har tre faner. <strong>Online</strong> viser butikker med aktive kampagner i EuroBonus Shopping, hvilke der snart slutter, og hvilke butikker der er forsvundet. <strong>I butik</strong> viser restauranter og butikker, hvor du optjener point, når du betaler med et tilknyttet kort. <strong>Shoppen</strong> viser gavekort og Månedens deals fra EuroBonus Shop.</p>
+    </div>
+
+    <div class="boxes">
+    <section class="box wide">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Hvem er jeg?</h2>
+      <p>Hej, jeg hedder David. Jeg byggede siden til mig selv, fordi jeg blev ved med at gå glip af gode kampagner. Jeg tænkte, at andre måske også kunne få glæde af den.</p>
+      <p>Siden er gratis og uden reklamer. Vil du støtte den videre udvikling, kan du gøre det på <a href="stod.html">Støt siden</a>. Det er helt frivilligt.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg>Er det her officielt?</h2>
+      <p><strong>Nej.</strong> Siden er ikke tilknyttet, godkendt af eller sponsoreret af SAS eller EuroBonus. Det er et uafhængigt hobbyprojekt, der bruger offentligt tilgængelige data.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg>Hvor kommer dataene fra?</h2>
+      <p>Alle tre faner henter data automatisk fra EuroBonus’ offentlige sider. Online opdateres hver anden time, I butik en gang om dagen og Shoppen en gang om ugen. Historikken, altså hvornår en kampagne startede, og hvilke butikker der er forsvundet, beregner siden selv over tid.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c3.5 3 3.5 15 0 18M12 3c-3.5 3-3.5 15 0 18"/></svg>Hvilke lande er med?</h2>
+      <p>Det er forskelligt fra fane til fane, fordi SAS’ udbud ikke er det samme overalt. Online dækker Sverige, Danmark, Norge og Finland. I butik har de samme lande plus Færøerne. Shoppen dækker Sverige, Danmark og Norge samt et katalog i euro for andre lande, dog uden gavekort. Skift land og sprog i menuen øverst til højre. Finland findes indtil videre kun på engelsk.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11h16v10H4zM2.5 7h19v4h-19zM12 7v14M12 7C9 7 7 6 7 4.5S10 2 12 7c2-5 5-4 5-2.5S15 7 12 7"/></svg>En ting om gavekortene</h2>
+      <p>Gavekort sælges med flere beløb, og beløbene ligger bag login hos SAS. Derfor vises optjeningen som et maksimum, ”optjen op til X point”, og ikke som point pr. 100. På Månedens deals og de få gavekort med et fast beløb vises det præcise tal.</p>
+    </section>
+    <section class="box wide">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Kontakt</h2>
+      <p>Har du fundet en fejl, har du et forslag, eller vil du bare sige hej? Skriv til <a href="mailto:eurobonus@chiq.se">eurobonus@chiq.se</a>.</p>
+      <p>Fanen Shoppen kom til efter et tip fra en bruger. Har du en idé, så skriv endelig.</p>
+    </section>
+    </div>
+
+    <div class="footer-note">
+      <p>© <span data-year>2026</span>. Intet på siden er økonomisk rådgivning. Pointværdier kan ændres uden varsel, så tjek altid direkte hos SAS før et større køb.</p>
+    </div>
+  </article>
+
+  <article id="nb" style="display: none;">
+    <div class="hero">
+      <span class="hero-mark"><svg class="solid" viewBox="0 0 64 62" aria-hidden="true"><path transform="rotate(45 32 31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg></span>
+      <h1>Om siden</h1>
+      <p>Dette er en automatisk sporer for SAS EuroBonus. Siden har tre faner. <strong>Online</strong> viser butikker med aktive kampanjer i EuroBonus Shopping, hvilke som snart slutter, og hvilke butikker som har forsvunnet. <strong>I butikk</strong> viser restauranter og butikker der du tjener poeng når du betaler med et tilknyttet kort. <strong>Shoppen</strong> viser gavekort og Månedens deals fra EuroBonus Shop.</p>
+    </div>
+
+    <div class="boxes">
+    <section class="box wide">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Hvem er jeg?</h2>
+      <p>Hei, jeg heter David. Jeg laget siden til meg selv fordi jeg stadig gikk glipp av gode kampanjer. Jeg tenkte at andre kanskje også kunne ha nytte av den.</p>
+      <p>Siden er gratis og uten reklame. Vil du støtte den videre utviklingen, kan du gjøre det på <a href="stod.html">Støtt siden</a>. Det er helt frivillig.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg>Er dette offisielt?</h2>
+      <p><strong>Nei.</strong> Siden er ikke tilknyttet, godkjent av eller sponset av SAS eller EuroBonus. Det er et uavhengig hobbyprosjekt som bruker offentlig tilgjengelige data.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg>Hvor kommer dataene fra?</h2>
+      <p>Alle tre fanene henter data automatisk fra EuroBonus’ offentlige sider. Online oppdateres annenhver time, I butikk én gang om dagen og Shoppen én gang i uken. Historikken, altså når en kampanje startet og hvilke butikker som har forsvunnet, regner siden ut selv over tid.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c3.5 3 3.5 15 0 18M12 3c-3.5 3-3.5 15 0 18"/></svg>Hvilke land er med?</h2>
+      <p>Det varierer mellom fanene, fordi tilbudet fra SAS ikke er likt overalt. Online dekker Sverige, Danmark, Norge og Finland. I butikk har de samme landene pluss Færøyene. Shoppen dekker Sverige, Danmark og Norge, i tillegg til en katalog i euro for andre land, men uten gavekort. Bytt land og språk i menyen øverst til høyre. Finland finnes foreløpig bare på engelsk.</p>
+    </section>
+    <section class="box">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11h16v10H4zM2.5 7h19v4h-19zM12 7v14M12 7C9 7 7 6 7 4.5S10 2 12 7c2-5 5-4 5-2.5S15 7 12 7"/></svg>En ting om gavekortene</h2>
+      <p>Gavekort selges med flere beløp, og beløpene ligger bak innlogging hos SAS. Derfor vises opptjeningen som et maksimum, «tjen opp til X poeng», og ikke som poeng per 100. På Månedens deals og de få gavekortene med fast beløp vises det nøyaktige tallet.</p>
+    </section>
+    <section class="box wide">
+      <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Kontakt</h2>
+      <p>Har du funnet en feil, har du et forslag, eller vil du bare si hei? Skriv til <a href="mailto:eurobonus@chiq.se">eurobonus@chiq.se</a>.</p>
+      <p>Fanen Shoppen kom til etter et tips fra en bruker. Har du en idé, så ta gjerne kontakt.</p>
+    </section>
+    </div>
+
+    <div class="footer-note">
+      <p>© <span data-year>2026</span>. Ingenting på siden er økonomisk rådgivning. Poengverdier kan endres uten varsel, så sjekk alltid direkte hos SAS før et større kjøp.</p>
     </div>
   </article>
 </div>
@@ -222,23 +304,23 @@ a:hover { text-decoration: underline; }
 <div class="sas-container">
   <footer class="sas-footer">
     <div>
-      <span id="footer-unaffiliated-sv">Oberoende sida, inte ansluten till SAS eller EuroBonus.</span>
+      <span id="footer-unaffiliated-sv">Oberoende sida, inte ansluten till SAS eller EuroBonus.</span><span id="footer-unaffiliated-da" style="display: none;">Uafhængig side, ikke tilknyttet SAS eller EuroBonus.</span><span id="footer-unaffiliated-nb" style="display: none;">Uavhengig side, ikke tilknyttet SAS eller EuroBonus.</span>
       <span id="footer-unaffiliated-en" style="display: none;">Independent site, not affiliated with SAS or EuroBonus.</span>
     </div>
     <div class="sas-footer-right">
-      <a href="/"><span id="footer-home-sv">Hem</span><span id="footer-home-en" style="display: none;">Home</span></a>
+      <a href="/"><span id="footer-home-sv">Hem</span><span id="footer-home-da" style="display: none;">Forside</span><span id="footer-home-nb" style="display: none;">Forsiden</span><span id="footer-home-en" style="display: none;">Home</span></a>
       ·
-      <span aria-current="page"><span id="footer-about-sv">Om sidan</span><span id="footer-about-en" style="display: none;">About</span></span>
+      <span aria-current="page"><span id="footer-about-sv">Om sidan</span><span id="footer-about-da" style="display: none;">Om siden</span><span id="footer-about-nb" style="display: none;">Om siden</span><span id="footer-about-en" style="display: none;">About</span></span>
       ·
-      <a href="nytt.html"><span id="footer-news-sv">Nytt</span><span id="footer-news-en" style="display: none;">What's new</span></a>
+      <a href="nytt.html"><span id="footer-news-sv">Nytt</span><span id="footer-news-da" style="display: none;">Nyt</span><span id="footer-news-nb" style="display: none;">Nytt</span><span id="footer-news-en" style="display: none;">What's new</span></a>
       ·
-      <a href="privacy.html"><span id="footer-privacy-sv">Integritet</span><span id="footer-privacy-en" style="display: none;">Privacy</span></a>
+      <a href="privacy.html"><span id="footer-privacy-sv">Integritet</span><span id="footer-privacy-da" style="display: none;">Privatliv</span><span id="footer-privacy-nb" style="display: none;">Personvern</span><span id="footer-privacy-en" style="display: none;">Privacy</span></a>
       ·
-      <a href="stod.html"><span id="footer-support-sv">Stöd sidan</span><span id="footer-support-en" style="display: none;">Support the site</span></a>
+      <a href="stod.html"><span id="footer-support-sv">Stöd sidan</span><span id="footer-support-da" style="display: none;">Støt siden</span><span id="footer-support-nb" style="display: none;">Støtt siden</span><span id="footer-support-en" style="display: none;">Support the site</span></a>
       ·
-      <a href="feed-se.xml"><span id="footer-rss-sv">RSS-flöde</span><span id="footer-rss-en" style="display: none;">RSS feed</span></a>
+      <a href="feed-se.xml"><span id="footer-rss-sv">RSS-flöde</span><span id="footer-rss-da" style="display: none;">RSS-feed</span><span id="footer-rss-nb" style="display: none;">RSS-feed</span><span id="footer-rss-en" style="display: none;">RSS feed</span></a>
       ·
-      <span>© 2026 David Kifarkis</span>
+      <span>© <span data-year>2026</span> David Kifarkis</span>
     </div>
   </footer>
 </div>

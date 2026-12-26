@@ -25,7 +25,7 @@ html[data-theme="winter"] .sas-sticky-wrap::after {
   content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 34px; pointer-events: none; background: var(--w-ice) 0 0 / 360px 34px repeat-x;
 }
 html[data-theme="winter"] .sas-title span { color: #fff; text-shadow: 0 0 18px rgba(143, 227, 255, 0.55); }
-html[data-theme="winter"] .sas-tab-btn.active, html[data-theme="winter"] .give-btn, html[data-theme="winter"] .sas-modal-primary, html[data-theme="winter"] .sas-mail-row button, html[data-theme="winter"] .sas-filter-count { color: #06224a; }
+html[data-theme="winter"] .give-btn { color: #06224a; }
 html[data-theme="winter"] .sas-eyebrow { padding-top: 5px; }
 html[data-theme="winter"] .sas-mark { overflow: visible; }
 html[data-theme="winter"] .sas-menu-panel, html[data-theme="winter"] .sas-modal, html[data-theme="winter"] .sas-modal-footer, html[data-theme="winter"] .sas-to-top, html[data-theme="winter"] select option { background: #10305c; }

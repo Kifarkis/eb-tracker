@@ -15,6 +15,7 @@
 .box p:last-child, .box ul:last-child { margin-bottom: 0; }
 .box .news-list { margin-top: 0; }
 .ico { flex: none; box-sizing: border-box; width: 36px; height: 36px; padding: 8px; border-radius: 11px; background: var(--border); fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+article p a:not(.give-btn):not(.ghost), article li a { text-decoration: underline; text-underline-offset: 0.17em; text-decoration-thickness: 1px; }
 article > .footer-note { border: 0; margin-top: 26px; text-align: center; }
 @media (min-width: 760px) {
   .boxes { grid-template-columns: 1fr 1fr; }
