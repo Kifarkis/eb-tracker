@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="nb" data-country="NO">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Bm2fSwFU+/L6pEiLFeYgH7+YtfNH59k7WlB+NTYgjW4=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://eurobonus.goatcounter.com; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IFacjzhUE3av7s43YYS76gUW4yvyGcgu0tNey+6LOZA=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://eurobonus.goatcounter.com; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -21,10 +21,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script>
 (function () {
-  try {
-    var theme = localStorage.getItem('sas-theme');
-    if (theme === 'dark' || theme === 'light' || theme === 'winter') document.documentElement.setAttribute('data-theme', theme);
-  } catch (e) {}
+  var theme;
+  try { theme = localStorage.getItem('sas-theme'); } catch (e) {}
+  if (!/^(dark|light|winter|board|space)$/.test(theme)) theme = /^(11|0|1)$/.test(new Date().getMonth()) ? 'winter' : '';
+  if (theme) document.documentElement.setAttribute('data-theme', theme);
 })();
 </script>
 <link rel="stylesheet" href="/shop.css">
@@ -35,17 +35,19 @@
   <header class="sas-header">
     <a class="sas-title" href="/"><svg class="sas-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><polygon class="sas-mark-r" points="32,3 37.67,7.14 44.58,5.87 47.9,12.06 54.67,13.92 54.97,20.94 60.27,25.55 57.5,32 60.27,38.45 54.97,43.06 54.67,50.08 47.9,51.94 44.58,58.13 37.67,56.86 32,61 26.33,56.86 19.42,58.13 16.1,51.94 9.33,50.08 9.03,43.06 3.73,38.45 6.5,32 3.73,25.55 9.03,20.94 9.33,13.92 16.1,12.06 19.42,5.87 26.33,7.14"/><circle class="sas-mark-i" cx="32" cy="32" r="19"/><path class="sas-mark-p" transform="translate(32 32) rotate(45) scale(0.5) translate(-32 -31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg><span>EuroBonus Shopping</span></a>
     <div class="sas-header-controls">
-      <a class="sas-toggle sas-news" href="/nytt.html">Nytt</a>
+      <a class="sas-toggle sas-news" href="/nytt.html"><span id="nav-news-nb">Nytt</span><span id="nav-news-en" style="display: none;">News</span></a>
       <div class="sas-menu" id="menu"><button class="sas-toggle sas-menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Meny (NO)"><span id="menu-country">NO</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg></button></div>
     </div>
   </header>
+  <div class="sas-fun" id="sas-fun"></div>
 </div>
 <main class="article-container">
-  <article id="nb">
+  <article id="nb" data-title="Årets kampanjer 2026: EuroBonus Shopping i Norge">
     <div class="hero">
       <p class="kicker"><a href="/no/kampanjer.html">Kampanjer akkurat nå</a></p>
       <h1>Årets kampanjer 2026</h1>
       <p>Vi har sett 635 kampanjer hos 175 butikker i Norge siden 24. april. Året er ikke slutt ennå, så tallene kan endre seg.</p>
+      <p><button class="ghost share" type="button" data-share>Del siden</button></p>
     </div>
 
     <div class="boxes">
@@ -85,12 +87,57 @@
       <p>En kampanje som forlenges på samme nivå, telles som én. Tallene er våre egne og kommer ikke fra SAS.<br>Vi begynte å telle 24. april, så starten av året mangler.</p>
     </div>
   </article>
+  <article id="en" data-title="The campaigns of 2026: EuroBonus Shopping in Norway" style="display: none;">
+    <div class="hero">
+      <p class="kicker"><a href="/no/kampanjer.html">Campaigns right now</a></p>
+      <h1>The campaigns of 2026</h1>
+      <p>We have seen 635 campaigns at 175 shops in Norway since 24 April. The year is not over yet, so the figures can change.</p>
+      <p><button class="ghost share" type="button" data-share>Share this page</button></p>
+    </div>
+
+    <div class="boxes">
+    <section class="box fact">
+      <h2>The best day</h2>
+      <p class="big"><strong>26 November</strong></p>
+      <p>On 26 November, 84 shops had a campaign at the same time.</p>
+    </section>
+    <section class="box fact">
+      <h2>The best month</h2>
+      <p class="big"><strong>November</strong></p>
+      <p>In November, 47 shops had a campaign on an average day.</p>
+    </section>
+    <section class="box">
+      <h2>Biggest increase</h2>
+      <p>Compared with what the shop gives without a campaign today.</p>
+      <ol class="rank"><li><span><a href="/no/hellofresh.html">HelloFresh</a> <small>23 November</small></span> <strong>+500 %</strong></li><li><span><a href="/no/elskling.html">ELSKLING</a> <small>22 June</small></span> <strong>+500 %</strong></li><li><span><a href="/no/lenovo-2.html">Lenovo</a> <small>1 June</small></span> <strong>+400 %</strong></li><li><span><a href="/no/plussmobil.html">PlussMobil</a> <small>23 November</small></span> <strong>+300 %</strong></li><li><span><a href="/no/disney-1.html">Disney+</a> <small>16 December</small></span> <strong>+300 %</strong></li><li><span><a href="/no/strim.html">Strim</a> <small>8 October</small></span> <strong>+300 %</strong></li><li><span><a href="/no/bookbeat.html">Bookbeat</a> <small>23 November</small></span> <strong>+300 %</strong></li><li><span><a href="/no/bjorn-borg.html">Björn Borg</a> <small>23 November</small></span> <strong>+300 %</strong></li><li><span><a href="/no/bosch-home.html">Bosch Home</a> <small>9 November</small></span> <strong>+300 %</strong></li><li><span><a href="/no/holdit.html">Holdit</a> <small>23 November</small></span> <strong>+300 %</strong></li></ol>
+    </section>
+    <section class="box">
+      <h2>Most points per 100 kr</h2>
+      <p>The shop's highest level during the year.</p>
+      <ol class="rank"><li><span><a href="/no/expressvpn.html">ExpressVPN</a> <small>31 October</small></span> <strong>300</strong></li><li><span><a href="/no/nordvpn.html">NordVPN</a> <small>1 December</small></span> <strong>300</strong></li><li><span><a href="/no/cyberghost-vpn.html">CyberGhost VPN</a> <small>4 May</small></span> <strong>200</strong></li><li><span><a href="/no/bjorn-borg.html">Björn Borg</a> <small>23 November</small></span> <strong>100</strong></li><li><span><a href="/no/bosch-home.html">Bosch Home</a> <small>9 November</small></span> <strong>100</strong></li><li><span><a href="/no/glowid.html">GLOWiD</a> <small>30 November</small></span> <strong>100</strong></li><li><span><a href="/no/holdit.html">Holdit</a> <small>23 November</small></span> <strong>100</strong></li><li><span><a href="/no/ideal-of-sweden.html">Ideal of Sweden</a> <small>21 December</small></span> <strong>100</strong></li><li><span><a href="/no/inkclub.html">InkClub</a> <small>14 December</small></span> <strong>100</strong></li><li><span><a href="/no/nordic-print.html">Nordic Print</a> <small>28 May</small></span> <strong>100</strong></li></ol>
+    </section>
+    <section class="box">
+      <h2>Most campaigns</h2>
+      <p>Number of campaigns during the year.</p>
+      <ol class="rank"><li><span><a href="/no/outnorth.html">Outnorth</a></span> <strong>17</strong></li><li><span><a href="/no/db-journey.html">Db Journey</a></span> <strong>15</strong></li><li><span><a href="/no/dyson.html">Dyson</a></span> <strong>12</strong></li><li><span><a href="/no/kicks.html">KICKS</a></span> <strong>12</strong></li><li><span><a href="/no/agoda.html">Agoda</a></span> <strong>11</strong></li><li><span><a href="/no/euroflorist.html">Euroflorist</a></span> <strong>11</strong></li><li><span><a href="/no/farmasiet.html">Farmasiet</a></span> <strong>10</strong></li><li><span><a href="/no/gymgrossisten.html">Gymgrossisten</a></span> <strong>10</strong></li><li><span><a href="/no/inkclub.html">InkClub</a></span> <strong>10</strong></li><li><span><a href="/no/lego.html">LEGO</a></span> <strong>10</strong></li></ol>
+    </section>
+    <section class="box">
+      <h2>Month by month</h2>
+      <p>Shops with a campaign, on average per day.</p>
+      <ul class="months"><li><span>April</span><b style="width:40%"></b><strong>19</strong></li><li><span>May</span><b style="width:40%"></b><strong>19</strong></li><li><span>June</span><b style="width:49%"></b><strong>23</strong></li><li><span>July</span><b style="width:36%"></b><strong>17</strong></li><li><span>August</span><b style="width:38%"></b><strong>18</strong></li><li><span>September</span><b style="width:38%"></b><strong>18</strong></li><li><span>October</span><b style="width:60%"></b><strong>28</strong></li><li><span>November</span><b style="width:100%"></b><strong>47</strong></li><li><span>December</span><b style="width:53%"></b><strong>25</strong></li></ul>
+    </section>
+    </div>
+
+    <div class="footer-note">
+      <p>A campaign that is extended at the same level counts as one. The figures are our own and do not come from SAS.<br>We started counting on 24 April, so the beginning of the year is missing.</p>
+    </div>
+  </article>
 </main>
 <div class="sas-container">
   <footer class="sas-footer">
-    <div>Uavhengig side, ikke tilknyttet SAS eller EuroBonus.</div>
+    <div><span id="footer-indep-nb">Uavhengig side, ikke tilknyttet SAS eller EuroBonus.</span><span id="footer-indep-en" style="display: none;">Independent site, not affiliated with SAS or EuroBonus.</span></div>
     <div class="sas-footer-right">
-      <a href="/">Forsiden</a> · <a href="/no/kampanjer.html">Kampanjer akkurat nå</a> · <a href="/no/">Alle butikker</a> · <a href="/about.html">Om siden</a> · <a href="/privacy.html">Personvern</a> · <a href="/stod.html">Støtt siden</a> · <a href="/feed-no.xml">RSS-feed</a> · <span>© <span data-year>2026</span> David Kifarkis</span>
+      <a href="/"><span id="footer-home-nb">Forsiden</span><span id="footer-home-en" style="display: none;">Home</span></a> · <a href="/no/kampanjer.html"><span id="footer-now-nb">Kampanjer akkurat nå</span><span id="footer-now-en" style="display: none;">Campaigns right now</span></a> · <a href="/no/"><span id="footer-all-nb">Alle butikker</span><span id="footer-all-en" style="display: none;">All shops</span></a> · <a href="/about.html"><span id="footer-about-nb">Om siden</span><span id="footer-about-en" style="display: none;">About</span></a> · <a href="/privacy.html"><span id="footer-privacy-nb">Personvern</span><span id="footer-privacy-en" style="display: none;">Privacy</span></a> · <a href="/stod.html"><span id="footer-support-nb">Støtt siden</span><span id="footer-support-en" style="display: none;">Support the site</span></a> · <a href="/feed-no.xml"><span id="footer-rss-nb">RSS-feed</span><span id="footer-rss-en" style="display: none;">RSS feed</span></a> · <span>© <span data-year>2026</span> David Kifarkis</span>
     </div>
   </footer>
 </div>

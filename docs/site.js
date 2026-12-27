@@ -1,13 +1,13 @@
 (function () {
   var TEXT = {
-    sv: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mörkt', light: 'Ljust', winter: 'Vinter',
-          home: 'Startsidan', now: 'Kampanjer just nu', all: 'Alla butiker', support: 'Stöd sidan', about: 'Om sidan', privacy: 'Integritet', rss: 'RSS-flöde' },
-    en: { menu: 'Menu', country: 'Country', language: 'Language', theme: 'Appearance', dark: 'Dark', light: 'Light', winter: 'Winter',
-          home: 'Start page', now: 'Campaigns right now', all: 'All shops', support: 'Support the site', about: 'About', privacy: 'Privacy', rss: 'RSS feed' },
-    da: { menu: 'Menu', country: 'Land', language: 'Sprog', theme: 'Udseende', dark: 'Mørkt', light: 'Lyst', winter: 'Vinter',
-          home: 'Forside', now: 'Kampagner lige nu', all: 'Alle butikker', support: 'Støt siden', about: 'Om siden', privacy: 'Privatliv', rss: 'RSS-feed' },
-    nb: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mørkt', light: 'Lyst', winter: 'Vinter',
-          home: 'Forsiden', now: 'Kampanjer akkurat nå', all: 'Alle butikker', support: 'Støtt siden', about: 'Om siden', privacy: 'Personvern', rss: 'RSS-feed' }
+    sv: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mörkt', light: 'Ljust', winter: 'Vinter', board: 'Avgångstavlan', space: 'Rymden', plain: 'Vanligt läge',
+          home: 'Startsidan', now: 'Kampanjer just nu', all: 'Alla butiker', support: 'Stöd sidan', about: 'Om sidan', privacy: 'Integritet', rss: 'RSS-flöde', copied: 'Länk kopierad' },
+    en: { menu: 'Menu', country: 'Country', language: 'Language', theme: 'Appearance', dark: 'Dark', light: 'Light', winter: 'Winter', board: 'Departure board', space: 'Space', plain: 'Normal look',
+          home: 'Start page', now: 'Campaigns right now', all: 'All shops', support: 'Support the site', about: 'About', privacy: 'Privacy', rss: 'RSS feed', copied: 'Link copied' },
+    da: { menu: 'Menu', country: 'Land', language: 'Sprog', theme: 'Udseende', dark: 'Mørkt', light: 'Lyst', winter: 'Vinter', board: 'Afgangstavlen', space: 'Rummet', plain: 'Almindelig visning',
+          home: 'Forside', now: 'Kampagner lige nu', all: 'Alle butikker', support: 'Støt siden', about: 'Om siden', privacy: 'Privatliv', rss: 'RSS-feed', copied: 'Link kopieret' },
+    nb: { menu: 'Meny', country: 'Land', language: 'Språk', theme: 'Utseende', dark: 'Mørkt', light: 'Lyst', winter: 'Vinter', board: 'Avgangstavlen', space: 'Rommet', plain: 'Vanlig visning',
+          home: 'Forsiden', now: 'Kampanjer akkurat nå', all: 'Alle butikker', support: 'Støtt siden', about: 'Om siden', privacy: 'Personvern', rss: 'RSS-feed', copied: 'Lenke kopiert' }
   };
   var LANGUAGES = { sv: 'Svenska', en: 'English', da: 'Dansk', nb: 'Norsk' };
   var root = document.documentElement;
@@ -18,28 +18,60 @@
   function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
   function save(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
 
+  var THEMES = ['dark', 'light', 'winter', 'board', 'space'];
+  var EXTRA = ['winter', 'board', 'space'];
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function device() { return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
   function theme() {
     var t = root.getAttribute('data-theme');
-    if (t === 'dark' || t === 'light' || t === 'winter') return t;
-    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    return THEMES.indexOf(t) !== -1 ? t : device();
   }
-
-  function snow() {
-    if (document.querySelector('script[src="/winter.js"]')) return;
+  function files(name) {
+    if (document.querySelector('script[src="/' + name + '.js"]')) return;
     var css = document.createElement('link'), js = document.createElement('script');
     css.rel = 'stylesheet';
-    css.href = '/winter.css';
-    js.src = '/winter.js';
+    css.href = '/' + name + '.css';
+    js.src = '/' + name + '.js';
     document.head.appendChild(css);
     document.head.appendChild(js);
   }
+  function setTheme(t) {
+    root.setAttribute('data-theme', t);
+    save('sas-theme', t);
+    if (EXTRA.indexOf(t) !== -1) files(t);
+    buttons();
+  }
+
+  var FUN = {}, act = null, plain = null;
+  window.sasFun = function (name, words, run) { FUN[name] = { words: words, run: run }; buttons(); };
+  function buttons() {
+    var box = document.getElementById('sas-fun'), t = theme();
+    if (!box || !page) return;
+    if (!plain) {
+      act = document.createElement('button');
+      act.className = 'act';
+      act.addEventListener('click', function () { FUN[theme()].run(); });
+      plain = document.createElement('button');
+      plain.className = 'plain';
+      plain.addEventListener('click', function () { setTheme(device()); btn.focus(); });
+      act.type = plain.type = 'button';
+    }
+    if (EXTRA.indexOf(t) === -1) { box.textContent = ''; return; }
+    if (FUN[t] && !calm) {
+      act.textContent = FUN[t].words[page.lang()] || FUN[t].words.en;
+      if (act.parentNode !== box) box.insertBefore(act, box.firstChild);
+    } else if (act.parentNode) act.remove();
+    plain.textContent = (TEXT[page.lang()] || TEXT.en).plain;
+    if (plain.parentNode !== box) box.appendChild(plain);
+  }
+
   function season() {
-    if (theme() === 'winter') { snow(); return; }
+    var t = theme();
+    if (EXTRA.indexOf(t) !== -1) { files(t); return; }
     var now = new Date(), month = now.getMonth(), own = document.referrer.indexOf(window.location.origin + '/') === 0;
-    var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (own || calm || !(month === 11 || (month === 0 && now.getDate() <= 6))) return;
     window.sasCalmSnow = true;
-    if (document.readyState === 'complete') snow(); else window.addEventListener('load', snow);
+    if (document.readyState === 'complete') files('winter'); else window.addEventListener('load', function () { files('winter'); });
   }
 
   function textPage() {
@@ -52,8 +84,9 @@
     var available = ['sv', 'da', 'nb', 'en'].filter(function (l) { return document.getElementById(l); });
     var browser = ((navigator.languages && navigator.languages[0]) || navigator.language || '').slice(0, 2).toLowerCase();
     var own = root.getAttribute('data-country');
-    var wanted = load('sas-lang') || { da: 'da', nb: 'nb', nn: 'nb', no: 'nb', fi: 'en' }[browser] || 'sv';
-    var current = available.indexOf(wanted) !== -1 ? wanted : (available.indexOf('en') !== -1 ? 'en' : available[0]);
+    var asked = (/[?&]l=(sv|da|nb|en)(&|$)/.exec(window.location.search) || [])[1];
+    var wanted = asked || load('sas-lang') || (own ? '' : { da: 'da', nb: 'nb', nn: 'nb', no: 'nb', fi: 'en' }[browser] || 'sv');
+    var current = available.indexOf(wanted) !== -1 ? wanted : own ? available[0] : 'en';
     var country = own || load('sas-country') || { da: 'DK', nb: 'NO', nn: 'NO', no: 'NO', fi: 'FI' }[browser] || 'SE';
 
     function apply() {
@@ -62,6 +95,8 @@
         el.style.display = l === (document.getElementById(group + current) ? current : 'en') ? '' : 'none';
       });
       root.lang = current;
+      var title = document.getElementById(current).getAttribute('data-title');
+      if (title) document.title = title;
     }
     apply();
     return {
@@ -86,6 +121,7 @@
   }
 
   function label() {
+    buttons();
     document.getElementById('menu-country').textContent = page.country();
     btn.setAttribute('aria-label', (TEXT[page.lang()] || TEXT.en).menu + ' (' + page.country() + ')');
   }
@@ -133,10 +169,8 @@
       panel.appendChild(group(x.language, page.languages().map(function (l) { return [l, LANGUAGES[l] || l]; }), page.lang(),
         function (l) { close(true); if (l !== page.lang()) page.setLang(l); label(); }));
     }
-    panel.appendChild(group(x.theme, [['dark', x.dark], ['light', x.light], ['winter', x.winter]], theme(), function (t) {
-      root.setAttribute('data-theme', t);
-      save('sas-theme', t);
-      if (t === 'winter') snow();
+    panel.appendChild(group(x.theme, THEMES.map(function (t) { return [t, x[t]]; }), theme(), function (t) {
+      setTheme(t);
       fill();
       panel.querySelector('[data-value="' + t + '"]').focus();
     }));
@@ -176,6 +210,21 @@
     btn.setAttribute('aria-expanded', 'false');
     if (focus) btn.focus();
   }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-share]');
+    if (!b) return;
+    var canonical = document.querySelector('link[rel="canonical"]');
+    var first = document.querySelector('article');
+    var url = (canonical ? canonical.href : window.location.href.split(/[?#]/)[0]) + (first && first.id !== page.lang() ? '?l=' + page.lang() : '');
+    if (navigator.share) { navigator.share({ title: document.title, url: url }).catch(function () {}); return; }
+    if (!navigator.clipboard) return;
+    navigator.clipboard.writeText(url).then(function () {
+      var text = b.textContent;
+      b.textContent = (TEXT[page.lang()] || TEXT.en).copied;
+      setTimeout(function () { b.textContent = text; }, 1800);
+    }, function () {});
+  });
 
   var page = window.sasMenu || textPage();
   page.label = label;

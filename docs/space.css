@@ -1,0 +1,24 @@
+html[data-theme="space"] body { overflow-x: clip; }
+html[data-theme="space"] .sas-sticky-wrap { background: rgba(11, 8, 36, 0.84); backdrop-filter: blur(10px); z-index: 50; }
+@media (max-width: 640px) { html[data-theme="space"] .sas-sticky-wrap { position: relative; } }
+html[data-theme="space"] .sas-title span { text-shadow: 0 0 18px rgba(185, 167, 255, 0.6); }
+html[data-theme="space"] .sas-footer { padding: 16px 20px; border: 0; border-radius: 14px; background: rgba(11, 8, 36, 0.86); }
+html[data-theme="space"] .sas-card, html[data-theme="space"] .box { border-radius: 18px; }
+html[data-theme="space"] .sas-menu-panel, html[data-theme="space"] .sas-modal, html[data-theme="space"] .sas-modal-footer, html[data-theme="space"] .sas-to-top, html[data-theme="space"] select option { background: #1d174a; }
+.s-sky { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.s-sky svg { position: absolute; }
+.s-stars { left: 0; top: 0; width: 100%; height: 100%; }
+.s-stars g { animation: s-twinkle 5s ease-in-out infinite; }
+.s-stars g:nth-child(2) { animation-duration: 7s; animation-delay: -3s; }
+.s-stars g:nth-child(3) { animation: none; }
+@keyframes s-twinkle { 50% { opacity: 0.25; } }
+.s-planet { right: -70px; bottom: -40px; width: clamp(240px, 34vw, 460px); }
+.s-moon { left: 61%; top: 38%; width: clamp(44px, 6vw, 84px); animation: s-float 16s ease-in-out infinite; }
+.s-rocket { left: 0; top: 0; width: 84px; animation: s-rocket 34s linear infinite; }
+@media (max-width: 759px) { .s-moon { display: none; } }
+@keyframes s-rocket { 0% { transform: translate(-120px, 86vh) rotate(8deg); } 45%, 100% { transform: translate(calc(100vw + 60px), 4vh) rotate(8deg); } }
+@keyframes s-float { 50% { transform: translateY(-9px); } }
+.s-near { animation: s-float 7s ease-in-out infinite; animation-delay: calc(var(--s, 0) * -1.3s); }
+html.s-zero .s-near { animation: none; transition: transform 4s ease-in-out; }
+html.s-land .s-near { animation: none; transition: transform 0.75s cubic-bezier(0.5, 0, 0.7, 1.5); }
+@media (prefers-reduced-motion: reduce) { .s-near, .s-moon, .s-stars g { animation: none; } .s-rocket { display: none; } }

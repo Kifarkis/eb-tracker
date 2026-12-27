@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Bm2fSwFU+/L6pEiLFeYgH7+YtfNH59k7WlB+NTYgjW4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IFacjzhUE3av7s43YYS76gUW4yvyGcgu0tNey+6LOZA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -21,10 +21,10 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>
 (function () {
-  try {
-    var theme = localStorage.getItem('sas-theme');
-    if (theme === 'dark' || theme === 'light' || theme === 'winter') document.documentElement.setAttribute('data-theme', theme);
-  } catch (e) {}
+  var theme;
+  try { theme = localStorage.getItem('sas-theme'); } catch (e) {}
+  if (!/^(dark|light|winter|board|space)$/.test(theme)) theme = /^(11|0|1)$/.test(new Date().getMonth()) ? 'winter' : '';
+  if (theme) document.documentElement.setAttribute('data-theme', theme);
 })();
 </script>
 <style>
@@ -135,10 +135,11 @@ a:hover { text-decoration: underline; }
       <div class="sas-menu" id="menu"><button class="sas-toggle sas-menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Meny (SE)"><span id="menu-country">SE</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg></button></div>
     </div>
   </div>
+  <div class="sas-fun" id="sas-fun"></div>
 </div>
 
 <div class="article-container" id="news-page">
-  <article id="sv">
+  <article id="sv" data-title="Vad är nytt — EuroBonus Shopping">
     <div class="hero">
       <span class="hero-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2zM19 16v5M21.500 18.500h-5"/></svg></span>
       <h1>Vad är nytt</h1>
@@ -149,6 +150,10 @@ a:hover { text-decoration: underline; }
     <section class="box wide">
       <h2>26 december 2026</h2>
       <ul class="news-list">
+        <li><strong>Två nya utseenden:</strong> <em>Avgångstavlan</em>, där butikerna bläddras fram som på en flygplats, och <em>Rymden</em>, där du kan stänga av tyngdkraften. Du väljer i menyn.</li>
+        <li><strong>Vinter från början:</strong> från december till februari visas sidan i Vinter tills du väljer något annat. Knapparna Snöstorm och Vanligt läge finns högst upp, och sidan minns vad du väljer.</li>
+        <li><strong>Engelska överallt:</strong> butikernas sidor, Alla butiker, Kampanjer just nu och Årets kampanjer finns nu också på engelska, för alla länder. Byt språk i menyn.</li>
+        <li><strong>Dela en butik:</strong> länken går nu till butikens egen sida, så den du skickar till ser butiken och poängen direkt. Kampanjer just nu och Årets kampanjer har fått en egen delaknapp, och i butiksrutan finns en länk till butikens sida med alla kampanjer vi har sett.</li>
         <li><strong>Kampanjer just nu:</strong> <a href="/se/kampanjer.html">en egen sida</a> med alla kampanjer i landet, störst ökning först, och märkning på dem som slutar snart.</li>
         <li><strong>Jag ska handla för:</strong> skriv ett belopp ovanför listan på startsidan, så ser du hur många poäng köpet ger i varje butik, med flest poäng först. Välj en kategori för att jämföra butiker som säljer samma sak.</li>
         <li><strong>Årets kampanjer 2026:</strong> <a href="/se/2026.html">årets största ökningar</a>, butikerna med flest kampanjer och bästa månaden.</li>
@@ -233,7 +238,7 @@ a:hover { text-decoration: underline; }
     </div>
   </article>
 
-  <article id="en" style="display: none;">
+  <article id="en" data-title="What’s new — EuroBonus Shopping" style="display: none;">
     <div class="hero">
       <span class="hero-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2zM19 16v5M21.500 18.500h-5"/></svg></span>
       <h1>What’s new</h1>
@@ -244,6 +249,10 @@ a:hover { text-decoration: underline; }
     <section class="box wide">
       <h2>26 December 2026</h2>
       <ul class="news-list">
+        <li><strong>Two new looks:</strong> <em>Departure board</em>, where the shops flip into place as at an airport, and <em>Space</em>, where you can turn gravity off. Choose them in the menu.</li>
+        <li><strong>Winter to begin with:</strong> from December to February the site is shown in Winter until you choose something else. The buttons Snowstorm and Normal look are at the top, and the site remembers what you choose.</li>
+        <li><strong>English everywhere:</strong> the shops' pages, All shops, Campaigns right now and The campaigns of 2026 are now also in English, for every country. Change language in the menu.</li>
+        <li><strong>Share a shop:</strong> the link now goes to the shop's own page, so the person you send it to sees the shop and its points at once. Campaigns right now and The campaigns of 2026 have a share button of their own, and the shop pop-up links to the shop's page with every campaign we have seen.</li>
         <li><strong>Campaigns right now:</strong> <a href="/se/kampanjer.html">a page of its own</a> with every campaign in the country, biggest increase first, and a mark on those that end soon.</li>
         <li><strong>I am going to spend:</strong> type an amount above the list on the start page to see how many points the purchase gives in every shop, most points first. Pick a category to compare shops that sell the same things.</li>
         <li><strong>The campaigns of 2026:</strong> <a href="/se/2026.html">the biggest increases of the year</a>, the shops with the most campaigns and the best month.</li>
@@ -328,7 +337,7 @@ a:hover { text-decoration: underline; }
     </div>
   </article>
 
-  <article id="da" style="display: none;">
+  <article id="da" data-title="Nyheder — EuroBonus Shopping" style="display: none;">
     <div class="hero">
       <span class="hero-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2zM19 16v5M21.500 18.500h-5"/></svg></span>
       <h1>Hvad er nyt</h1>
@@ -339,6 +348,10 @@ a:hover { text-decoration: underline; }
     <section class="box wide">
       <h2>26. december 2026</h2>
       <ul class="news-list">
+        <li><strong>To nye udseender:</strong> <em>Afgangstavlen</em>, hvor butikkerne bladrer frem som i en lufthavn, og <em>Rummet</em>, hvor du kan slukke tyngdekraften. Du vælger i menuen.</li>
+        <li><strong>Vinter fra start:</strong> fra december til februar vises siden i Vinter, indtil du vælger noget andet. Knapperne Snestorm og Almindelig visning ligger øverst, og siden husker, hvad du vælger.</li>
+        <li><strong>Engelsk overalt:</strong> butikkernes sider, Alle butikker, Kampagner lige nu og Årets kampagner findes nu også på engelsk, for alle lande. Skift sprog i menuen.</li>
+        <li><strong>Del en butik:</strong> linket går nu til butikkens egen side, så den, du sender til, ser butikken og pointene med det samme. Kampagner lige nu og Årets kampagner har fået en egen deleknap, og i butiksruden er der et link til butikkens side med alle de kampagner, vi har set.</li>
         <li><strong>Kampagner lige nu:</strong> <a href="/dk/kampagner.html">en side for sig</a> med alle kampagner i landet, største stigning først, og en markering af dem, der slutter snart.</li>
         <li><strong>Jeg vil handle for:</strong> skriv et beløb over listen på forsiden, så ser du, hvor mange point købet giver i hver butik, med flest point først. Vælg en kategori for at sammenligne butikker, der sælger det samme.</li>
         <li><strong>Årets kampagner 2026:</strong> <a href="/dk/2026.html">årets største stigninger</a>, butikkerne med flest kampagner og den bedste måned.</li>
@@ -423,7 +436,7 @@ a:hover { text-decoration: underline; }
     </div>
   </article>
 
-  <article id="nb" style="display: none;">
+  <article id="nb" data-title="Nyheter — EuroBonus Shopping" style="display: none;">
     <div class="hero">
       <span class="hero-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2zM19 16v5M21.500 18.500h-5"/></svg></span>
       <h1>Hva er nytt</h1>
@@ -434,6 +447,10 @@ a:hover { text-decoration: underline; }
     <section class="box wide">
       <h2>26. desember 2026</h2>
       <ul class="news-list">
+        <li><strong>To nye utseender:</strong> <em>Avgangstavlen</em>, der butikkene blar seg frem som på en flyplass, og <em>Rommet</em>, der du kan slå av tyngdekraften. Du velger i menyen.</li>
+        <li><strong>Vinter fra start:</strong> fra desember til februar vises siden i Vinter til du velger noe annet. Knappene Snøstorm og Vanlig visning ligger øverst, og siden husker hva du velger.</li>
+        <li><strong>Engelsk overalt:</strong> butikkenes sider, Alle butikker, Kampanjer akkurat nå og Årets kampanjer finnes nå også på engelsk, for alle land. Bytt språk i menyen.</li>
+        <li><strong>Del en butikk:</strong> lenken går nå til butikkens egen side, så den du sender til, ser butikken og poengene med en gang. Kampanjer akkurat nå og Årets kampanjer har fått en egen deleknapp, og i butikkruten er det en lenke til butikkens side med alle kampanjene vi har sett.</li>
         <li><strong>Kampanjer akkurat nå:</strong> <a href="/no/kampanjer.html">en egen side</a> med alle kampanjer i landet, størst økning først, og merking av dem som slutter snart.</li>
         <li><strong>Jeg skal handle for:</strong> skriv et beløp over listen på forsiden, så ser du hvor mange poeng kjøpet gir i hver butikk, med flest poeng først. Velg en kategori for å sammenligne butikker som selger det samme.</li>
         <li><strong>Årets kampanjer 2026:</strong> <a href="/no/2026.html">årets største økninger</a>, butikkene med flest kampanjer og den beste måneden.</li>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Bm2fSwFU+/L6pEiLFeYgH7+YtfNH59k7WlB+NTYgjW4=' 'sha256-bS1KtwsfEtt7bdGa+g5yE2y3Ss2PuHbXsyehLp++878='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IFacjzhUE3av7s43YYS76gUW4yvyGcgu0tNey+6LOZA=' 'sha256-bS1KtwsfEtt7bdGa+g5yE2y3Ss2PuHbXsyehLp++878='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -21,10 +21,10 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>
 (function () {
-  try {
-    var theme = localStorage.getItem('sas-theme');
-    if (theme === 'dark' || theme === 'light' || theme === 'winter') document.documentElement.setAttribute('data-theme', theme);
-  } catch (e) {}
+  var theme;
+  try { theme = localStorage.getItem('sas-theme'); } catch (e) {}
+  if (!/^(dark|light|winter|board|space)$/.test(theme)) theme = /^(11|0|1)$/.test(new Date().getMonth()) ? 'winter' : '';
+  if (theme) document.documentElement.setAttribute('data-theme', theme);
 })();
 </script>
 <style>
@@ -133,10 +133,11 @@ a:hover { text-decoration: underline; }
       <div class="sas-menu" id="menu"><button class="sas-toggle sas-menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Meny (SE)"><span id="menu-country">SE</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg></button></div>
     </div>
   </div>
+  <div class="sas-fun" id="sas-fun"></div>
 </div>
 
 <div class="article-container">
-  <article id="sv">
+  <article id="sv" data-title="Stöd sidan — EuroBonus Shopping">
     <div class="hero">
       <svg class="big-heart" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg>
       <h1>Stöd sidan</h1>
@@ -163,7 +164,7 @@ a:hover { text-decoration: underline; }
     <div class="thanks"><button type="button" aria-label="Tack!"><b>Tack</b><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg></button><p>/ David</p></div>
   </article>
 
-  <article id="en" style="display: none;">
+  <article id="en" data-title="Support the site — EuroBonus Shopping" style="display: none;">
     <div class="hero">
       <svg class="big-heart" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg>
       <h1>Support the site</h1>
@@ -190,7 +191,7 @@ a:hover { text-decoration: underline; }
     <div class="thanks"><button type="button" class="long" aria-label="Thank you!"><b>Thank you</b><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg></button><p>/ David</p></div>
   </article>
 
-  <article id="da" style="display: none;">
+  <article id="da" data-title="Støt siden — EuroBonus Shopping" style="display: none;">
     <div class="hero">
       <svg class="big-heart" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg>
       <h1>Støt siden</h1>
@@ -210,7 +211,7 @@ a:hover { text-decoration: underline; }
     <div class="thanks"><button type="button" aria-label="Tak!"><b>Tak</b><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg></button><p>/ David</p></div>
   </article>
 
-  <article id="nb" style="display: none;">
+  <article id="nb" data-title="Støtt siden — EuroBonus Shopping" style="display: none;">
     <div class="hero">
       <svg class="big-heart" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56C10 40 4 29 4 19 4 10 11 5 18 5c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 10-6 21-28 37z"/></svg>
       <h1>Støtt siden</h1>

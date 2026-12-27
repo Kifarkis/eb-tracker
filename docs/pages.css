@@ -1,4 +1,31 @@
 .article-container { max-width: 868px; }
+
+:root[data-theme="board"] {
+  color-scheme: dark;
+  --bg: #0c0c0e; --surface: #17171a;
+  --border: rgba(255, 255, 255, 0.12); --border-strong: rgba(255, 255, 255, 0.26);
+  --text: #f5f5f2; --text-muted: #c2c2bd; --text-faint: #9a9a94;
+  --accent: #ffd84a; --on-accent: #1f1800; --accent-bg: rgba(255, 216, 74, 0.14); --warn: #ffb070;
+  --shadow-sticky: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+:root[data-theme="space"] {
+  color-scheme: dark;
+  --bg: #0b0824; --surface: rgba(29, 23, 74, 0.88);
+  --border: rgba(200, 190, 255, 0.16); --border-strong: rgba(208, 198, 255, 0.36);
+  --text: #f5f2ff; --text-muted: #cbc3f0; --text-faint: #aba3d8;
+  --accent: #b9a7ff; --on-accent: #170b45; --accent-bg: rgba(185, 167, 255, 0.16); --warn: #ffc48a;
+  --shadow-sticky: 0 10px 30px rgba(4, 0, 30, 0.5);
+}
+html[data-theme="space"] body { background: linear-gradient(#070518, #120d3a 60%, #2a1a5e) fixed; }
+:root[data-theme="winter"] { --on-accent: #06224a; }
+
+.sas-fun { display: none; flex-wrap: wrap; gap: 8px; }
+:root[data-theme="winter"] .sas-fun, :root[data-theme="board"] .sas-fun, :root[data-theme="space"] .sas-fun { display: flex; min-height: 42px; }
+.sas-fun button { display: inline-flex; align-items: center; min-height: 42px; padding: 0 18px; border: 0.5px solid var(--border-strong); border-radius: 999px; background: var(--surface); color: var(--text); font: inherit; font-size: 14px; cursor: pointer; }
+.sas-fun .act { border-color: var(--accent); background: var(--accent); color: var(--on-accent); font-size: 15px; font-weight: 600; box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35); }
+.sas-fun button:hover { filter: brightness(1.1); }
+.sas-container > .sas-fun { justify-content: center; }
+:root[data-theme="winter"] .sas-container > .sas-fun { margin-top: 6px; }
 .hero { padding: 18px 0 6px; text-align: center; }
 .hero h1 { margin: 16px 0 14px; font-size: clamp(34px, 6vw, 52px); font-weight: 600; line-height: 1.1; letter-spacing: -0.03em; }
 .hero p { max-width: 600px; margin: 0 auto 10px; font-size: 16px; }

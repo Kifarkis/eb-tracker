@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv" data-country="SE">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Bm2fSwFU+/L6pEiLFeYgH7+YtfNH59k7WlB+NTYgjW4=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://eurobonus.goatcounter.com; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IFacjzhUE3av7s43YYS76gUW4yvyGcgu0tNey+6LOZA=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://eurobonus.goatcounter.com; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -18,10 +18,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script>
 (function () {
-  try {
-    var theme = localStorage.getItem('sas-theme');
-    if (theme === 'dark' || theme === 'light' || theme === 'winter') document.documentElement.setAttribute('data-theme', theme);
-  } catch (e) {}
+  var theme;
+  try { theme = localStorage.getItem('sas-theme'); } catch (e) {}
+  if (!/^(dark|light|winter|board|space)$/.test(theme)) theme = /^(11|0|1)$/.test(new Date().getMonth()) ? 'winter' : '';
+  if (theme) document.documentElement.setAttribute('data-theme', theme);
 })();
 </script>
 <link rel="stylesheet" href="/shop.css">
@@ -32,13 +32,14 @@
   <header class="sas-header">
     <a class="sas-title" href="/"><svg class="sas-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><polygon class="sas-mark-r" points="32,3 37.67,7.14 44.58,5.87 47.9,12.06 54.67,13.92 54.97,20.94 60.27,25.55 57.5,32 60.27,38.45 54.97,43.06 54.67,50.08 47.9,51.94 44.58,58.13 37.67,56.86 32,61 26.33,56.86 19.42,58.13 16.1,51.94 9.33,50.08 9.03,43.06 3.73,38.45 6.5,32 3.73,25.55 9.03,20.94 9.33,13.92 16.1,12.06 19.42,5.87 26.33,7.14"/><circle class="sas-mark-i" cx="32" cy="32" r="19"/><path class="sas-mark-p" transform="translate(32 32) rotate(45) scale(0.5) translate(-32 -31)" d="M32 5C34.5 5 36 8 36 12L36 24L58 35L58 40L36 34L36 47L43 52L43 56L32 53L21 56L21 52L28 47L28 34L6 40L6 35L28 24L28 12C28 8 29.5 5 32 5Z"/></svg><span>EuroBonus Shopping</span></a>
     <div class="sas-header-controls">
-      <a class="sas-toggle sas-news" href="/nytt.html">Nytt</a>
+      <a class="sas-toggle sas-news" href="/nytt.html"><span id="nav-news-sv">Nytt</span><span id="nav-news-en" style="display: none;">News</span></a>
       <div class="sas-menu" id="menu"><button class="sas-toggle sas-menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Meny (SE)"><span id="menu-country">SE</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg></button></div>
     </div>
   </header>
+  <div class="sas-fun" id="sas-fun"></div>
 </div>
 <main class="article-container">
-  <article id="sv">
+  <article id="sv" data-title="Delitea: EuroBonus-poäng, kampanjer och historik">
     <div class="hero">
       <img class="shop-logo" src="/logo/dddf3c06e55377bfa649.webp" alt="" width="72" height="72">
       <p class="kicker"><a href="/se/">Alla butiker</a> · Mat och dryck</p>
@@ -70,12 +71,44 @@
       <p>Poängen ges av SAS när du är inloggad och går till butiken via deras sida. Nivån kan ändras, så kontrollera hos SAS innan du handlar. Uppgifterna hämtas varannan timme.</p>
     </div>
   </article>
+  <article id="en" data-title="Delitea: EuroBonus points, campaigns and history" style="display: none;">
+    <div class="hero">
+      <img class="shop-logo" src="/logo/dddf3c06e55377bfa649.webp" alt="" width="72" height="72">
+      <p class="kicker"><a href="/se/">All shops</a> · Food and drinks</p>
+      <h1>Delitea</h1>
+    </div>
+
+    <div class="boxes">
+    <section class="box wide now">
+      <h2>Points right now</h2>
+      <p class="big"><strong>25</strong> points per 100 kr</p>
+      <p>No campaign right now. Plus 5 level points per 100 kr.</p>
+      <p class="acts"><a class="give-btn" href="https://onlineshopping.flysas.com/en-SE/shops/delitea/01a0b389-9931-709b-bf7b-7f7e6fb6e4e2" target="_blank" rel="noopener">Shop at Delitea through SAS</a> <a class="ghost" href="/?c=SE&amp;l=en&amp;s=01a0b389-9931-709b-bf7b-7f7e6fb6e4e2">Watch for the next campaign</a></p>
+    </section>
+    <section class="box">
+      <h2>What a purchase gives</h2>
+      <table><thead><tr><th>You spend</th><th>You get</th></tr></thead><tbody><tr><td>500 kr</td><td><strong>125</strong> points</td></tr><tr><td>1,000 kr</td><td><strong>250</strong> points</td></tr><tr><td>2,500 kr</td><td><strong>625</strong> points</td></tr></tbody></table>
+    </section>
+    <section class="box">
+      <h2>Earlier campaigns</h2>
+      <p>We have not seen an earlier campaign since 18 September 2026, when we started following the shop.</p>
+    </section>
+    <section class="box wide">
+      <h2>More shops in Food and drinks</h2>
+      <ul class="shops"><li><a href="/se/betterfeast.html">BetterFeast</a> <span><b>3,000 / purchase</b> <i>campaign</i></span></li><li><a href="/se/klippkungen.html">Klippkungen</a> <span><b>50 / 100 kr</b> <i>campaign</i></span></li><li><a href="/se/otto-suenson.html">Otto Suenson</a> <span><b>50 / 100 kr</b> <i>campaign</i></span></li><li><a href="/se/ag1.html">AG1</a> <span>100 / 100 kr</span></li><li><a href="/se/bottle-hero.html">Bottle Hero</a> <span>25 / 100 kr</span></li><li><a href="/se/factor.html">Factor</a> <span>2,000 / purchase</span></li><li><a href="/se/gardssallskapet.html">Gårdssällskapet</a> <span>500 / purchase</span></li><li><a href="/se/hellofresh.html">HelloFresh</a> <span>1,000 / purchase</span></li></ul>
+    </section>
+    </div>
+
+    <div class="footer-note">
+      <p>SAS gives the points when you are logged in and go to the shop through their site. The level can change, so check with SAS before you buy. The figures are fetched every two hours.</p>
+    </div>
+  </article>
 </main>
 <div class="sas-container">
   <footer class="sas-footer">
-    <div>Oberoende sida, inte ansluten till SAS eller EuroBonus.</div>
+    <div><span id="footer-indep-sv">Oberoende sida, inte ansluten till SAS eller EuroBonus.</span><span id="footer-indep-en" style="display: none;">Independent site, not affiliated with SAS or EuroBonus.</span></div>
     <div class="sas-footer-right">
-      <a href="/">Hem</a> · <a href="/se/kampanjer.html">Kampanjer just nu</a> · <a href="/se/">Alla butiker</a> · <a href="/about.html">Om sidan</a> · <a href="/privacy.html">Integritet</a> · <a href="/stod.html">Stöd sidan</a> · <a href="/feed-se.xml">RSS-flöde</a> · <span>© <span data-year>2026</span> David Kifarkis</span>
+      <a href="/"><span id="footer-home-sv">Hem</span><span id="footer-home-en" style="display: none;">Home</span></a> · <a href="/se/kampanjer.html"><span id="footer-now-sv">Kampanjer just nu</span><span id="footer-now-en" style="display: none;">Campaigns right now</span></a> · <a href="/se/"><span id="footer-all-sv">Alla butiker</span><span id="footer-all-en" style="display: none;">All shops</span></a> · <a href="/about.html"><span id="footer-about-sv">Om sidan</span><span id="footer-about-en" style="display: none;">About</span></a> · <a href="/privacy.html"><span id="footer-privacy-sv">Integritet</span><span id="footer-privacy-en" style="display: none;">Privacy</span></a> · <a href="/stod.html"><span id="footer-support-sv">Stöd sidan</span><span id="footer-support-en" style="display: none;">Support the site</span></a> · <a href="/feed-se.xml"><span id="footer-rss-sv">RSS-flöde</span><span id="footer-rss-en" style="display: none;">RSS feed</span></a> · <span>© <span data-year>2026</span> David Kifarkis</span>
     </div>
   </footer>
 </div>

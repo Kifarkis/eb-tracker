@@ -138,3 +138,4 @@ a:hover { text-decoration: underline; }
 .months li { display: grid; grid-template-columns: 6.2em 1fr 2.4em; align-items: center; gap: 10px; padding: 6px 0; color: var(--text-muted); }
 .months b { display: block; min-width: 2px; height: 14px; border-radius: 4px; background: var(--accent); }
 .months strong { text-align: right; }
+.hero .share { display: inline-block; margin-top: 8px; padding: 10px 20px; background: none; font: inherit; font-size: 14px; cursor: pointer; }

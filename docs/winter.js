@@ -1,6 +1,6 @@
 (function () {
   var HAT = '<g class="w-hat"><path fill="#e63950" d="M8 17C16-6 40-12 62 6 50 2 46 6 52 17z"/><path fill="#c92a42" d="M34-2c10-2 20 1 28 8-8-2-12 0-11 6z" opacity=".6"/><rect x="3" y="12" width="54" height="11" rx="5.5" fill="#fff"/><circle cx="62" cy="8" r="7" fill="#fff"/></g>';
-  var STORM = { sv: 'Snöstorm', en: 'Snowstorm', da: 'Snestorm', nb: 'Snøstorm' };
+  var STORM = { sv: '\u2744 Snöstorm', en: '\u2744 Snowstorm', da: '\u2744 Snestorm', nb: '\u2744 Snøstorm' };
   var root = document.documentElement;
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var svg = function (s) { return 'url("data:image/svg+xml,' + encodeURIComponent(s) + '")'; };
@@ -19,7 +19,7 @@
     }
     return c;
   }
-  var button = null, codes = [], soft, star, sky, canvas, ctx, W, H, flakes, pile, frame = 0, last = 0, wind = 0, gust = 0, storm = 0, bits = [], running = false, wild = false, left = 0;
+  var codes = [], soft, star, sky, canvas, ctx, W, H, flakes, pile, frame = 0, last = 0, wind = 0, gust = 0, storm = 0, bits = [], running = false, wild = false, chosen = false, left = 0;
 
   function flake(any) {
     var z = Math.random(), big = Math.random() < 0.09;
@@ -28,14 +28,15 @@
   function size() {
     var d = Math.min(window.devicePixelRatio || 1, 1.5);
     W = window.innerWidth; H = window.innerHeight; canvas.width = W * d; canvas.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
-    var n = Math.min(wild ? 170 : 60, Math.round(W * H / (wild ? 6800 : 16000))); flakes = []; while (n--) flakes.push(flake(true));
+    var n = Math.min(wild && chosen ? 170 : wild ? 90 : 60, Math.round(W * H / (wild && chosen ? 6800 : wild ? 11000 : 16000))); flakes = []; while (n--) flakes.push(flake(true));
     pile = new Float32Array(Math.ceil(W / 8) + 2);
   }
   function draw(now) {
     if (!running) return;
+    if (now - last < 30) { frame = requestAnimationFrame(draw); return; }
     var dt = Math.min(0.05, (now - last) / 1000 || 0.016); last = now;
-    if (!wild) { left -= dt; if (left <= 0) { stop(); return; } }
-    var fade = wild ? 1 : Math.min(1, left / 3);
+    if (!wild || !chosen) { left -= dt; if (left <= 0) { if (wild) { rest(); return; } stop(); return; } }
+    var fade = wild && chosen ? 1 : Math.min(1, left / 3);
     storm = Math.max(0, storm - dt); gust += ((storm ? 430 : 0) + wind - gust) * Math.min(1, dt * 2.4); wind *= Math.pow(0.12, dt);
     root.classList.toggle('w-shake', storm > 0.6 && !calm);
     ctx.clearRect(0, 0, W, H);
@@ -59,14 +60,17 @@
       p.vy += 520 * dt; p.x += p.vx * dt; p.y += p.vy * dt; ctx.globalAlpha = Math.min(1, p.t * 2.2); ctx.drawImage(soft, p.x - p.r, p.y - p.r, p.r * 2, p.r * 2);
     }
     ctx.globalAlpha = 1;
-    if (wild) {
-    ctx.beginPath(); ctx.moveTo(0, H);
-    for (var c = 0; c < pile.length; c++) { if (c && c < pile.length - 1) pile[c] += ((pile[c - 1] + pile[c + 1]) / 2 - pile[c]) * 0.06; ctx.lineTo(c * 8, H - pile[c]); }
-    ctx.lineTo(W, H); ctx.closePath(); ctx.fillStyle = 'rgba(246,251,255,.96)'; ctx.fill();
-    }
+    if (wild) ground();
     for (var q = 0; q < codes.length; q++) { var b2 = codes[q].getBoundingClientRect(); if (b2.width) ctx.clearRect(b2.left, b2.top, b2.width, b2.height); }
     frame = requestAnimationFrame(draw);
   }
+  function ground() {
+    ctx.beginPath(); ctx.moveTo(0, H);
+    for (var c = 0; c < pile.length; c++) { if (c && c < pile.length - 1) pile[c] += ((pile[c - 1] + pile[c + 1]) / 2 - pile[c]) * 0.06; ctx.lineTo(c * 8, H - pile[c]); }
+    ctx.lineTo(W, H); ctx.closePath(); ctx.fillStyle = 'rgba(246,251,255,.96)'; ctx.fill();
+  }
+  function rest() { halt(); root.classList.remove('w-shake'); ctx.clearRect(0, 0, W, H); ground(); }
+  function blizzard() { storm = 6; left = Math.max(left, 25); go(); }
   function go() { if (running || document.hidden || !canvas) return; running = true; last = performance.now(); frame = requestAnimationFrame(draw); }
   function halt() { running = false; cancelAnimationFrame(frame); }
   function splash(e) {
@@ -89,15 +93,8 @@
     document.body.appendChild(canvas); size(); go();
   }
   function extras() {
-    button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'w-storm';
-    button.addEventListener('click', function () { storm = 6; });
-    document.body.appendChild(button);
-    name();
     if (new Date().getMonth() === 11) document.querySelectorAll('.sas-mark').forEach(function (m) { m.insertAdjacentHTML('beforeend', HAT); });
   }
-  function name() { if (button) button.textContent = '\u2744 ' + (STORM[root.lang] || STORM.en); }
   function scene() {
     sky = document.createElement('div'); sky.className = 'w-sky'; sky.setAttribute('aria-hidden', 'true');
     var trees = '', far = '', x;
@@ -110,17 +107,20 @@
       '<svg class="w-land" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice"><path fill="#1c4d80" d="M0 170 180 70l90 60 160-110 190 140 130-70 170 90 200-130 180 120 120-60 180 90v120H0z"/><path fill="#dff1ff" opacity=".75" d="m180 70-52 29 30 4 22-10 26 14 22-6zM430 20l-62 43 36 5 26-14 34 18 22-14zM1120 50l-58 38 34 6 24-14 32 18 24-12z"/>' + far + '<path fill="#0d3157" d="M0 262q200-34 420-10t420-6 400 8 360-12v58H0z"/>' + trees + '<path fill="#e4f3ff" d="M0 284q220-22 460-6t430-6 390 6 320-8v30H0z"/></svg>';
     document.body.appendChild(sky);
   }
-  function stop() { halt(); storm = 0; bits = []; root.classList.remove('w-shake'); [sky, canvas, button].forEach(function (el) { if (el) el.remove(); }); sky = canvas = button = null; document.querySelectorAll('.w-hat').forEach(function (h) { h.remove(); }); }
-  window.addEventListener('resize', function () { if (canvas && (Math.abs(window.innerWidth - W) > 2 || Math.abs(window.innerHeight - H) > 160)) size(); });
-  document.addEventListener('visibilitychange', function () { if (document.hidden) halt(); else go(); });
+  function stop() { halt(); storm = 0; bits = []; root.classList.remove('w-shake'); [sky, canvas].forEach(function (el) { if (el) el.remove(); }); sky = canvas = null; document.querySelectorAll('.w-hat').forEach(function (h) { h.remove(); }); }
+  window.addEventListener('resize', function () { if (canvas && (Math.abs(window.innerWidth - W) > 2 || Math.abs(window.innerHeight - H) > 160)) { size(); if (!running && wild) rest(); } });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) halt(); else if (left > 0 || chosen) go(); });
   document.addEventListener('pointerdown', splash, { passive: true });
   document.addEventListener('pointermove', blow, { passive: true });
   function check() {
     var now = root.getAttribute('data-theme') === 'winter';
-    if (now === wild && (canvas || sky)) return;
-    stop(); wild = now; left = 14;
+    var had = chosen;
+    try { chosen = localStorage.getItem('sas-theme') === 'winter'; } catch (e) { chosen = false; }
+    if (now === wild && (canvas || sky)) { if (chosen && canvas && !had) { size(); go(); } return; }
+    stop(); wild = now; left = wild ? 40 : 14;
     if (wild || window.sasCalmSnow) { window.sasCalmSnow = false; start(); }
   }
-  new MutationObserver(function () { check(); name(); }).observe(root, { attributes: true, attributeFilter: ['data-theme', 'lang'] });
+  new MutationObserver(function () { check(); }).observe(root, { attributes: true, attributeFilter: ['data-theme', 'lang'] });
+  if (window.sasFun) window.sasFun('winter', STORM, blizzard);
   check();
 })();

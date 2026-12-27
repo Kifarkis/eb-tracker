@@ -1,0 +1,18 @@
+html[data-theme="board"] .sas-card, html[data-theme="board"] .box, html[data-theme="board"] .give { border-radius: 6px; background: linear-gradient(#1c1c20, #131316); }
+html[data-theme="board"] .sas-title span, html[data-theme="board"] .sas-fun button { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 0.02em; text-transform: uppercase; }
+html[data-theme="board"] .sas-title span { font-size: 0.82em; }
+html[data-theme="board"] .sas-card-name { overflow: visible; white-space: normal; padding-right: 26px; }
+.b-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.b-tiles { display: flex; flex-wrap: wrap; gap: 4px 9px; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 15px; font-weight: 600; line-height: 1; letter-spacing: 0; color: #ffd84a; }
+.b-tiles span { display: inline-flex; flex-wrap: wrap; gap: 2px; }
+.b-tiles i { position: relative; box-sizing: border-box; width: 1.12em; padding: 0.24em 0; border-radius: 3px; background: linear-gradient(#34343a 0 49%, #08080a 49% 52%, #26262b 52%); font-style: normal; text-align: center; text-transform: uppercase; }
+.sas-points-main .b-tiles, .sas-points-main-everyday .b-tiles { font-size: 22px; color: #fff; }
+.sas-points-main, .sas-points-main-everyday { flex: none; }
+.hero h1 .b-tiles { justify-content: center; gap: 8px 16px; font-size: clamp(19px, 4.6vw, 36px); }
+.big strong .b-tiles { display: inline-flex; font-size: 0.78em; color: #fff; }
+.b-tiles.in i { animation: b-flip 0.34s ease-out backwards; animation-delay: calc(var(--n) * 16ms); }
+@keyframes b-flip { 0% { transform: perspective(200px) rotateX(88deg); } 60% { transform: perspective(200px) rotateX(-14deg); } 100% { transform: none; } }
+.b-back { position: fixed; inset: 0; z-index: -1; pointer-events: none; background: repeating-linear-gradient(#0c0c0e 0 46px, #050506 46px 48px); }
+.b-plane { position: fixed; left: 0; bottom: 18vh; z-index: 80; width: 150px; pointer-events: none; animation: b-fly 2.6s cubic-bezier(0.5, 0, 0.8, 0.6) forwards; }
+@keyframes b-fly { from { transform: translate(-180px, 10vh) rotate(-2deg); } to { transform: translate(calc(100vw + 60px), -62vh) rotate(-16deg); } }
+@media (prefers-reduced-motion: reduce) { .b-tiles.in i { animation: none; } }

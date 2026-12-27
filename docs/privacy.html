@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Bm2fSwFU+/L6pEiLFeYgH7+YtfNH59k7WlB+NTYgjW4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IFacjzhUE3av7s43YYS76gUW4yvyGcgu0tNey+6LOZA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -21,10 +21,10 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>
 (function () {
-  try {
-    var theme = localStorage.getItem('sas-theme');
-    if (theme === 'dark' || theme === 'light' || theme === 'winter') document.documentElement.setAttribute('data-theme', theme);
-  } catch (e) {}
+  var theme;
+  try { theme = localStorage.getItem('sas-theme'); } catch (e) {}
+  if (!/^(dark|light|winter|board|space)$/.test(theme)) theme = /^(11|0|1)$/.test(new Date().getMonth()) ? 'winter' : '';
+  if (theme) document.documentElement.setAttribute('data-theme', theme);
 })();
 </script>
 <style>
@@ -134,10 +134,11 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
       <div class="sas-menu" id="menu"><button class="sas-toggle sas-menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Meny (SE)"><span id="menu-country">SE</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg></button></div>
     </div>
   </div>
+  <div class="sas-fun" id="sas-fun"></div>
 </div>
 
 <div class="article-container">
-   <article id="sv">
+   <article id="sv" data-title="Integritet — EuroBonus Shopping">
     <div class="hero">
       <span class="hero-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></svg></span>
       <h1>Integritet</h1>
@@ -148,7 +149,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <div class="boxes">
     <section class="box wide">
       <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2h10v20H7zM11 18.5h2"/></svg>Vad lagras i din webbläsare?</h2>
-      <p>Bara det du själv använder: vilket utseende du valt (mörkt, ljust eller vinter), vilket land och språk du valt, vilka butiker du sparat som favoriter och — om du slagit på notiser — vilka butiker du bevakar och ett slumpat id. Bevakar du via mejl sparas även din e-postadress lokalt, så att den är ifylld nästa gång. Allt sparas lokalt med <code>localStorage</code>. Utseende, land, språk och favoriter sparas inte hos mig; bevakningarna skickas bara om du slår på notiser eller mejl.</p>
+      <p>Bara det du själv använder: vilket utseende du valt (till exempel mörkt, ljust eller vinter), vilket land och språk du valt, vilka butiker du sparat som favoriter och — om du slagit på notiser — vilka butiker du bevakar och ett slumpat id. Bevakar du via mejl sparas även din e-postadress lokalt, så att den är ifylld nästa gång. Allt sparas lokalt med <code>localStorage</code>. Utseende, land, språk och favoriter sparas inte hos mig; bevakningarna skickas bara om du slår på notiser eller mejl.</p>
       <p>Har du inte valt land tittar sidan på vilket språk webbläsaren är inställd på, för att börja i Danmark, Norge eller Finland. Det sker i din webbläsare och sparas inte.</p>
     </section>
     <section class="box wide">
@@ -204,7 +205,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     </div>
   </article>
 
-  <article id="en" style="display: none;">
+  <article id="en" data-title="Privacy — EuroBonus Shopping" style="display: none;">
     <div class="hero">
       <span class="hero-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></svg></span>
       <h1>Privacy</h1>
@@ -215,7 +216,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <div class="boxes">
     <section class="box wide">
       <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2h10v20H7zM11 18.5h2"/></svg>What's stored in your browser?</h2>
-      <p>Only what you use: the appearance you chose (dark, light or winter), the country and language you chose, the shops you've saved as favourites and — if you've turned on notifications — the shops you watch and a random id. If you watch by e-mail, your e-mail address is also saved locally so it's filled in next time. All of it is saved locally with <code>localStorage</code>. Appearance, country, language and favourites are not stored by me; your watched shops are only sent if you turn on notifications or e-mails.</p>
+      <p>Only what you use: the appearance you chose (dark, light or winter, for example), the country and language you chose, the shops you've saved as favourites and — if you've turned on notifications — the shops you watch and a random id. If you watch by e-mail, your e-mail address is also saved locally so it's filled in next time. All of it is saved locally with <code>localStorage</code>. Appearance, country, language and favourites are not stored by me; your watched shops are only sent if you turn on notifications or e-mails.</p>
       <p>If you haven't chosen a country, the site looks at which language your browser is set to, so it can start in Denmark, Norway or Finland. This happens in your browser and is not stored.</p>
     </section>
     <section class="box wide">
@@ -271,7 +272,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     </div>
   </article>
 
-  <article id="da" style="display: none;">
+  <article id="da" data-title="Privatliv — EuroBonus Shopping" style="display: none;">
     <div class="hero">
       <span class="hero-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></svg></span>
       <h1>Privatliv</h1>
@@ -282,7 +283,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <div class="boxes">
     <section class="box wide">
       <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2h10v20H7zM11 18.5h2"/></svg>Hvad gemmes i din browser?</h2>
-      <p>Kun det, du selv bruger: hvilket udseende du har valgt (mørkt, lyst eller vinter), hvilket land og sprog du har valgt, hvilke butikker du har gemt som favoritter og, hvis du har slået notifikationer til, hvilke butikker du følger, samt et tilfældigt id. Følger du via e-mail, gemmes din e-mailadresse også lokalt, så den er udfyldt næste gang. Alt gemmes lokalt med <code>localStorage</code>. Udseende, land, sprog og favoritter gemmes ikke hos mig. Butikkerne, du følger, sendes kun, hvis du slår notifikationer eller e-mail til.</p>
+      <p>Kun det, du selv bruger: hvilket udseende du har valgt (f.eks. mørkt, lyst eller vinter), hvilket land og sprog du har valgt, hvilke butikker du har gemt som favoritter og, hvis du har slået notifikationer til, hvilke butikker du følger, samt et tilfældigt id. Følger du via e-mail, gemmes din e-mailadresse også lokalt, så den er udfyldt næste gang. Alt gemmes lokalt med <code>localStorage</code>. Udseende, land, sprog og favoritter gemmes ikke hos mig. Butikkerne, du følger, sendes kun, hvis du slår notifikationer eller e-mail til.</p>
       <p>Har du ikke valgt et land, ser siden på, hvilket sprog din browser er indstillet til, så den kan starte i Danmark, Norge eller Finland. Det sker i din browser og gemmes ikke.</p>
     </section>
     <section class="box wide">
@@ -338,7 +339,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     </div>
   </article>
 
-  <article id="nb" style="display: none;">
+  <article id="nb" data-title="Personvern — EuroBonus Shopping" style="display: none;">
     <div class="hero">
       <span class="hero-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></svg></span>
       <h1>Personvern</h1>
@@ -349,7 +350,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; 
     <div class="boxes">
     <section class="box wide">
       <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2h10v20H7zM11 18.5h2"/></svg>Hva lagres i nettleseren din?</h2>
-      <p>Bare det du selv bruker: hvilket utseende du har valgt (mørkt, lyst eller vinter), hvilket land og språk du har valgt, hvilke butikker du har lagret som favoritter og, hvis du har slått på varsler, hvilke butikker du følger, samt en tilfeldig id. Følger du via e-post, lagres e-postadressen din også lokalt, så den er fylt ut neste gang. Alt lagres lokalt med <code>localStorage</code>. Utseende, land, språk og favoritter lagres ikke hos meg. Butikkene du følger, sendes bare hvis du slår på varsler eller e-post.</p>
+      <p>Bare det du selv bruker: hvilket utseende du har valgt (f.eks. mørkt, lyst eller vinter), hvilket land og språk du har valgt, hvilke butikker du har lagret som favoritter og, hvis du har slått på varsler, hvilke butikker du følger, samt en tilfeldig id. Følger du via e-post, lagres e-postadressen din også lokalt, så den er fylt ut neste gang. Alt lagres lokalt med <code>localStorage</code>. Utseende, land, språk og favoritter lagres ikke hos meg. Butikkene du følger, sendes bare hvis du slår på varsler eller e-post.</p>
       <p>Har du ikke valgt land, ser siden på hvilket språk nettleseren er innstilt på, så den kan starte i Danmark, Norge eller Finland. Det skjer i nettleseren din og lagres ikke.</p>
     </section>
     <section class="box wide">
