@@ -4243,5 +4243,61 @@
     "points_channel": 10,
     "started": "2026-12-11",
     "uuid": "0189630a-c0fe-73f3-8174-eaf25c05c750"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Agoda",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-20",
+    "uuid": "018e3812-d948-725c-b796-8c3e17bf12d4"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Bosch Home",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "018e3827-6f29-71e6-beae-2be3af85c068"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Lensway",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-16",
+    "uuid": "01896307-db4b-7046-b660-cca58f3d53f2"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Outnorth",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-21",
+    "uuid": "01896307-cb70-7078-96e6-9379b454803c"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Philips Hue",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "018ee1d2-896a-729f-932c-e9664dc0c907"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "RevolutionRace",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "019a5e2b-866b-702d-b295-e28101b5ba41"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Vinkøleskabet",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "018abc11-d276-70ea-b149-50ae4e0bd6bb"
   }
 ]

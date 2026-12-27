@@ -9129,5 +9129,293 @@
     "points_channel": 1200,
     "started": "2026-12-14",
     "uuid": "01a1f33b-c423-76fd-a232-a31101c7c5de"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Agoda",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-20",
+    "uuid": "018e3812-d948-725c-b796-8c3e17bf12d4"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Autodoc",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01896310-e823-72b0-8d74-6b3da56a30e3"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "BetterFeast",
+    "points_campaign": 3000,
+    "points_channel": 600,
+    "started": "2026-12-21",
+    "uuid": "01896310-2e87-724b-8e38-231cdf71b372"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Björn Borg",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-12-21",
+    "uuid": "01896308-503c-73a5-9ec8-382fd13dc580"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Dagens Industri",
+    "points_campaign": 1000,
+    "points_channel": 200,
+    "started": "2026-12-20",
+    "uuid": "0189630c-352a-734f-8d20-f3f041c6ab64"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Db Journey",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01896310-78d4-7290-bebb-ae80a7cd6ef1"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "ELON",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-21",
+    "uuid": "0189630d-2d48-7330-b48c-4658f8ebb237"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Florister i Sverige",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "0189630e-1cbb-71c5-b96e-c639b69edd2f"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Golvpoolen",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-21",
+    "uuid": "0189630a-eb8f-7075-b244-c68e0c6e1e8a"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Guldfynd",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01896309-d275-7391-aeb2-fdf08b9140e4"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Hairsale",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "0189630e-10db-7242-8784-fa488e12f287"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Hemfint",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01a20ddc-61c3-75d7-aa15-6c524af07358"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Hudoteket",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01896309-aa2d-71e5-9c48-248f03c79b6f"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "InkClub",
+    "points_campaign": 100,
+    "points_channel": 20,
+    "started": "2026-12-21",
+    "uuid": "01896308-9acc-7096-9b2a-e74389673a4b"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Junkyard",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "019c7b2a-0892-7181-9c77-ba7dee8b3d9f"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Kjell & Company",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-21",
+    "uuid": "0189630d-b8f2-71cc-9d1f-3070ccc4c33a"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Klippkungen",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01971711-a2b6-72e7-a91e-6bb8dad647da"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Kockums Jernverk",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-12-21",
+    "uuid": "01961ab7-0954-7171-851c-584c6c6052e7"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Kutts",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "0189630a-7c0c-73f8-a3fb-44bbe56e6362"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Lensway",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-16",
+    "uuid": "01896307-db4b-7046-b660-cca58f3d53f2"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Lloyd shoes",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "018abc11-bf2f-7341-a9fe-46704d307460"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Mekonomen",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "018ec72b-d288-7262-acbe-3b258b4b7862"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "MQ MARQET",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01896309-644a-73ec-898e-0b73ec63e4f9"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Närokollan",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-12-21",
+    "uuid": "01a298d5-a455-7da1-aec9-6f18708b2dec"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Outnorth",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-21",
+    "uuid": "01896307-cb70-7078-96e6-9379b454803c"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Parfym.se",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01896308-8756-70e3-b42a-66850f7b1673"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Philips Hue",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "018ee1d2-896a-729f-932c-e9664dc0c907"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Polarn O. Pyret",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "0189630a-4f00-71b4-b13a-6a93082439a9"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Relode",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-12-21",
+    "uuid": "01a085f3-f409-73f0-a62f-d2c23afb77f9"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "RevolutionRace",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "019a5e2b-866b-702d-b295-e28101b5ba41"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Siemens Home",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "0199c3f9-87a4-73df-9412-b69270133dab"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Sif Jakobs",
+    "points_campaign": 75,
+    "points_channel": 15,
+    "started": "2026-12-21",
+    "uuid": "01896311-0958-725c-b6df-4d2efeaf54c9"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Ur&Penn",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01909199-023e-72d1-9225-12612083a62e"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Valostore",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01a056d7-23a7-73fa-a86a-adb8af1a51ac"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Vattenfall",
+    "points_campaign": 6000,
+    "points_channel": 1200,
+    "started": "2026-12-21",
+    "uuid": "01a1f33b-c423-76fd-a232-a31101c7c5de"
+  },
+  {
+    "ended": "2026-12-27",
+    "name": "Vinkylen",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "018abc11-d276-70ea-b149-50ae4e0bd6bb"
   }
 ]
