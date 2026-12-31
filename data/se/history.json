@@ -9417,5 +9417,165 @@
     "points_channel": 10,
     "started": "2026-12-21",
     "uuid": "018abc11-d276-70ea-b149-50ae4e0bd6bb"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Aarke",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "01a0d2cd-44b6-70e0-9d09-7fa13f871050"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Australian Bodycare",
+    "points_campaign": 100,
+    "points_channel": 20,
+    "started": "2026-12-16",
+    "uuid": "0189630f-53a2-70ae-9335-2e13d199108f"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Bokus Play",
+    "points_campaign": 500,
+    "points_channel": 100,
+    "started": "2026-12-04",
+    "uuid": "0189630d-4b5d-71a3-affd-112b7d1db7d7"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Bruce Studios",
+    "points_campaign": 5000,
+    "points_channel": 1000,
+    "started": "2026-11-27",
+    "uuid": "01a21d00-16d0-7e8b-8f37-affc4729ac77"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Disney+",
+    "points_campaign": 2000,
+    "points_channel": 400,
+    "started": "2026-12-16",
+    "uuid": "0189630f-3511-7083-a0a4-a815ddbbba38"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Efva Attling",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-04",
+    "uuid": "01896308-d3ef-7121-ad09-3d72c77b2715"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Ellos",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-01",
+    "uuid": "0189630a-d108-712a-8856-644fdd60eedb"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Folkhemmet",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-11",
+    "uuid": "01a21257-bc58-7f81-b931-c090dccdd54b"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Husqvarna",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-22",
+    "uuid": "019d713b-929f-7136-98ba-83fb547332ef"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "NordVPN",
+    "points_campaign": 300,
+    "points_channel": 60,
+    "started": "2026-12-01",
+    "uuid": "0189630e-2ae5-7184-adab-1a84e70c6254"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Otto Suenson",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-17",
+    "uuid": "01a061f3-cf1c-72ff-b6a6-d838f5ed65ed"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Puma",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-16",
+    "uuid": "01896311-6dc5-71e3-913b-755e3e93a3f2"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Readly",
+    "points_campaign": 500,
+    "points_channel": 100,
+    "started": "2026-12-04",
+    "uuid": "019bc664-90ed-7386-a14b-4ee847a35168"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Sephora",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-08",
+    "uuid": "0189630c-5cf0-73e4-8bad-757898565730"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Skidresor",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-08",
+    "uuid": "0191c679-2675-7288-b0fb-5471171490f8"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Smartbox",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "0195adec-bd11-720f-9e61-63f30d372750"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Smarteyes",
+    "points_campaign": 500,
+    "points_channel": 100,
+    "started": "2026-12-01",
+    "uuid": "01a23168-8fcd-7122-bb78-a05f0e10c9d1"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Sportkost.se",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-04",
+    "uuid": "0189630f-bd89-7053-bb79-aaf56b369a85"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Tallink Silja Line",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "01967ca4-5b1b-7224-9756-cc2cc540a852"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Xplora",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-03",
+    "uuid": "019889d2-742e-7319-a547-5cd24be9ba52"
   }
 ]

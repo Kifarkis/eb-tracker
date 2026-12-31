@@ -4299,5 +4299,133 @@
     "points_channel": 10,
     "started": "2026-12-21",
     "uuid": "018abc11-d276-70ea-b149-50ae4e0bd6bb"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Aarke",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "01a0d2cd-44b6-70e0-9d09-7fa13f871050"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Disney+",
+    "points_campaign": 2000,
+    "points_channel": 400,
+    "started": "2026-12-16",
+    "uuid": "0189630f-3511-7083-a0a4-a815ddbbba38"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Early Bird",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-09",
+    "uuid": "0189630f-0e15-72f2-b313-bd1836ffe272"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Ellos",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-01",
+    "uuid": "0189630a-d108-712a-8856-644fdd60eedb"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "H&M",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-07",
+    "uuid": "0189630c-ecb3-72e3-85ad-ca8b587c08df"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Husqvarna",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-22",
+    "uuid": "019d713b-929f-7136-98ba-83fb547332ef"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Matas",
+    "points_campaign": 30,
+    "points_channel": 6,
+    "started": "2026-12-16",
+    "uuid": "019c9982-a557-7050-963f-ed75c89bc565"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Mofibo",
+    "points_campaign": 1000,
+    "points_channel": 200,
+    "started": "2026-12-16",
+    "uuid": "01896309-3382-7064-8492-7a9697ea0367"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "NordVPN",
+    "points_campaign": 300,
+    "points_channel": 60,
+    "started": "2026-12-01",
+    "uuid": "0189630e-2ae5-7184-adab-1a84e70c6254"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "OBJECT",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-15",
+    "uuid": "01a27947-a496-7c7e-8615-ed05f821c658"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Puma",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-16",
+    "uuid": "01896311-6dc5-71e3-913b-755e3e93a3f2"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Saxo Premium",
+    "points_campaign": 1000,
+    "points_channel": 200,
+    "started": "2026-11-25",
+    "uuid": "01967b86-7869-7008-b00b-fbfc7b989001"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Sephora",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-08",
+    "uuid": "0189630c-5cf0-73e4-8bad-757898565730"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Sif Jakobs",
+    "points_campaign": 100,
+    "points_channel": 20,
+    "started": "2026-12-17",
+    "uuid": "01896311-0958-725c-b6df-4d2efeaf54c9"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Smartbox",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-21",
+    "uuid": "0195adec-bd11-720f-9e61-63f30d372750"
+  },
+  {
+    "ended": "2026-12-31",
+    "name": "Special",
+    "points_campaign": 50,
+    "points_channel": 10,
+    "started": "2026-12-09",
+    "uuid": "01909c55-7fb2-7189-8084-7c72f4eb962b"
   }
 ]
